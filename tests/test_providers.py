@@ -1,0 +1,189 @@
+import json
+from datetime import date
+
+import pytest
+
+from tests.conftest import load_fixture, mock_http
+from watcher.config import load_roles
+from watcher.models import Company, FetchError
+from watcher.providers import greenhouse, jibe, phenom, workday
+
+ROLES = load_roles("config/roles.yaml")
+ONE_TERM = type(ROLES)(**{**ROLES.__dict__, "workday_search_terms": ["data"]})
+
+
+def company(provider, url, **kw):
+    return Company(name="Acme", provider=provider, careers_url=url, **kw)
+
+
+def test_greenhouse():
+    http, calls = mock_http({("GET", "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs"):
+                             [load_fixture("greenhouse", "airbnb.json")]})
+    jobs = greenhouse.fetch(company("greenhouse", "https://boards.greenhouse.io/airbnb"), http, ROLES)
+    assert calls[0][1].endswith("content=true")
+    first = jobs[0]
+    assert (first.id, first.title, first.location) == ("greenhouse:4012345", "Senior Data Engineer",
+                                                       "Bangalore, India; Bangalore")
+    assert first.posted_at == date(2026, 11, 20)
+    assert "Spark & Airflow" in first.description and "<p>" not in first.description
+    assert jobs[1].description is None
+
+
+def test_greenhouse_bad_url():
+    with pytest.raises(FetchError, match="greenhouse"):
+        greenhouse.fetch(company("greenhouse", "https://example.com/x"), mock_http({})[0], ROLES)
+
+
+WD_API = "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced"
+WD_URL = "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+
+
+def test_workday_paging_ids_and_locations():
+    http, calls = mock_http({("POST", WD_API + "/jobs"): [load_fixture("workday", "adobe-page1.json"),
+                                                          load_fixture("workday", "adobe-page2.json")]})
+    jobs = workday.fetch(company("workday", WD_URL), http, ONE_TERM)
+    assert len(jobs) == 25  # page 2 reports total 0, paging still uses page 1's total
+    assert json.loads(calls[1][2])["offset"] == 20
+    assert jobs[0].id == "workday:R1000"
+    assert jobs[0].url == WD_URL + "/job/Bangalore/Data-Engineer-0_R1000"
+    assert jobs[0].location_known and not jobs[1].location_known
+    assert http.slept["t"] == pytest.approx(0.25)
+
+
+def test_workday_merges_passes_by_id():
+    page = load_fixture("workday", "adobe-page2.json") | {"total": 5}
+    http, _ = mock_http({("POST", WD_API + "/jobs"): [page, page]})
+    two_terms = type(ROLES)(**{**ROLES.__dict__, "workday_search_terms": ["data", "etl"]})
+    assert len(workday.fetch(company("workday", WD_URL), http, two_terms)) == 5
+
+
+def test_workday_truncation_raises():
+    http, _ = mock_http({("POST", WD_API + "/jobs"): [{"total": 2000, "jobPostings": []}]})
+    with pytest.raises(FetchError, match="truncated at 2000"):
+        workday.fetch(company("workday", WD_URL), http, ONE_TERM)
+
+
+def test_workday_page_failure_raises():
+    http, _ = mock_http({("POST", WD_API + "/jobs"): [load_fixture("workday", "adobe-page1.json"),
+                                                      404]})
+    with pytest.raises(FetchError, match="HTTP 404"):
+        workday.fetch(company("workday", WD_URL), http, ONE_TERM)
+
+
+def test_workday_bad_url():
+    with pytest.raises(FetchError, match="workday"):
+        workday.fetch(company("workday", "https://chevron.wd5.myworkdayjobs.com/"), mock_http({})[0], ROLES)
+
+
+def test_workday_details():
+    http, _ = mock_http({("POST", WD_API + "/jobs"): [load_fixture("workday", "adobe-page1.json"),
+                                                      load_fixture("workday", "adobe-page2.json")],
+                         ("GET", WD_API + "/job/"): [load_fixture("workday", "adobe-detail.json")]})
+    job = workday.fetch(company("workday", WD_URL), http, ONE_TERM)[1]
+    d = workday.fetch_details(job, http)
+    assert (d.posted_at, d.location) == (date(2026, 11, 27), "Singapore; Bangalore")
+    assert "Spark" in d.description
+
+
+JIBE_API = "https://pepsico.jibeapply.com/api/jobs"
+
+
+def test_jibe():
+    http, calls = mock_http({("GET", JIBE_API): [load_fixture("jibe", "pepsico-page1.json"),
+                                                 load_fixture("jibe", "pepsico-page2.json")]})
+    jobs = jibe.fetch(company("jibe", "https://pepsico.jibeapply.com/jobs"), http, ROLES)
+    assert [j.id for j in jobs] == ["jibe:334455", "jibe:334456", "jibe:334457"]
+    assert jobs[0].location == "Hyderabad, Telangana, India"
+    assert jobs[1].location == "Purchase; United States"
+    assert jobs[0].url == "https://pepsico.jibeapply.com/jobs/334455"
+    assert "page=2" in calls[1][1]
+
+
+def test_jibe_page_failure_raises():
+    http, _ = mock_http({("GET", JIBE_API): [load_fixture("jibe", "pepsico-page1.json"), 500, 500, 500, 500]})
+    with pytest.raises(FetchError, match="HTTP 500"):
+        jibe.fetch(company("jibe", "https://pepsico.jibeapply.com/jobs"), http, ROLES)
+
+
+PHENOM = "https://careers.mastercard.com"
+
+
+def test_phenom():
+    http, calls = mock_http({("POST", PHENOM + "/widgets"): [load_fixture("phenom", "mastercard-page1.json"),
+                                                             load_fixture("phenom", "mastercard-page2.json")]})
+    c = company("phenom", PHENOM, selectors={"lang": "en_us", "country": "us", "url_prefix": "us/en"})
+    jobs = phenom.fetch(c, http, ROLES)
+    assert [j.id for j in jobs] == ["phenom:R-1", "phenom:R-2"]
+    assert jobs[0].location == "Pune; Maharashtra; India"
+    assert jobs[0].url == PHENOM + "/us/en/job/R-1"
+    assert jobs[0].posted_at == date(2026, 11, 26)
+    assert json.loads(calls[1][2])["from"] == 100
+
+
+def test_phenom_page_failure_raises():
+    http, _ = mock_http({("POST", PHENOM + "/widgets"): [load_fixture("phenom", "mastercard-page1.json"), 404]})
+    with pytest.raises(FetchError):
+        phenom.fetch(company("phenom", PHENOM), http, ROLES)
+
+
+@pytest.mark.parametrize("module,url,route,fixture", [
+    (greenhouse, "https://boards.greenhouse.io/airbnb",
+     ("GET", "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs"), "greenhouse/live-airbnb.json"),
+    (jibe, "https://pepsico.jibeapply.com/jobs", ("GET", JIBE_API), "jibe/live-pepsico.json"),
+    (phenom, PHENOM, ("POST", PHENOM + "/widgets"), "phenom/live-mastercard.json"),
+])
+def test_live_recordings_parse(module, url, route, fixture):
+    """Trimmed responses recorded with check-company --dump on 2026-11-28."""
+    provider, name = fixture.split("/")
+    http, _ = mock_http({route: [load_fixture(provider, name)]})
+    jobs = module.fetch(company(provider, url), http, ROLES)
+    assert len(jobs) == 10 and len({j.id for j in jobs}) == 10
+    assert all(j.title and j.url.startswith("https://") for j in jobs)
+    assert any("India" in j.location for j in jobs) or provider == "jibe"
+
+
+def test_search_country_sent_to_jibe_and_phenom():
+    india = type(ROLES)(**{**ROLES.__dict__, "search_country": "India"})
+    http, calls = mock_http({("GET", JIBE_API): [load_fixture("jibe", "pepsico-page2.json") | {"totalCount": 1}],
+                             ("POST", PHENOM + "/widgets"): [load_fixture("phenom", "mastercard-page2.json")
+                                                             | {"refineSearch": {"totalHits": 1, "data": {"jobs": []}}}]})
+    jibe.fetch(company("jibe", "https://pepsico.jibeapply.com/jobs"), http, india)
+    phenom.fetch(company("phenom", PHENOM), http, india)
+    assert "country=India" in calls[0][1]
+    assert json.loads(calls[1][2])["selected_fields"] == {"country": ["India"]}
+
+
+ORACLE = "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/"
+ORACLE_SITE = "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
+
+
+def test_oraclecloud_filters_by_country_and_pages():
+    from watcher.providers import oraclecloud
+    facets = {"items": [{"locationsFacet": [{"Id": 1, "Name": "United States"}, {"Id": 7, "Name": "India"}]}]}
+    page1 = {"items": [{"TotalJobsCount": 2, "requisitionList": [
+        {"Id": "11", "Title": "Data Engineer III", "PostedDate": "2026-11-27",
+         "PrimaryLocation": "Bengaluru, Karnataka, India", "secondaryLocations": [{"Name": "Mumbai, India"}]}]}]}
+    page2 = {"items": [{"TotalJobsCount": 2, "requisitionList": [
+        {"Id": "12", "Title": "Analyst", "PostedDate": "2026-11-26", "PrimaryLocation": ""}]}]}
+    detail = {"items": [{"Title": "Data Engineer III", "ExternalDescriptionStr": "<p>Build Spark pipelines</p>",
+                         "ExternalQualificationsStr": "<li>Airflow</li>", "ExternalPostedStartDate": "2026-11-27T15:28:10+00:00",
+                         "PrimaryLocation": "Bengaluru, Karnataka, India"}]}
+    http, calls = mock_http({("GET", ORACLE + "recruitingCEJobRequisitions"): [facets, page1, page2],
+                             ("GET", ORACLE + "recruitingCEJobRequisitionDetails"): [detail]})
+    jobs = oraclecloud.fetch(company("oraclecloud", ORACLE_SITE), http, ROLES)
+    assert "selectedLocationsFacet%3D7" in calls[1][1] and "offset%3D200" in calls[2][1]
+    assert [j.id for j in jobs] == ["oraclecloud:11", "oraclecloud:12"]
+    assert jobs[0].location == "Bengaluru, Karnataka, India; Mumbai, India"
+    assert jobs[0].url == ORACLE_SITE + "/job/11" and jobs[0].posted_at == date(2026, 11, 27)
+    assert jobs[1].location_known is False and jobs[0].description is None
+    d = oraclecloud.fetch_details(jobs[0], http)
+    assert d.description == "Build Spark pipelines Qualifications: Airflow" and d.posted_at == date(2026, 11, 27)
+    assert 'Id%3D%2211%22' in calls[3][1]
+
+
+def test_oraclecloud_bad_url_and_provider_detected():
+    from watcher.config import detect_provider
+    from watcher.providers import PROVIDERS, oraclecloud
+    with pytest.raises(FetchError, match="oraclecloud"):
+        oraclecloud.fetch(company("oraclecloud", "https://example.com/x"), mock_http({})[0], ROLES)
+    assert detect_provider(ORACLE_SITE, PROVIDERS) == "oraclecloud"

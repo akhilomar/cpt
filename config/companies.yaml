@@ -1,0 +1,64 @@
+# Tracked companies. Edit from the GitHub web or mobile UI; no code change needed.
+# Add a company with 3 lines (name, provider, careers_url), then run check-company on it.
+# The first successful run for a new company is a silent baseline: no pushes.
+#
+# Verified with check-company on 2026-11-28. Workday's job API (Adobe, Chevron, Mastercard)
+# answered HTTP 429 to the watcher's HTTP client, so these three are read from their official
+# career sites instead (Phenom for Adobe and Mastercard, sitemap + JSON-LD for Chevron).
+# See "Open question Q14" in the design doc.
+companies:
+  - name: Adobe
+    provider: phenom   # real hiring system: workday https://adobe.wd5.myworkdayjobs.com/external_experienced (429)
+    careers_url: https://careers.adobe.com
+    selectors: {lang: en_us, country: us, url_prefix: us/en}
+
+  - name: Airbnb
+    provider: greenhouse
+    careers_url: https://boards.greenhouse.io/airbnb   # global feed, filtered to India locally
+    front_end: https://careers.airbnb.com/positions/
+
+  - name: PepsiCo
+    provider: jibe
+    careers_url: https://pepsico.jibeapply.com/jobs
+    front_end: https://www.pepsicojobs.com/main/jobs
+
+  - name: Chevron
+    provider: sitemap   # real hiring system: workday https://chevron.wd5.myworkdayjobs.com/jobs (429)
+    careers_url: https://careers.chevron.com
+    selectors: {url_pattern: /job/}   # job pages carry JSON-LD with title, location, date
+    front_end: https://careers.chevron.com/search-jobs
+
+  - name: Mastercard
+    provider: phenom   # real hiring system: workday https://mastercard.wd1.myworkdayjobs.com/CorporateCareers (429)
+    careers_url: https://careers.mastercard.com
+    selectors: {lang: en_us, country: us, url_prefix: us/en}
+    front_end: https://careers.mastercard.com/us/en/search-results
+
+  - name: BCG
+    provider: phenom
+    careers_url: https://careers.bcg.com
+    selectors: {lang: en_global, country: global}
+    front_end: https://careers.bcg.com/global/en/search-results
+
+  - name: Eli Lilly
+    provider: phenom   # real hiring system: workday https://lilly.wd115.myworkdayjobs.com/LLY (429)
+    careers_url: https://careers.lilly.com
+    selectors: {lang: en_us, country: us, url_prefix: us/en}
+    front_end: https://careers.lilly.com/us/en/c/engineering-jobs
+
+  - name: Unilever
+    provider: sitemap   # real hiring system: workday https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals (429)
+    careers_url: https://careers.unilever.com
+    selectors: {url_pattern: /job/}
+    front_end: https://careers.unilever.com/en/search-jobs/India/34155/2/1269750/22/79/100/2
+
+  - name: JPMorgan Chase
+    careers_url: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001   # provider: oraclecloud (detected)
+
+# Checked 2026-11-29 and NOT added. Each needs something the watcher can't do yet:
+#   Revolut        - site answers 403 to automated clients
+#   TotalEnergies  - robots.txt disallows the job pages
+#   Shell          - only Workday (shell.wd3, 429); no other official feed found
+#   Synechron      - only Workday (synechron.wd1, 429); careers page links to it
+#   Salesforce, Thoughtworks, Goldman Sachs, Bain, Aramco India
+#                  - jobs are drawn by JavaScript; needs provider: playwright with selectors

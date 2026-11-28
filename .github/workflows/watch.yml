@@ -1,0 +1,92 @@
+name: watch
+
+on:
+  schedule:
+    # Off the top of the hour to reduce GitHub's start delays.
+    # Private repo: every 30 minutes. For a public repo use "7,22,37,52 * * * *".
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: What to run
+        type: choice
+        options: [run, notify-test, check-company, test-match]
+        default: run
+      arg:
+        description: "check-company: company name or URL. test-match: the title. run: company name (optional)."
+        type: string
+        required: false
+      dry_run:
+        description: "run only: print pushes, write nothing"
+        type: boolean
+        default: false
+
+concurrency:
+  group: watcher
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # ponytail: grep matches disabled entries too; upgrade to asking the config loader
+      # (python -m watcher) if the extra install time on a disabled entry matters.
+      - name: Install Playwright if a company needs it
+        run: |
+          if grep -Eq '^\s*-?\s*provider:\s*playwright' config/companies.yaml; then
+            pip install playwright && python -m playwright install --with-deps chromium
+          fi
+
+      - name: Watcher
+        timeout-minutes: 8
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          COMMAND: ${{ inputs.command || 'run' }}
+          ARG: ${{ inputs.arg }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          case "$COMMAND" in
+            run)
+              [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
+              [ -n "$ARG" ] && args+=(--company "$ARG")
+              python -m watcher run "${args[@]}" ;;
+            check-company) python -m watcher check-company "$ARG" --dump dumps ;;
+            test-match) python -m watcher test-match "$ARG" ;;
+            notify-test) python -m watcher notify-test ;;
+          esac
+
+      - name: Upload check-company responses
+        if: always() && inputs.command == 'check-company'
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-company-dumps
+          path: dumps/
+          if-no-files-found: ignore
+
+      - name: Commit state
+        if: always() && (inputs.command || 'run') == 'run' && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state reports
+          git diff --cached --quiet && exit 0
+          git commit -m "state: run ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

@@ -1,0 +1,16 @@
+{
+ "refineSearch": {
+  "status": 200,
+  "totalHits": 2,
+  "data": {
+   "jobs": [
+    {
+     "jobId": "R-2",
+     "title": "Analyst",
+     "location": "New York, NY",
+     "postedDate": "2026-11-25"
+    }
+   ]
+  }
+ }
+}

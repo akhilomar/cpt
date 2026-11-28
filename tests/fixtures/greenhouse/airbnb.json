@@ -1,0 +1,30 @@
+{
+ "jobs": [
+  {
+   "id": 4012345,
+   "title": "Senior Data Engineer",
+   "location": {
+    "name": "Bangalore, India"
+   },
+   "offices": [
+    {
+     "name": "Bangalore"
+    }
+   ],
+   "absolute_url": "https://careers.airbnb.com/positions/4012345",
+   "first_published": "2026-11-20T10:00:00-05:00",
+   "updated_at": "2026-11-25T10:00:00-05:00",
+   "content": "&lt;p&gt;Spark &amp;amp; Airflow&lt;/p&gt;"
+  },
+  {
+   "id": 4012346,
+   "title": "Product Designer",
+   "location": {
+    "name": "San Francisco, CA"
+   },
+   "absolute_url": "https://careers.airbnb.com/positions/4012346",
+   "updated_at": "2026-11-01T00:00:00Z",
+   "content": ""
+  }
+ ]
+}

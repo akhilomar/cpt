@@ -1,0 +1,616 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8327789?gh_jid=8327789",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3599844,
+   "location": {
+    "name": "Gurugram, India"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": true,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Remote",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8327789,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "Emergency Response Manager, APAC",
+   "company_name": "Airbnb",
+   "first_published": "2026-11-02T14:33:32-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 1394,
+     "name": "Operations",
+     "child_ids": [],
+     "parent_id": 73698
+    }
+   ],
+   "offices": [
+    {
+     "id": 75875,
+     "name": "Gurugram, India",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 64272
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8023118?gh_jid=8023118",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3478251,
+   "location": {
+    "name": "Bengaluru, India"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": true,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Hybrid",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8023118,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "Lead Advanced Analytics, Community Support",
+   "company_name": "Airbnb",
+   "first_published": "2026-06-23T05:55:55-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 85346,
+     "name": "Analytics",
+     "child_ids": [],
+     "parent_id": 60666
+    }
+   ],
+   "offices": [
+    {
+     "id": 75876,
+     "name": "Bangalore, India",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 64272
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3614972,
+   "location": {
+    "name": "Barcelona, Spain"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Hybrid",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8365363,
+   "updated_at": "2026-11-11T07:32:56-05:00",
+   "requisition_id": "ONE",
+   "title": "Account Executive (Hotels)",
+   "company_name": "Airbnb",
+   "first_published": "2026-11-10T04:49:33-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 57796,
+     "name": "Sales",
+     "child_ids": [],
+     "parent_id": 73691
+    }
+   ],
+   "offices": [
+    {
+     "id": 155,
+     "name": "Barcelona, Spain",
+     "location": "Barcelona, Spain",
+     "child_ids": [],
+     "parent_id": 64284
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8345532?gh_jid=8345532",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3607261,
+   "location": {
+    "name": "Japan"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Remote",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8345532,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "AirCover Specialist, Claims Experience",
+   "company_name": "Airbnb",
+   "first_published": "2026-11-02T03:52:24-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 249,
+     "name": "Community Support",
+     "child_ids": [],
+     "parent_id": 73698
+    }
+   ],
+   "offices": [
+    {
+     "id": 64274,
+     "name": "Japan",
+     "location": null,
+     "child_ids": [
+      625
+     ],
+     "parent_id": 17517
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8306554?gh_jid=8306554",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 3591434,
+   "location": {
+    "name": "Canada"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Remote",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8306554,
+   "updated_at": "2026-11-24T20:17:38-05:00",
+   "requisition_id": "ONE",
+   "title": "AirCover Specialist, Claims Experience",
+   "company_name": "Airbnb",
+   "first_published": "2026-10-28T10:52:05-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 249,
+     "name": "Community Support",
+     "child_ids": [],
+     "parent_id": 73698
+    }
+   ],
+   "offices": [
+    {
+     "id": 64283,
+     "name": "Canada",
+     "location": null,
+     "child_ids": [
+      1170,
+      23350
+     ],
+     "parent_id": 17515
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/7789554?gh_jid=7789554",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3407102,
+   "location": {
+    "name": "Tokyo, Japan"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Hybrid",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 7789554,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "Associate Legal Counsel, Japan",
+   "company_name": "Airbnb",
+   "first_published": "2026-04-13T04:49:05-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 253,
+     "name": "Legal",
+     "child_ids": [],
+     "parent_id": 73696
+    }
+   ],
+   "offices": [
+    {
+     "id": 625,
+     "name": "Tokyo, Japan",
+     "location": "Tokyo, Japan",
+     "child_ids": [],
+     "parent_id": 64274
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_optional",
+   "internal_job_id": 3616663,
+   "location": {
+    "name": "Paris, France"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Hybrid",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8376045,
+   "updated_at": "2026-11-18T12:41:29-05:00",
+   "requisition_id": "ONE",
+   "title": "Brand Marketing Intern, France",
+   "company_name": "Airbnb",
+   "first_published": "2026-11-18T12:41:29-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 73688,
+     "name": "Intern",
+     "child_ids": [],
+     "parent_id": 73700
+    }
+   ],
+   "offices": [
+    {
+     "id": 178,
+     "name": "Paris, France",
+     "location": "Paris, France",
+     "child_ids": [],
+     "parent_id": 64281
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8242459?gh_jid=8242459",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3566418,
+   "location": {
+    "name": "Singapore"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Remote",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8242459,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "Business Operations and Growth Lead, Asia",
+   "company_name": "Airbnb",
+   "first_published": "2026-10-08T02:58:03-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 73685,
+     "name": "Business Operations/Analysis",
+     "child_ids": [],
+     "parent_id": 73697
+    }
+   ],
+   "offices": [
+    {
+     "id": 148,
+     "name": "Singapore, Singapore",
+     "location": "Singapore",
+     "child_ids": [],
+     "parent_id": 64278
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8357059?gh_jid=8357059",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3611913,
+   "location": {
+    "name": "Berlin, Germany "
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Hybrid",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8357059,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "Business Operations and Growth Lead - DACH & CEE",
+   "company_name": "Airbnb",
+   "first_published": "2026-11-06T04:52:49-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 73685,
+     "name": "Business Operations/Analysis",
+     "child_ids": [],
+     "parent_id": 73697
+    }
+   ],
+   "offices": [
+    {
+     "id": 153,
+     "name": "Berlin, Germany",
+     "location": "Berlin, Germany",
+     "child_ids": [],
+     "parent_id": 64286
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://careers.airbnb.com/positions/8336590?gh_jid=8336590",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3603505,
+   "location": {
+    "name": "Mexico City, Mexico"
+   },
+   "metadata": [
+    {
+     "id": 9245691,
+     "name": "Is this job part of ACC?",
+     "value": false,
+     "value_type": "yes_no"
+    },
+    {
+     "id": 10216612,
+     "name": "Workplace Type",
+     "value": "Remote",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8336590,
+   "updated_at": "2026-11-10T17:52:22-05:00",
+   "requisition_id": "ONE",
+   "title": "Campaign Manager, Mexico",
+   "company_name": "Airbnb",
+   "first_published": "2026-10-30T09:30:14-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 12pt;&quot;&gt;Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stay",
+   "departments": [
+    {
+     "id": 5600,
+     "name": "Public Policy",
+     "child_ids": [],
+     "parent_id": 60666
+    }
+   ],
+   "offices": [
+    {
+     "id": 63872,
+     "name": "Mexico",
+     "location": null,
+     "child_ids": [
+      22291
+     ],
+     "parent_id": 63606
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 200
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "jobPostingInfo": {
+  "title": "Data Engineer 1",
+  "jobDescription": "<p>Spark, Kafka, Airflow</p>",
+  "location": "Singapore",
+  "additionalLocations": [
+   "Bangalore"
+  ],
+  "startDate": "2026-11-27"
+ }
+}

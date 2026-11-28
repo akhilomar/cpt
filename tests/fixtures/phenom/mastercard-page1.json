@@ -1,0 +1,19 @@
+{
+ "refineSearch": {
+  "status": 200,
+  "totalHits": 2,
+  "data": {
+   "jobs": [
+    {
+     "jobId": "R-1",
+     "title": "Lead Data Engineer",
+     "city": "Pune",
+     "state": "Maharashtra",
+     "country": "India",
+     "postedDate": "2026-11-26T00:00:00.000+0000",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune/Lead-Data-Engineer_R-1/apply"
+    }
+   ]
+  }
+ }
+}

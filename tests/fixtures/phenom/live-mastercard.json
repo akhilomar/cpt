@@ -1,0 +1,852 @@
+{
+ "refineSearch": {
+  "status": 200,
+  "totalHits": 10,
+  "data": {
+   "jobs": [
+    {
+     "type": "Full time",
+     "descriptionTeaser": "Seeking a Managing Consultant to drive Services Business Development within Mastercard\u2019s South Asia team. Lead client engagement at senior management level, manage the sales process, and oversee project delivery. Ideal for candidates with consulting or payments/card experience and strong communicati",
+     "state": "",
+     "siteType": "external",
+     "multi_category": [
+      "Consulting"
+     ],
+     "reqId": "R-294373",
+     "city": "Mumbai",
+     "latitude": "19.07283",
+     "multi_location": [
+      "Mumbai, India, 400059"
+     ],
+     "address": "ElectraCard Services Pvt. Ltd., 906, 9th floor, Windfall, Sahar Plaza, J B Nagar, Andheri Kurla Road, Andheri (E), Mumbai- 400059, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Mumbai-India/Manager---Managing-Consultant--Services-Business-Development_R-294373/apply",
+     "externalApply": false,
+     "cityState": "Mumbai",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "72.88261",
+     "jobId": "R-294373",
+     "locale": "en_US",
+     "title": "Manager / Managing Consultant, Services Business Development",
+     "jobSeqNo": "MASRUSR294373EXTERNALENUS",
+     "postedDate": "2026-10-21T00:00:00.000+0000",
+     "dateCreated": "2026-10-21T12:31:19.626+0000",
+     "cityStateCountry": "Mumbai, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Mumbai, India, 400059",
+     "category": "Consulting",
+     "ml_skills": [
+      "business development",
+      "consulting",
+      "sales process management",
+      "client relationship management",
+      "project delivery oversight",
+      "presentation development",
+      "sales presentations",
+      "analytics",
+      "risk management",
+      "fraud management",
+      "digital payments",
+      "payments industry knowledge",
+      "stakeholder engagement",
+      "executive communication",
+      "strategic planning",
+      "ai solutions",
+      "marketing solutions",
+      "microsoft word",
+      "microsoft excel",
+      "microsoft powerpoint",
+      "information security compliance",
+      "revenue tracking"
+     ],
+     "ml_job_parser": {
+      "descriptionTeaser": "Seeking a Managing Consultant to drive Services Business Development within Mastercard\u2019s South Asia team. Lead client engagement at senior management level, manage the sales process, and oversee project delivery. Ideal for candidates with consulting or payments/card experience and strong communication and analytical skills.",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p...",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a\u00a0sustainable\u00a0economy where everyone can prospe"
+     },
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 72.88261,
+        "lat": 19.07283
+       },
+       "location": "Mumbai, India, 400059"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Consulting"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "networking",
+      "observability",
+      "kubernetes",
+      "bash",
+      "aws",
+      "collaboration",
+      "ci/cd",
+      "go",
+      "terraform",
+      "python",
+      "cloud security",
+      "gitops",
+      "troubleshooting",
+      "communication"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "We are looking for a Lead Software Engineer to shape and evolve the cloud foundation that powers Mastercard's Global Open Banking platform. Join us in solving large-scale infrastructure challenges and building secure cloud platforms that support millions of financial interactions.",
+     "state": "",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-284367",
+     "city": "Navi Mumbai",
+     "latitude": "19.03681",
+     "multi_location": [
+      "Navi Mumbai, India, 400708"
+     ],
+     "address": "1101 Floor 11, Building no 9, Gigaplex Estate Private Limited, Mindspace, Airoli ( W ), Navi Mumbai- 400708, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Navi-Mumbai-India-Finicity/Lead-Software-Engineer_R-284367/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "We are looking for a Lead Software Engineer to shape and evolve the cloud foundation that powers Mastercard's Global Open Banking platform. Join us in solving large-scale infrastructure challenges and building secure cloud platforms that support millions of financial interactions.",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Navi Mumbai",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.01582",
+     "jobId": "R-284367",
+     "locale": "en_US",
+     "title": "Lead Software Engineer",
+     "jobSeqNo": "MASRUSR284367EXTERNALENUS",
+     "postedDate": "2026-08-14T00:00:00.000+0000",
+     "dateCreated": "2026-08-10T20:29:39.093+0000",
+     "cityStateCountry": "Navi Mumbai, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Navi Mumbai, India, 400708",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.01582,
+        "lat": 19.03681
+       },
+       "location": "Navi Mumbai, India, 400708"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "python",
+      "sql",
+      "rest services",
+      "rabbitmq",
+      "redis",
+      "software engineering",
+      "git",
+      "unit testing",
+      "integration testing",
+      "code review",
+      "software architecture",
+      "technical decision making",
+      "technical documentation",
+      "jira",
+      "scrum",
+      "golang",
+      "vs code",
+      "react.js",
+      "linux",
+      "hosting machine learning models",
+      "grpc",
+      "mlflow",
+      "databricks",
+      "information security",
+      "stakeholder communication"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Senior Software Engineer will develop secure, scalable software solutions for Mastercard\u2019s Open Finance Analytics team. Collaborate with Data Science and Product teams to deliver innovative solutions. Ideal for candidates with strong software engineering expertise and experience in modern technologi",
+     "state": "",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-289268",
+     "city": "Navi Mumbai",
+     "latitude": "19.03681",
+     "multi_location": [
+      "Navi Mumbai, India, 400708"
+     ],
+     "address": "1101 Floor 11, Building no 9, Gigaplex Estate Private Limited, Mindspace, Airoli ( W ), Navi Mumbai- 400708, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Navi-Mumbai-India-Finicity/Senior-Software-Engineer_R-289268/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Senior Software Engineer will develop secure, scalable software solutions for Mastercard\u2019s Open Finance Analytics team. Collaborate with Data Science and Product teams to deliver innovative solutions. Ideal for candidates with strong software engineering expertise and experience in modern technologies.",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Navi Mumbai",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.01582",
+     "jobId": "R-289268",
+     "locale": "en_US",
+     "title": "Senior Software Engineer",
+     "jobSeqNo": "MASRUSR289268EXTERNALENUS",
+     "postedDate": "2026-09-16T00:00:00.000+0000",
+     "dateCreated": "2026-09-16T20:31:43.997+0000",
+     "cityStateCountry": "Navi Mumbai, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Navi Mumbai, India, 400708",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.01582,
+        "lat": 19.03681
+       },
+       "location": "Navi Mumbai, India, 400708"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "sql",
+      "data pipeline development",
+      "data modeling",
+      "data warehousing",
+      "data governance",
+      "data quality",
+      "cloud data platforms",
+      "databricks",
+      "snowflake",
+      "dbt",
+      "spark",
+      "data transformation",
+      "troubleshooting",
+      "information security",
+      "stakeholder communication",
+      "process improvement",
+      "code review",
+      "documentation standards"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Join our team as a Data Engineer II, where you will design and support scalable data pipelines and products on modern cloud platforms. Collaborate with engineering and business teams to deliver reliable data solutions. Ideal for candidates with strong SQL, data modelling skills, and experience in cl",
+     "state": "",
+     "siteType": "external",
+     "multi_category": [
+      "AI & Data"
+     ],
+     "reqId": "R-287943",
+     "city": "Navi Mumbai",
+     "latitude": "19.03681",
+     "multi_location": [
+      "Navi Mumbai, India, 400708"
+     ],
+     "address": "1101 Floor 11, Building no 9, Gigaplex Estate Private Limited, Mindspace, Airoli ( W ), Navi Mumbai- 400708, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Navi-Mumbai-India-Finicity/Senior-Data-Engineer_R-287943/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Join our team as a Data Engineer II, where you will design and support scalable data pipelines and products on modern cloud platforms. Collaborate with engineering and business teams to deliver reliable data solutions. Ideal for candidates with strong SQL, data modelling skills, and experience in cloud-based data tools.",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a\u00a0sustainable\u00a0economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Navi Mumbai",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.01582",
+     "jobId": "R-287943",
+     "locale": "en_US",
+     "title": "Data Engineer II",
+     "jobSeqNo": "MASRUSR287943EXTERNALENUS",
+     "postedDate": "2026-10-06T00:00:00.000+0000",
+     "dateCreated": "2026-09-03T16:29:02.551+0000",
+     "cityStateCountry": "Navi Mumbai, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Navi Mumbai, India, 400708",
+     "category": "AI & Data",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.01582,
+        "lat": 19.03681
+       },
+       "location": "Navi Mumbai, India, 400708"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "AI & Data"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "c#",
+      ".net",
+      "api development",
+      "azure",
+      "aws",
+      "web apis",
+      "postgresql",
+      "ci/cd pipelines",
+      "sdlc",
+      "secure coding",
+      "spring boot",
+      "observability",
+      "automation",
+      "production support",
+      "code review",
+      "unit testing",
+      "integration testing",
+      "end-to-end testing",
+      "collaboration",
+      "cross-functional teamwork",
+      "information security",
+      "payments industry knowledge",
+      "microservices architecture",
+      "observability tools",
+      "monitoring tools",
+      "incident response tools",
+      "ai-assisted development"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Seeking a Senior Software Engineer to design, develop, and operate scalable API integrations and backend services for Mastercard\u2019s Open Finance Europe team. You will contribute to system design, deliver production-ready solutions, and collaborate with cross-functional teams. Ideal candidates have st",
+     "state": "",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-289295",
+     "city": "Navi Mumbai",
+     "latitude": "19.03681",
+     "multi_location": [
+      "Navi Mumbai, India, 400708"
+     ],
+     "address": "1101 Floor 11, Building no 9, Gigaplex Estate Private Limited, Mindspace, Airoli ( W ), Navi Mumbai- 400708, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Navi-Mumbai-India-Finicity/Senior-Software-Engineer---Integrations---API-Connectivity_R-289295/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Seeking a Senior Software Engineer to design, develop, and operate scalable API integrations and backend services for Mastercard\u2019s Open Finance Europe team. You will contribute to system design, deliver production-ready solutions, and collaborate with cross-functional teams. Ideal candidates have strong experience in cloud-based backend systems and API development.",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a\u00a0sustainable\u00a0economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Navi Mumbai",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.01582",
+     "jobId": "R-289295",
+     "locale": "en_US",
+     "title": "Senior Software Engineer \u2013 Integrations & API Connectivity",
+     "jobSeqNo": "MASRUSR289295EXTERNALENUS",
+     "postedDate": "2026-08-31T00:00:00.000+0000",
+     "dateCreated": "2026-08-31T12:38:35.117+0000",
+     "cityStateCountry": "Navi Mumbai, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Navi Mumbai, India, 400708",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.01582,
+        "lat": 19.03681
+       },
+       "location": "Navi Mumbai, India, 400708"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "software quality",
+      "jenkins",
+      "java",
+      "defect management",
+      "eclipse",
+      "ci/cd",
+      "technical support",
+      "ui",
+      "json",
+      "maven",
+      "selenium",
+      "jbehave",
+      "git",
+      "bit bucket",
+      "cypress",
+      "spring framework",
+      "security",
+      "sql skills",
+      "full stack",
+      "refactoring",
+      "jmeter",
+      "regression testing",
+      "test automation",
+      "complex data",
+      "karate framework",
+      "cucumber",
+      "testing methods",
+      "system requirements",
+      "user interface",
+      "system interfaces"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Design and develop test automation scenarios to validate system to system interfaces and complete software solutions (for API, UI, performance, compatibility and security tests) - Technology stack - J...",
+     "state": "Mah\u0101r\u0101shtra",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-211833",
+     "city": "Pune",
+     "latitude": "18.51957",
+     "multi_location": [
+      "Pune, India, 411006"
+     ],
+     "address": "Building # 4, 1st Floor, Commerzone, Samrat Ashok Path, Off. Airport Road, Yerwada, Pune- 411006, Mah\u0101r\u0101shtra, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-211833/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Design and develop test automation scenarios to validate system to system interfaces and complete software solutions (for API, UI, performance, compatibility and security tests) - Technology stack - J...",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Pune, Mah\u0101r\u0101shtra",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.85535",
+     "jobId": "R-211833",
+     "locale": "en_US",
+     "title": "Senior Software Engineer",
+     "jobSeqNo": "MASRUSR211833EXTERNALENUS",
+     "postedDate": "2025-01-29T00:00:00.000+0000",
+     "dateCreated": "2024-01-02T13:33:39.645+0000",
+     "cityStateCountry": "Pune, Mah\u0101r\u0101shtra, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Pune, India, 411006",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.85535,
+        "lat": 18.51957
+       },
+       "location": "Pune, India, 411006"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "software development",
+      "software quality",
+      "agile methodology",
+      "maven",
+      "integration testing",
+      "junit",
+      "version control",
+      "java",
+      "linux",
+      "data virtualization",
+      "code analysis",
+      "test automation",
+      "cloud",
+      "testng",
+      "shell scripting",
+      "sql",
+      "git",
+      "ui",
+      "json",
+      "unix",
+      "http",
+      "xml",
+      "redhat",
+      "development process",
+      "selenium webdriver",
+      "cloud-based applications",
+      "security",
+      "bitbucket",
+      "micro-services",
+      "finsim"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Unlike similar quality/testing roles in other organizations, Quality Engineering positions at Mastercard require a firm knowledge and hands on software development skills on par with software develope...",
+     "state": "Mah\u0101r\u0101shtra",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-274181",
+     "city": "Pune",
+     "latitude": "18.51957",
+     "multi_location": [
+      "Pune, India, 411006"
+     ],
+     "address": "Building # 4, 1st Floor, Commerzone, Samrat Ashok Path, Off. Airport Road, Yerwada, Pune- 411006, Mah\u0101r\u0101shtra, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer-II--Software-Engineer-in-Test--_R-274181/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Unlike similar quality/testing roles in other organizations, Quality Engineering positions at Mastercard require a firm knowledge and hands on software development skills on par with software develope...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p...",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe"
+     },
+     "externalApply": false,
+     "cityState": "Pune, Mah\u0101r\u0101shtra",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.85535",
+     "jobId": "R-274181",
+     "locale": "en_US",
+     "title": "Software Engineer II (Software Engineer in Test )",
+     "jobSeqNo": "MASRUSR274181EXTERNALENUS",
+     "postedDate": "2026-03-25T00:00:00.000+0000",
+     "dateCreated": "2026-03-25T16:29:38.594+0000",
+     "cityStateCountry": "Pune, Mah\u0101r\u0101shtra, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Pune, India, 411006",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.85535,
+        "lat": 18.51957
+       },
+       "location": "Pune, India, 411006"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "security",
+      "continuous integration",
+      "cloud",
+      "virtualization",
+      "devops",
+      "software development",
+      "sonar",
+      "agile process",
+      "infrastructure as code",
+      "java",
+      "containerization",
+      "api gateway",
+      "owasp",
+      "mvc",
+      "vulnerability management",
+      "software delivery",
+      "non-functional requirements",
+      "gitflow",
+      "kanban",
+      "sql",
+      "continuous delivery",
+      "architecture guidance",
+      "big data",
+      "javascript",
+      "application programming",
+      "coding",
+      "debugging",
+      "troubleshoot",
+      "anti-patterns",
+      "factory patterns"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Write code to build and enhance applications/services and promote code-reviews, code scanning, and other standard development practices to deliver high-quality artifacts to production. Understands use...",
+     "state": "Mah\u0101r\u0101shtra",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-268000",
+     "city": "Pune",
+     "latitude": "18.51957",
+     "multi_location": [
+      "Pune, India, 411006"
+     ],
+     "address": "Building # 4, 1st Floor, Commerzone, Samrat Ashok Path, Off. Airport Road, Yerwada, Pune- 411006, Mah\u0101r\u0101shtra, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer---Fullstack-Angular---Java-_R-268000/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Write code to build and enhance applications/services and promote code-reviews, code scanning, and other standard development practices to deliver high-quality artifacts to production. Understands use...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p...",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe"
+     },
+     "externalApply": false,
+     "cityState": "Pune, Mah\u0101r\u0101shtra",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.85535",
+     "jobId": "R-268000",
+     "locale": "en_US",
+     "title": "Lead Software Engineer-TS",
+     "jobSeqNo": "MASRUSR268000EXTERNALENUS",
+     "postedDate": "2026-02-25T00:00:00.000+0000",
+     "dateCreated": "2026-01-05T12:28:48.476+0000",
+     "cityStateCountry": "Pune, Mah\u0101r\u0101shtra, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Pune, India, 411006",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.85535,
+        "lat": 18.51957
+       },
+       "location": "Pune, India, 411006"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "software engineer",
+      "java",
+      "software engineering",
+      "coding",
+      "integration testing",
+      "system development",
+      "quality requirements",
+      "information technology",
+      "computer science",
+      "system testing",
+      "security",
+      "test design",
+      "performance testing",
+      "test strategy",
+      "design review",
+      "requirements review",
+      "test coverage",
+      "financial services",
+      "unit testing",
+      "process efficiency",
+      "partnerships",
+      "education",
+      "organizational skills",
+      "collaborative skills",
+      "payments"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Plan, design and develop technical solutions and alternatives to meet business requirements in adherence with MasterCard standards, processes and best practices. Accountable for full systems developme...",
+     "state": "Mah\u0101r\u0101shtra",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-211837",
+     "city": "Pune",
+     "latitude": "18.51957",
+     "multi_location": [
+      "Pune, India, 411006"
+     ],
+     "address": "Building # 4, 1st Floor, Commerzone, Samrat Ashok Path, Off. Airport Road, Yerwada, Pune- 411006, Mah\u0101r\u0101shtra, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-211837/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Plan, design and develop technical solutions and alternatives to meet business requirements in adherence with MasterCard standards, processes and best practices. Accountable for full systems developme...",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Pune, Mah\u0101r\u0101shtra",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.85535",
+     "jobId": "R-211837",
+     "locale": "en_US",
+     "title": "Senior Software Engineer (Java Backend Developer with experience in designing, developing, coding)",
+     "jobSeqNo": "MASRUSR211837EXTERNALENUS",
+     "postedDate": "2026-02-25T00:00:00.000+0000",
+     "dateCreated": "2024-01-02T13:33:39.742+0000",
+     "cityStateCountry": "Pune, Mah\u0101r\u0101shtra, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Pune, India, 411006",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.85535,
+        "lat": 18.51957
+       },
+       "location": "Pune, India, 411006"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    },
+    {
+     "ml_skills": [
+      "software engineering",
+      "integration testing",
+      "system development",
+      "solution architecture",
+      "quality metrics",
+      "development lifecycle",
+      "system testing",
+      "computer science",
+      "performance testing",
+      "information technology",
+      "security",
+      "information systems",
+      "design review",
+      "requirements review",
+      "test coverage",
+      "develop documentation",
+      "unit testing",
+      "financial services",
+      "process efficiency",
+      "compliance audits",
+      "education",
+      "partnerships",
+      "organizational skills",
+      "payments"
+     ],
+     "type": "Full time",
+     "descriptionTeaser": "Partner with Project Managers in implementation of processes per the evolving needs of the team and the solutions. Create detailed cost and time estimates for implementing business solutions, define t...",
+     "state": "Mah\u0101r\u0101shtra",
+     "siteType": "external",
+     "multi_category": [
+      "Engineering"
+     ],
+     "reqId": "R-211836",
+     "city": "Pune",
+     "latitude": "18.51957",
+     "multi_location": [
+      "Pune, India, 411006"
+     ],
+     "address": "Building # 4, 1st Floor, Commerzone, Samrat Ashok Path, Off. Airport Road, Yerwada, Pune- 411006, Mah\u0101r\u0101shtra, India",
+     "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-211836/apply",
+     "ml_job_parser": {
+      "descriptionTeaser": "Partner with Project Managers in implementation of processes per the evolving needs of the team and the solutions. Create detailed cost and time estimates for implementing business solutions, define t...",
+      "descriptionTeaser_ats": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prospe",
+      "descriptionTeaser_keyword": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can pros...",
+      "descriptionTeaser_first200": "Our Purpose. Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can p..."
+     },
+     "externalApply": false,
+     "cityState": "Pune, Mah\u0101r\u0101shtra",
+     "country": "India",
+     "visibilityType": "External",
+     "longitude": "73.85535",
+     "jobId": "R-211836",
+     "locale": "en_US",
+     "title": "Lead Software Engineer (Java Developer)",
+     "jobSeqNo": "MASRUSR211836EXTERNALENUS",
+     "postedDate": "2025-02-19T00:00:00.000+0000",
+     "dateCreated": "2024-01-02T13:33:39.721+0000",
+     "cityStateCountry": "Pune, Mah\u0101r\u0101shtra, India",
+     "jobVisibility": [
+      "external"
+     ],
+     "location": "Pune, India, 411006",
+     "category": "Engineering",
+     "isMultiLocation": true,
+     "multi_location_array": [
+      {
+       "latlong": {
+        "lon": 73.85535,
+        "lat": 18.51957
+       },
+       "location": "Pune, India, 411006"
+      }
+     ],
+     "isMultiCategory": false,
+     "multi_category_array": [
+      {
+       "category": "Engineering"
+      }
+     ],
+     "badge": ""
+    }
+   ],
+   "aggregations": [],
+   "SEARCH_CONFIG": {
+    "contextualSearch": false,
+    "isSuggestionsEnabled": true
+   },
+   "suggestions": {},
+   "ui_skills_selection": null
+  }
+ }
+}

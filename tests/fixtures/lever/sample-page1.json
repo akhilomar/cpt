@@ -1,0 +1,16 @@
+[
+ {
+  "id": "abc-1",
+  "text": "Data Engineer",
+  "categories": {
+   "location": "Bengaluru",
+   "allLocations": [
+    "Bengaluru",
+    "Pune"
+   ]
+  },
+  "hostedUrl": "https://jobs.lever.co/acme/abc-1",
+  "createdAt": 1764201600000,
+  "descriptionPlain": "Spark and Kafka"
+ }
+]

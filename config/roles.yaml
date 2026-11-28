@@ -1,0 +1,50 @@
+# Role matching rules. Edit from the GitHub web or mobile UI; no code change needed.
+# Check a title after an edit with: python -m watcher test-match "<title>"
+
+# Words replaced before matching (title and every phrase below).
+abbreviations: {sr: senior, jr: junior, engg: engineer, eng: engineer, engineering: engineer, mgr: manager}
+
+# Seniority words removed from titles before matching.
+level_tokens: [senior, junior, lead, staff, principal, associate, manager, director, architect,
+               i, ii, iii, iv, "1", "2", "3", l3, l4, l5, sde, sde1, sde2, sde3]
+
+# A title containing one of these (as whole words) is accepted.
+synonyms: [data engineer, big data engineer, big data developer, etl developer, data platform engineer,
+           analytics engineer, data pipeline engineer, data integration engineer, spark engineer,
+           databricks engineer, snowflake engineer, cloud data engineer, azure data engineer,
+           aws data engineer, gcp data engineer]
+
+# A title containing one of these is rejected, unless it also contains a synonym or the
+# description is stack-heavy (then it goes to reports/near_misses.md).
+exclude: [data scientist, data entry, intern, internship, sales, data analyst]
+
+# Fuzzy matching: a title with exactly a synonym's words is accepted; a title scoring at least
+# review_threshold against a synonym goes to near-misses.
+fuzzy: {threshold: 88, review_threshold: 75, allow_extra_words: []}
+
+# Titles accepted only when the description has at least generic_min_keywords stack keywords.
+generic_titles: [software engineer, engineer, platform engineer, backend engineer,
+                 developer, software developer]
+stack_keywords: [spark, pyspark, airflow, kafka, dbt, snowflake, databricks, bigquery, synapse,
+                 adf, etl, data pipeline]
+generic_min_keywords: 3          # N for the generic+stack rule
+exclude_override_min_keywords: 3 # M for the exclude-override rule
+
+# Sites that can filter by country (Jibe, Phenom) are asked for this country only, which makes
+# runs much smaller. Leave empty to fetch every country. The locations list below still checks
+# every job.
+search_country: India
+
+# A job is kept only if its location contains one of these.
+locations: [india, bengaluru, bangalore, banglore, hyderabad, pune, gurugram, gurgaon, noida, mumbai,
+            navi mumbai, chennai, remote - india]
+
+# Headings that start a posting's requirements section. The text after the first one found is
+# shown as the "requirements:" line in the push. Add the heading a company uses if it is missing.
+requirement_headings: ["requirements:", "qualifications:", basic qualifications, minimum qualifications,
+                       preferred qualifications, must-have qualifications, must haves, "what you'll need",
+                       "what we're looking for", who you are, all about you, what you bring, skills required]
+
+# Workday is searched with each of these terms. A new synonym reaches Workday companies only if
+# one of these terms matches it. Changing this list re-baselines Workday companies quietly.
+workday_search_terms: [data, etl, analytics, spark, snowflake]
