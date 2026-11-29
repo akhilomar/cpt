@@ -76,7 +76,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-11-29",
     "last_error": null,
-    "last_job_count": 210,
+    "last_job_count": 209,
     "last_success": "2026-11-29"
   },
   "Thoughtworks": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-11-29",
     "last_error": null,
-    "last_job_count": 299,
+    "last_job_count": 301,
     "last_success": "2026-11-29"
   }
 }

@@ -10821,6 +10821,13 @@
         "title": "sr finance executive",
         "url": "https://careers.unilever.com/en/job/devi-hosur/sr-finance-executive/34155/103501857568"
       },
+      "sitemap:https://careers.unilever.com/en/job/dubai/process-engineer-intern/34155/103952363072": {
+        "decision": "reject",
+        "first_seen": "2026-11-29T17:44+00:00",
+        "rule": "exclude",
+        "title": "process engineer intern",
+        "url": "https://careers.unilever.com/en/job/dubai/process-engineer-intern/34155/103952363072"
+      },
       "sitemap:https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-comercial-2027-1/34155/102526840224": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -11324,6 +11331,13 @@
         "rule": null,
         "title": "automation technician",
         "url": "https://careers.unilever.com/en/job/jeddah/automation-technician/34155/101948406800"
+      },
+      "sitemap:https://careers.unilever.com/en/job/jeddah/mechanical-maintenance-technician/34155/103952363040": {
+        "decision": "reject",
+        "first_seen": "2026-11-29T17:44+00:00",
+        "rule": "none",
+        "title": "mechanical maintenance technician",
+        "url": "https://careers.unilever.com/en/job/jeddah/mechanical-maintenance-technician/34155/103952363040"
       },
       "sitemap:https://careers.unilever.com/en/job/jefferson-city/automation-and-controls-specialist-2nd-shift/34155/99415495936": {
         "decision": "baseline",
