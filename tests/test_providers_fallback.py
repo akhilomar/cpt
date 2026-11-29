@@ -99,6 +99,9 @@ class _Page:
     def wait_for_load_state(self, *a):
         pass
 
+    def wait_for_selector(self, *a, **k):
+        pass
+
     def wait_for_timeout(self, ms):
         self.waits += 1
 

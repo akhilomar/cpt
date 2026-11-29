@@ -38,7 +38,9 @@ def fetch(company, http, roles) -> list[Job]:
             browser = pw.chromium.launch()
         page = browser.new_page(user_agent=http.client.headers["User-Agent"])
         try:
-            page.goto(company.careers_url, wait_until="networkidle")
+            # Wait for the job list, not "network idle": some sites (Thoughtworks from GitHub) never go idle.
+            page.goto(company.careers_url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_selector(sel["item"], state="attached", timeout=60000)
             read(page)
             for n in range(MAX_PAGES):
                 nxt = page.query_selector(sel["next"]) if sel.get("next") else None
