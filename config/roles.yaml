@@ -41,7 +41,7 @@ locations: [india, bengaluru, bangalore, banglore, hyderabad, pune, gurugram, gu
 
 # Headings that start a posting's requirements section. The text after the first one found is
 # shown as the "requirements:" line in the push. Add the heading a company uses if it is missing.
-requirement_headings: ["requirements:", "qualifications:", basic qualifications, minimum qualifications,
+requirement_headings: ["required qualifications, capabilities, and skills", "requirements:", "qualifications:", basic qualifications, minimum qualifications,
                        preferred qualifications, must-have qualifications, must haves, "what you'll need",
                        "what we're looking for", who you are, all about you, what you bring, skills required]
 

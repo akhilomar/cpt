@@ -2255,13 +2255,6 @@
         "title": "Global AI/ML Engineer Senior Manager",
         "url": "https://careers.bcg.com/global/en/job/60238"
       },
-      "phenom:60240": {
-        "decision": "baseline",
-        "first_seen": "2026-11-28T19:15+00:00",
-        "rule": null,
-        "title": "Global Data Engineer Senior Specialist",
-        "url": "https://careers.bcg.com/global/en/job/60240"
-      },
       "phenom:60247": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -5030,13 +5023,6 @@
         "rule": null,
         "title": "Fraud Specialist I",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807112"
-      },
-      "oraclecloud:210807361": {
-        "decision": "baseline",
-        "first_seen": "2026-11-28T19:15+00:00",
-        "rule": null,
-        "title": "Data Engineer III",
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807361"
       },
       "oraclecloud:210807419": {
         "decision": "baseline",
