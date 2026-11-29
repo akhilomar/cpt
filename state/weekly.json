@@ -1,5 +1,8 @@
 {
-  "companies_checked": 18,
+  "companies_checked": 30,
+  "failures": 1,
+  "jobs_seen": 2,
   "last_digest_at": "2026-11-28T19:15+00:00",
-  "runs": 2
+  "matches": 2,
+  "runs": 3
 }

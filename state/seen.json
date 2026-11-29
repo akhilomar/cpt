@@ -2255,6 +2255,13 @@
         "title": "Global AI/ML Engineer Senior Manager",
         "url": "https://careers.bcg.com/global/en/job/60238"
       },
+      "phenom:60240": {
+        "decision": "accept",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": "synonym",
+        "title": "Global Data Engineer Senior Specialist",
+        "url": "https://careers.bcg.com/global/en/job/60240"
+      },
       "phenom:60247": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -2667,6 +2674,768 @@
         "rule": null,
         "title": "India Travel Manager",
         "url": "https://careers.bcg.com/global/en/job/67703"
+      }
+    }
+  },
+  "Bain": {
+    "baseline_done": true,
+    "fingerprint": "playwright|https://www.bain.com/careers/find-a-role/?filters=offices(276,275)|",
+    "jobs": {
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=100086": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate \u2013 Gen AI Full stack Engineer",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=100086"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=101807": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - TMT",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=101807"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=101827": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Lead, Software Engineering\u200b",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=101827"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=102140": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - Financial Services",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=102140"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=103685": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate \u2013 Data Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=103685"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=103686": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate \u2013 Data Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=103686"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=103899": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader- People & ORG (Data Statistician)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=103899"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=10397": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate Consultant",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=10397"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=10409": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Consultant",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=10409"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=10433": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Junior Consultant",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=10433"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=10439": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Manager",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=10439"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=104624": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate, Viz CoE (GenAI FullStack)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=104624"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=104709": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - Mergers & Acquisitions CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=104709"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=104710": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - Mergers & Acquisitions CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=104710"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=104861": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate \u2013 Data Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=104861"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=104909": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - AI ML Engineer (Consumer Products AI)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=104909"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=105042": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Specialist, PPK Reporting & Analytics CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=105042"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=105127": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate \u2013 Data Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=105127"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=105837": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - AI Engineer (CTE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=105837"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=106040": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - AMS(Airline/Realestate/Paper & Packaging)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=106040"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=106052": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "APAC Practice Manager \u2013 Regional Commercial Operations, FS",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=106052"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=106447": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- ENR",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=106447"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=106449": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - ENR (O&G And Mining)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=106449"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107132": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Software Engineer, Tech Solutions",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107132"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107185": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- PEG (AI Solutions Engineer)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107185"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107186": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - Full Stack Developer(PEG)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107186"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107250": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager, Finance",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107250"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107447": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Manager, MarTech (FRWD)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107447"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107537": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Staff Engineer I, TSG Infrastructure",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107537"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=107698": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate \u2013 Data Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=107698"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=108629": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "PPK - Senior Knowledge Specialist (Retail)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=108629"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=108815": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate \u2013 Full Stack AI Engineer",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=108815"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=108897": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager \u2013 Corporate Finance CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=108897"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=108933": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Engineer, TSG Software Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=108933"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109017": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager, Digital Learning (Design) (m/f/d)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109017"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109091": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Staff Engineer I, Software Engineering (f/m/d)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109091"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109140": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Presentation Designer (Coordinator / Japanese Speaking) - Junior to mid-level",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109140"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109228": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader- Healthcare (MedTech)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109228"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109230": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager - Mergers & Acquisitions CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109230"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109386": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- Full-Stack Engineer(Retail)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109386"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109619": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Manager/Director - Product, Survey CoE, PEG Alpha",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109619"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109620": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Manager- Product, Survey CoE, PEG Alpha",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109620"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109708": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager, APAC Client Risk",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109708"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109709": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- AMS",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109709"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109757": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager/Senior Manager - Product, Survey CoE, PEG Alpha",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109757"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109759": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager - Portfolio Engineering, Survey CoE, PEG Alpha",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109759"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109846": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate \u2013 Data Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109846"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109847": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate (CCA) - Customer CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109847"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109856": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader (CEO Forum & Podcast Team) - Strategy & Transformation CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109856"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109857": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader (IP & Delivery) - Strategy & Transformation CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109857"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109895": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager, CRM Optimization & Innovation",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109895"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109902": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Director, APAC Commercial Contracts and Negotiations",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109902"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109945": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- AI Data Engineer(PEG)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109945"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109946": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- Back end Engineer(PEG)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109946"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109988": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - AMS",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109988"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=109991": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate - AI/Data Engineer (PEG Alpha)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=109991"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110020": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Staff Engineer I, TSG Software Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110020"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110022": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Systems Architect (Staff Architect II), TSG Software Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110022"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110069": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Engineer, TSG Software Quality Assurance",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110069"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110070": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager, TSG Data Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110070"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110097": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- AI Data Engineer(Retail)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110097"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110200": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Intern - HR",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110200"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110254": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader (CAT) - Customer CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110254"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110259": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - ENR",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110259"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110452": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate\u2013 AMS Tech",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110452"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110454": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader \u2013 AMS Aviation",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110454"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110455": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader \u2013 AMS Aviation",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110455"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110457": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader - AMS",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110457"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110462": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Lead, AI Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110462"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110771": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- Vector(Tech and AI Strategy)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110771"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110772": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- Vector(Commercial CD)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110772"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110773": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- Vector(Generalist)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110773"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110774": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate- Vector(IP)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110774"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=110776": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate - AI Engineer (PEG Alpha)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=110776"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111000": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Expert Senior Manager, AI Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111000"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111047": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Director, Revenue",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111047"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111054": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Practice Consultant",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111054"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111075": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate, Reporting and Analytics",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111075"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111173": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager(Full stack), CP",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111173"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111280": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate (CE) - Customer CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111280"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111284": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader (CE) - Customer CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111284"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111346": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate, Global Travel & Expense ( Japanese Language Expert/ 12 month contract )",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111346"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111374": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader (Commercial Acceleration) - Performance Improvement CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111374"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111437": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Analyst - Healthcare COE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111437"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111931": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate Engineer, TSG Software Quality Assurance",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111931"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112008": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate Full Stack \u2013 Consumer Products AI",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112008"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112115": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate \u2013 Backend Engineer (Data Business CoE)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112115"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112177": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - ENR",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112177"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112195": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Lead, Platform Engineering",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112195"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112246": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader (Net Working Capital) - Performance Improvement CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112246"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112264": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Director, Market Reputation",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112264"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112291": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate Data Engineer \u2013 Consumer Products AI",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112291"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112292": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Senior Associate Devops \u2013 Consumer Products AI",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112292"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112363": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Manager Assistant",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112363"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112461": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate \u2013 Corporate Finance CoE",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112461"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112491": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Lead, Data Science",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112491"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112655": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Expert Manager, Digital Marketing (E-commerce/ Quick Commerce)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112655"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112679": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "PPK - Senior Analyst",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112679"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112908": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Lead - PEG (APAC)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112908"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=112910": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - ENR (Capital Projects)",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=112910"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=90399": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - Financial Services",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=90399"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=95038": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader- ENR",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=95038"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=98770": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Project Leader- Financial Services",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=98770"
+      },
+      "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=99816": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate - ENR",
+        "url": "https://www.bain.com/careers/find-a-role/position/?jobid=99816"
+      },
+      "playwright:https://www.bain.com/careers/work-with-us/internships-programs/associate-consultant-internship/": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Associate Consultant Internship",
+        "url": "https://www.bain.com/careers/work-with-us/internships-programs/associate-consultant-internship/"
+      },
+      "playwright:https://www.bain.com/careers/work-with-us/internships-programs/experience-bain/": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "ExperienceBain",
+        "url": "https://www.bain.com/careers/work-with-us/internships-programs/experience-bain/"
+      },
+      "playwright:https://www.bain.com/careers/work-with-us/internships-programs/summer-associate/": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Summer Associate",
+        "url": "https://www.bain.com/careers/work-with-us/internships-programs/summer-associate/"
+      },
+      "playwright:https://www.bain.com/careers/work-with-us/internships-programs/true-north-scholarship-for-women-india/": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "True North: Scholarship for Women - India",
+        "url": "https://www.bain.com/careers/work-with-us/internships-programs/true-north-scholarship-for-women-india/"
       }
     }
   },
@@ -3858,6 +4627,1034 @@
       }
     }
   },
+  "Goldman Sachs": {
+    "baseline_done": true,
+    "fingerprint": "playwright|https://higher.gs.com/results?LOCATION=Bengaluru|Hyderabad|Mumbai&page=1&sort=RELEVANCE",
+    "jobs": {
+      "playwright:https://higher.gs.com/roles/108692": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Compliance Engineering - Software Engineer - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/108692"
+      },
+      "playwright:https://higher.gs.com/roles/118295": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Operational Risk - Vice President - Hyderabad",
+        "url": "https://higher.gs.com/roles/118295"
+      },
+      "playwright:https://higher.gs.com/roles/119432": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Risk-Hyderabad-Vice President-Analytics & Reporting",
+        "url": "https://higher.gs.com/roles/119432"
+      },
+      "playwright:https://higher.gs.com/roles/121416": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management, Public, MAS, Portfolio Management & Risk, Analyst, Bengaluru",
+        "url": "https://higher.gs.com/roles/121416"
+      },
+      "playwright:https://higher.gs.com/roles/121668": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Operational Risk - Vice President - Hyderabad",
+        "url": "https://higher.gs.com/roles/121668"
+      },
+      "playwright:https://higher.gs.com/roles/121730": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets, Investment Banking, India Advisory, Vice President, Mumbai",
+        "url": "https://higher.gs.com/roles/121730"
+      },
+      "playwright:https://higher.gs.com/roles/122272": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Engineering- Tech Risk - Bengaluru - Vice President - Risk Governance",
+        "url": "https://higher.gs.com/roles/122272"
+      },
+      "playwright:https://higher.gs.com/roles/122565": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/122565"
+      },
+      "playwright:https://higher.gs.com/roles/122958": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Compliance-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/122958"
+      },
+      "playwright:https://higher.gs.com/roles/123890": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Sales & Marketing Tech-Hyderabad-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/123890"
+      },
+      "playwright:https://higher.gs.com/roles/124275": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "AWM Public - Client Solution Group (CSG) Management & Strategy - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/124275"
+      },
+      "playwright:https://higher.gs.com/roles/124448": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management , Private Bank Lending, Underwriting, Associate, Bengaluru",
+        "url": "https://higher.gs.com/roles/124448"
+      },
+      "playwright:https://higher.gs.com/roles/124521": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Transaction Banking and Other-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/124521"
+      },
+      "playwright:https://higher.gs.com/roles/124627": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management Operations - PWM Ops Workflows & Configuration - Senior Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/124627"
+      },
+      "playwright:https://higher.gs.com/roles/125014": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/125014"
+      },
+      "playwright:https://higher.gs.com/roles/126158": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management-Bengaluru-Chat Process -Digital Operations - Specialist",
+        "url": "https://higher.gs.com/roles/126158"
+      },
+      "playwright:https://higher.gs.com/roles/143298": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets, Mortgage Loan Engineering Lead, Vice President, Mumbai",
+        "url": "https://higher.gs.com/roles/143298"
+      },
+      "playwright:https://higher.gs.com/roles/143636": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management - BENGALURU- US Deposits P&R(MM&R) Delivery Specialist",
+        "url": "https://higher.gs.com/roles/143636"
+      },
+      "playwright:https://higher.gs.com/roles/145565": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Direct to Consumer - Bengaluru- US Deposits - Complaints",
+        "url": "https://higher.gs.com/roles/145565"
+      },
+      "playwright:https://higher.gs.com/roles/146230": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset and Wealth Management-Bengaluru- WFM(RTA)",
+        "url": "https://higher.gs.com/roles/146230"
+      },
+      "playwright:https://higher.gs.com/roles/154832": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers - CA Freshers May 2026 - Analyst - Bengaluru/Hyderabad",
+        "url": "https://higher.gs.com/roles/154832"
+      },
+      "playwright:https://higher.gs.com/roles/157128": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Internal Audit - GBM Tech Audit - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/157128"
+      },
+      "playwright:https://higher.gs.com/roles/157298": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM Private - BAP : Deal Solutions - Ratings Advisory : Analyst : Bengaluru",
+        "url": "https://higher.gs.com/roles/157298"
+      },
+      "playwright:https://higher.gs.com/roles/160621": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management, Private Credit Investing, Associate, Mumbai",
+        "url": "https://higher.gs.com/roles/160621"
+      },
+      "playwright:https://higher.gs.com/roles/165704": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Engineering Division - Data Quality & Governance - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/165704"
+      },
+      "playwright:https://higher.gs.com/roles/167078": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax - Tax Engineering - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/167078"
+      },
+      "playwright:https://higher.gs.com/roles/168826": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/168826"
+      },
+      "playwright:https://higher.gs.com/roles/169324": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
+        "url": "https://higher.gs.com/roles/169324"
+      },
+      "playwright:https://higher.gs.com/roles/171543": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/171543"
+      },
+      "playwright:https://higher.gs.com/roles/174641": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management (Private)\u2013 Real Estate Asset Management Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/174641"
+      },
+      "playwright:https://higher.gs.com/roles/174820": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/174820"
+      },
+      "playwright:https://higher.gs.com/roles/176006": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Systematic Credit - Quantitative Engineering - VP - Bengaluru",
+        "url": "https://higher.gs.com/roles/176006"
+      },
+      "playwright:https://higher.gs.com/roles/176009": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Systematic Credit - Quantitative Engineering - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/176009"
+      },
+      "playwright:https://higher.gs.com/roles/176088": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - TxB Platform Eng - Bengaluru - Vice President - Software Engineering",
+        "url": "https://higher.gs.com/roles/176088"
+      },
+      "playwright:https://higher.gs.com/roles/176626": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management- WIS Quantitative Equity Solutions Client Portfolio Management- Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/176626"
+      },
+      "playwright:https://higher.gs.com/roles/178287": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers - Valuation Control - Senior Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/178287"
+      },
+      "playwright:https://higher.gs.com/roles/178978": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management - GS Family Office - Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/178978"
+      },
+      "playwright:https://higher.gs.com/roles/179371": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering - Fiduciary Oversight Model Eng - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/179371"
+      },
+      "playwright:https://higher.gs.com/roles/179689": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/179689"
+      },
+      "playwright:https://higher.gs.com/roles/179747": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Engineering-Bengaluru-Vice President-Technical Program Manager",
+        "url": "https://higher.gs.com/roles/179747"
+      },
+      "playwright:https://higher.gs.com/roles/181825": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Engineering-L2-Hyderabad-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/181825"
+      },
+      "playwright:https://higher.gs.com/roles/181950": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Engineering-L2-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/181950"
+      },
+      "playwright:https://higher.gs.com/roles/182047": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/182047"
+      },
+      "playwright:https://higher.gs.com/roles/182193": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Public Dept-Bengaluru-VP-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/182193"
+      },
+      "playwright:https://higher.gs.com/roles/182980": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/182980"
+      },
+      "playwright:https://higher.gs.com/roles/183217": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Prime Services Custody Engineering - Bengaluru - Vice President - Software Engineering",
+        "url": "https://higher.gs.com/roles/183217"
+      },
+      "playwright:https://higher.gs.com/roles/183283": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers - Investment Accounting - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/183283"
+      },
+      "playwright:https://higher.gs.com/roles/183411": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Internal Audit - Technology Audit - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/183411"
+      },
+      "playwright:https://higher.gs.com/roles/183541": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/183541"
+      },
+      "playwright:https://higher.gs.com/roles/183844": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax-Project Management-Vice President-Bengaluru",
+        "url": "https://higher.gs.com/roles/183844"
+      },
+      "playwright:https://higher.gs.com/roles/184063": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Transaction Banking Technology - Bengaluru - Vice President - Data Engineering",
+        "url": "https://higher.gs.com/roles/184063"
+      },
+      "playwright:https://higher.gs.com/roles/184665": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - TxB - Project Management - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/184665"
+      },
+      "playwright:https://higher.gs.com/roles/184675": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "AWM Management- CSG- Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/184675"
+      },
+      "playwright:https://higher.gs.com/roles/184878": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/184878"
+      },
+      "playwright:https://higher.gs.com/roles/184979": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Human Capital Management-Hyderabad-Analyst-HRIS",
+        "url": "https://higher.gs.com/roles/184979"
+      },
+      "playwright:https://higher.gs.com/roles/185193": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers-Regulatory Controllers-Senior Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/185193"
+      },
+      "playwright:https://higher.gs.com/roles/185332": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth management - Marcus Delivery - US Deposits Delivery - Analyst -Bengaluru",
+        "url": "https://higher.gs.com/roles/185332"
+      },
+      "playwright:https://higher.gs.com/roles/185513": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Loan Management & Due Diligence - CRE - Vice President- Bengaluru",
+        "url": "https://higher.gs.com/roles/185513"
+      },
+      "playwright:https://higher.gs.com/roles/185534": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2 Forward Deployment Engineering-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/185534"
+      },
+      "playwright:https://higher.gs.com/roles/185869": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers-Product Controllers- Snr Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/185869"
+      },
+      "playwright:https://higher.gs.com/roles/185870": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/185870"
+      },
+      "playwright:https://higher.gs.com/roles/185889": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Public Dept-Bengaluru-Vice President-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/185889"
+      },
+      "playwright:https://higher.gs.com/roles/186122": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management-Private Lending Services-Associate -Bengaluru",
+        "url": "https://higher.gs.com/roles/186122"
+      },
+      "playwright:https://higher.gs.com/roles/186242": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Internal Audit - Foundational Engineering Auditor - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/186242"
+      },
+      "playwright:https://higher.gs.com/roles/186248": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management- MAS PMR - Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/186248"
+      },
+      "playwright:https://higher.gs.com/roles/186251": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management- MAS PMR - Associate- Bengaluru",
+        "url": "https://higher.gs.com/roles/186251"
+      },
+      "playwright:https://higher.gs.com/roles/186252": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management- MAS PMR- Vice President- Bengaluru",
+        "url": "https://higher.gs.com/roles/186252"
+      },
+      "playwright:https://higher.gs.com/roles/186253": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - MAS Research- Associate- Bengaluru",
+        "url": "https://higher.gs.com/roles/186253"
+      },
+      "playwright:https://higher.gs.com/roles/186312": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Planning & Management - Product Finance - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/186312"
+      },
+      "playwright:https://higher.gs.com/roles/186313": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Planning & Management - Product Finance - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/186313"
+      },
+      "playwright:https://higher.gs.com/roles/186474": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets - Negotiation and Transaction Management - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/186474"
+      },
+      "playwright:https://higher.gs.com/roles/186502": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Mosaic Technology-Hyderabad-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/186502"
+      },
+      "playwright:https://higher.gs.com/roles/186503": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Mosaic Technology-Hyderabad-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/186503"
+      },
+      "playwright:https://higher.gs.com/roles/186504": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Mosaic Technology-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/186504"
+      },
+      "playwright:https://higher.gs.com/roles/186704": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking and Market Operations - TxB Ops Enablement-Vice President-Bengaluru",
+        "url": "https://higher.gs.com/roles/186704"
+      },
+      "playwright:https://higher.gs.com/roles/186705": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations-TxB Ops Enablement-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/186705"
+      },
+      "playwright:https://higher.gs.com/roles/186814": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/186814"
+      },
+      "playwright:https://higher.gs.com/roles/187138": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Planning & Management-Bengaluru-Senior Analyst-Procurement / Purchasing",
+        "url": "https://higher.gs.com/roles/187138"
+      },
+      "playwright:https://higher.gs.com/roles/187140": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Planning & Management-Bengaluru-Analyst-Product Management",
+        "url": "https://higher.gs.com/roles/187140"
+      },
+      "playwright:https://higher.gs.com/roles/187229": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management, Private Credit, Asset Finance, Analyst, Bengaluru",
+        "url": "https://higher.gs.com/roles/187229"
+      },
+      "playwright:https://higher.gs.com/roles/187231": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Reg Reporting - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/187231"
+      },
+      "playwright:https://higher.gs.com/roles/187232": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Reg Reporting - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/187232"
+      },
+      "playwright:https://higher.gs.com/roles/187235": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - Platform Management - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/187235"
+      },
+      "playwright:https://higher.gs.com/roles/187271": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-Private Bank Underwriting- Associate- Bengaluru",
+        "url": "https://higher.gs.com/roles/187271"
+      },
+      "playwright:https://higher.gs.com/roles/187273": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-Private Bank Underwriting- Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/187273"
+      },
+      "playwright:https://higher.gs.com/roles/187325": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Internal Audit - Business Audit - Senior Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/187325"
+      },
+      "playwright:https://higher.gs.com/roles/187345": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Risk-Operational Risk-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/187345"
+      },
+      "playwright:https://higher.gs.com/roles/187747": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-PWM WSS Asia- Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/187747"
+      },
+      "playwright:https://higher.gs.com/roles/187879": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations- Dcs & Listed Derivatives Ops-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/187879"
+      },
+      "playwright:https://higher.gs.com/roles/187881": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations- BD Services -Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/187881"
+      },
+      "playwright:https://higher.gs.com/roles/187886": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets -FCO Franchise-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/187886"
+      },
+      "playwright:https://higher.gs.com/roles/187887": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets -FCO Franchise-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/187887"
+      },
+      "playwright:https://higher.gs.com/roles/187892": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking and Market Operations - FCO Analytics - Analyst - Hyderabad",
+        "url": "https://higher.gs.com/roles/187892"
+      },
+      "playwright:https://higher.gs.com/roles/187893": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking and Market Operations - FCO Analytics - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/187893"
+      },
+      "playwright:https://higher.gs.com/roles/187894": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking and Market Operations - FCO Analytics - Associate - Hyderabad",
+        "url": "https://higher.gs.com/roles/187894"
+      },
+      "playwright:https://higher.gs.com/roles/187895": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets- FCO Prime-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/187895"
+      },
+      "playwright:https://higher.gs.com/roles/187896": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets - Dcs & Listed Derivatives Ops-Senior Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/187896"
+      },
+      "playwright:https://higher.gs.com/roles/187975": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Software Engineer - Global Investment Research - Vice President",
+        "url": "https://higher.gs.com/roles/187975"
+      },
+      "playwright:https://higher.gs.com/roles/187976": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Software Engineer, Global Investment Research, Agentic Systems",
+        "url": "https://higher.gs.com/roles/187976"
+      },
+      "playwright:https://higher.gs.com/roles/188008": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/188008"
+      },
+      "playwright:https://higher.gs.com/roles/188016": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Planning & Management-Bengaluru-Vice President-Procurement / Purchasing",
+        "url": "https://higher.gs.com/roles/188016"
+      },
+      "playwright:https://higher.gs.com/roles/188065": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/188065"
+      },
+      "playwright:https://higher.gs.com/roles/188066": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Fundamental Equities Strats-Bengaluru-Vice President-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/188066"
+      },
+      "playwright:https://higher.gs.com/roles/188067": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Investment Research-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/188067"
+      },
+      "playwright:https://higher.gs.com/roles/188114": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-Private Bank Underwriting- Associate- Bengaluru",
+        "url": "https://higher.gs.com/roles/188114"
+      },
+      "playwright:https://higher.gs.com/roles/188162": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/188162"
+      },
+      "playwright:https://higher.gs.com/roles/188216": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - AM Digital Technology-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/188216"
+      },
+      "playwright:https://higher.gs.com/roles/188217": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Web Platform Enablement-Bengaluru-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/188217"
+      },
+      "playwright:https://higher.gs.com/roles/188455": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/188455"
+      },
+      "playwright:https://higher.gs.com/roles/188546": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking and Market Operations-Exotic Trade Review-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/188546"
+      },
+      "playwright:https://higher.gs.com/roles/188548": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Equities Execution Client Ops- Associate \u2013 Hyderabad",
+        "url": "https://higher.gs.com/roles/188548"
+      },
+      "playwright:https://higher.gs.com/roles/188550": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Equities Execution Client Ops - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/188550"
+      },
+      "playwright:https://higher.gs.com/roles/188557": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets - Securities Settlements Group - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/188557"
+      },
+      "playwright:https://higher.gs.com/roles/188575": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad",
+        "url": "https://higher.gs.com/roles/188575"
+      },
+      "playwright:https://higher.gs.com/roles/188594": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax Operations-Tax Information Reporting-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/188594"
+      },
+      "playwright:https://higher.gs.com/roles/188595": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax Operations-Tax Information Reporting-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/188595"
+      },
+      "playwright:https://higher.gs.com/roles/188596": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax Operations-Tax Information Reporting-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/188596"
+      },
+      "playwright:https://higher.gs.com/roles/188597": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax Operations-Tax Information Reporting-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/188597"
+      },
+      "playwright:https://higher.gs.com/roles/188636": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Hyderabad-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/188636"
+      },
+      "playwright:https://higher.gs.com/roles/188637": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Hyderabad-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/188637"
+      },
+      "playwright:https://higher.gs.com/roles/188638": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "The Core Engineering-L2-Hyderabad-Analyst-Software Engineering",
+        "url": "https://higher.gs.com/roles/188638"
+      },
+      "playwright:https://higher.gs.com/roles/188786": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers - Regulatory Controllers - Vice President - Bengaluru",
+        "url": "https://higher.gs.com/roles/188786"
+      },
+      "playwright:https://higher.gs.com/roles/188821": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets - Otc & Repo Collateral Management - Associate - Bengaluru",
+        "url": "https://higher.gs.com/roles/188821"
+      },
+      "playwright:https://higher.gs.com/roles/188826": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Credit Sales & Trading Svcs - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/188826"
+      },
+      "playwright:https://higher.gs.com/roles/188827": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Market Operations - Fx Trading Services - Associate- Bengaluru",
+        "url": "https://higher.gs.com/roles/188827"
+      },
+      "playwright:https://higher.gs.com/roles/188830": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets - FIS Sales&Trading Svcs - Associate - Hyderabad",
+        "url": "https://higher.gs.com/roles/188830"
+      },
+      "playwright:https://higher.gs.com/roles/188834": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Global Banking & Markets Operations - Liquidity Trade Management - Associate- Hyderabad",
+        "url": "https://higher.gs.com/roles/188834"
+      },
+      "playwright:https://higher.gs.com/roles/188884": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - AM Alts Pvt KYC Group - Vice President - Hyderabad",
+        "url": "https://higher.gs.com/roles/188884"
+      },
+      "playwright:https://higher.gs.com/roles/188886": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management-AM Alts Pvt Loan Data Quality-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/188886"
+      },
+      "playwright:https://higher.gs.com/roles/188892": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management Operations -Client Billing- Senior Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/188892"
+      },
+      "playwright:https://higher.gs.com/roles/188893": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - -Retail SMA Oversight - Associate - Hyderabad",
+        "url": "https://higher.gs.com/roles/188893"
+      },
+      "playwright:https://higher.gs.com/roles/188989": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM-Bengaluru-Associate-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/188989"
+      },
+      "playwright:https://higher.gs.com/roles/189171": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management -Reg Middle Office - Shared - Analyst - Hyderabad",
+        "url": "https://higher.gs.com/roles/189171"
+      },
+      "playwright:https://higher.gs.com/roles/189174": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - Institutional Oversight Shared - Senior Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/189174"
+      },
+      "playwright:https://higher.gs.com/roles/189175": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - AM Client Implementation - Senior Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/189175"
+      },
+      "playwright:https://higher.gs.com/roles/189177": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management - Multi Asset \u2013 Shared - Senior Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/189177"
+      },
+      "playwright:https://higher.gs.com/roles/189179": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Corporate Treasury Operations-CT Settlements-Analyst-Bengaluru",
+        "url": "https://higher.gs.com/roles/189179"
+      },
+      "playwright:https://higher.gs.com/roles/189275": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "GBM-Bengaluru-Vice President-Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/189275"
+      },
+      "playwright:https://higher.gs.com/roles/189298": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management - Alternative Capital Market - Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/189298"
+      },
+      "playwright:https://higher.gs.com/roles/189401": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Asset & Wealth Management Operation Trade Management -Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/189401"
+      },
+      "playwright:https://higher.gs.com/roles/189478": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/189478"
+      },
+      "playwright:https://higher.gs.com/roles/189479": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/189479"
+      },
+      "playwright:https://higher.gs.com/roles/189668": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/189668"
+      },
+      "playwright:https://higher.gs.com/roles/189669": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Tax-Core Tax Process Management-Associate-Bengaluru",
+        "url": "https://higher.gs.com/roles/189669"
+      },
+      "playwright:https://higher.gs.com/roles/189684": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Internal Audit, Regional Audit Mumbai \u2013 Business Auditor, Vice President, Mumbai",
+        "url": "https://higher.gs.com/roles/189684"
+      },
+      "playwright:https://higher.gs.com/roles/189852": {
+        "decision": "baseline",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": null,
+        "title": "Controllers-Product Controllers-Senior Analyst- Bengaluru",
+        "url": "https://higher.gs.com/roles/189852"
+      }
+    }
+  },
   "JPMorgan Chase": {
     "baseline_done": true,
     "fingerprint": "oraclecloud|https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
@@ -5023,6 +6820,13 @@
         "rule": null,
         "title": "Fraud Specialist I",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807112"
+      },
+      "oraclecloud:210807361": {
+        "decision": "accept",
+        "first_seen": "2026-11-29T06:17+00:00",
+        "rule": "synonym",
+        "title": "Data Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807361"
       },
       "oraclecloud:210807419": {
         "decision": "baseline",
