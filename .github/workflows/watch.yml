@@ -47,7 +47,7 @@ jobs:
       - name: Install Playwright if a company needs it
         run: |
           if grep -Eq '^\s*-?\s*provider:\s*playwright' config/companies.yaml; then
-            pip install playwright && python -m playwright install --with-deps chromium
+            pip install playwright==1.63.0   # uses the runner's Google Chrome, no browser download
           fi
 
       - name: Watcher

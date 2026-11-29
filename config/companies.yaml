@@ -55,10 +55,32 @@ companies:
   - name: JPMorgan Chase
     careers_url: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001   # provider: oraclecloud (detected)
 
-# Checked 2026-11-29 and NOT added. Each needs something the watcher can't do yet:
+  # The four below are drawn by JavaScript, so they are read with a headless browser.
+  # Selectors checked 2026-11-29; if a site is redesigned, check-company warns with a 0-jobs alert.
+  - name: Thoughtworks
+    provider: playwright
+    careers_url: https://www.thoughtworks.com/en-in/careers/jobs
+    selectors: {item: li.job, title: a.job__title-link, link: a.job__title-link, location: .job__details}
+
+  - name: Goldman Sachs
+    provider: playwright
+    careers_url: "https://higher.gs.com/results?LOCATION=Bengaluru|Hyderabad|Mumbai&page=1&sort=RELEVANCE"
+    selectors:
+      item: "div:has(> a[href^='/roles/'])"
+      title: "a[href^='/roles/'] > span"
+      link: "a[href^='/roles/']"
+      location: "[data-testid=location]"
+      next: "a[data-cy='gs-uitk-pagination__nav-link-next'][aria-disabled='false']"
+
+  - name: Bain
+    provider: playwright   # India offices filter; location comes from each job page (JSON-LD)
+    careers_url: "https://www.bain.com/careers/find-a-role/?filters=offices(276,275)|"
+    selectors: {item: div.card--role-results, title: h4, link: a, next: a.btn--cta}
+
+# Checked 2026-11-29 and NOT added. Each blocks automated visitors or needs something else:
 #   Revolut        - site answers 403 to automated clients
+#   Salesforce     - site answers "Access Denied" to automated browsers
 #   TotalEnergies  - robots.txt disallows the job pages
 #   Shell          - only Workday (shell.wd3, 429); no other official feed found
 #   Synechron      - only Workday (synechron.wd1, 429); careers page links to it
-#   Salesforce, Thoughtworks, Goldman Sachs, Bain, Aramco India
-#                  - jobs are drawn by JavaScript; needs provider: playwright with selectors
+#   Aramco India   - site drops the browser connection (HTTP/2 protocol error)

@@ -60,3 +60,72 @@ def test_sitemap_title_skips_numeric_segments():
     http, _ = mock_http({("GET", "https://careers.acme.com/sitemap.xml"): ["﻿" + xml]})
     [job] = sitemap.fetch(c, http, ROLES)
     assert job.title == "senior data engineer"
+
+
+class _El:
+    def __init__(self, text="", href=None, kids=None, visible=True):
+        self.text, self.href, self.kids, self.visible = text, href, kids or {}, visible
+
+    def query_selector(self, s):
+        return self.kids.get(s)
+
+    def inner_text(self):
+        return self.text
+
+    def get_attribute(self, name):
+        return self.href
+
+    def is_visible(self):
+        return self.visible
+
+    def is_enabled(self):
+        return True
+
+    def dispatch_event(self, name):
+        self.page.loaded += 1
+
+
+class _Page:
+    """A "load more" list: 2 items per click, 5 items; the button hides when all are shown, and
+    the last item is drawn only after the button hides (Bain's timing)."""
+    url = "https://careers.acme.com/jobs"
+
+    def __init__(self):
+        self.loaded, self.waits = 1, 0
+
+    def goto(self, *a, **k):
+        pass
+
+    def wait_for_load_state(self, *a):
+        pass
+
+    def wait_for_timeout(self, ms):
+        self.waits += 1
+
+    def query_selector_all(self, s):
+        shown = min(5, 2 * self.loaded) - (1 if self.loaded == 3 and self.waits < 3 else 0)
+        return [_El(kids={"h4": _El(f" Data  Engineer {i}\n"), "a": _El(href=f"/job/{i}"),
+                          ".loc": _El("Pune\nIndia")}) for i in range(shown)]
+
+    def query_selector(self, s):
+        btn = _El(visible=self.loaded < 3)
+        btn.page = self
+        return btn
+
+
+def test_playwright_load_more_reads_every_item(monkeypatch):
+    import sys
+    import types
+    page = _Page()
+    browser = types.SimpleNamespace(new_page=lambda **k: page, close=lambda: None)
+    pw = types.SimpleNamespace(chromium=types.SimpleNamespace(launch=lambda **k: browser))
+    cm = type("CM", (), {"__enter__": lambda s: pw, "__exit__": lambda s, *a: None})
+    fake = types.ModuleType("playwright.sync_api")
+    fake.sync_playwright = lambda: cm()
+    monkeypatch.setitem(sys.modules, "playwright.sync_api", fake)
+    c = Company("Acme", "playwright", "https://careers.acme.com/jobs",
+                selectors={"item": "li", "title": "h4", "link": "a", "location": ".loc", "next": "button"})
+    jobs = playwright_adapter.fetch(c, mock_http({})[0], ROLES)
+    assert [j.url for j in jobs] == [f"https://careers.acme.com/job/{i}" for i in range(5)]
+    assert (jobs[0].title, jobs[0].location, jobs[0].id) == ("Data Engineer 0", "Pune India",
+                                                             "playwright:https://careers.acme.com/job/0")

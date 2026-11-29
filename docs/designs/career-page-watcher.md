@@ -433,7 +433,7 @@ were tested live during drafting. `check-company` tests them in build step 3.
 | phenom | `POST {origin}/widgets` with `ddoKey: refineSearch`, `from`, `size: 100`, `keywords` | `from` += 100 until `totalHits` | `jobId` / `{origin}/{urlPrefix}/job/{jobId}` | `postedDate` | career-ops |
 | jsonld | `GET careers_url`, read `<script type="application/ld+json">` blocks of `@type: JobPosting` | none | `identifier` or URL / `url` | `datePosted` | brief |
 | sitemap | `GET {site}/sitemap.xml` (and sitemap index), keep URLs matching `selectors.url_pattern`; new URLs are fetched one by one for their JSON-LD | none | URL | `datePosted` from the page | brief |
-| playwright | headless Chromium render of `careers_url`; `selectors.item`, `selectors.title`, `selectors.link`, `selectors.location` | `selectors.next` if set, max 10 pages | link URL | none | brief |
+| playwright | headless Chrome render of `careers_url` (the runner's Google Chrome, else Playwright's Chromium); `selectors.item`, `selectors.title`, `selectors.link`, `selectors.location` | `selectors.next` if set (a next-page link or a "load more" button; clicked by event so cookie banners don't block it), max 30 pages | link URL | job page JSON-LD if present | brief; built 2026-11-29 for Thoughtworks, Goldman Sachs, Bain |
 
 Notes on this table:
 

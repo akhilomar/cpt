@@ -2,8 +2,9 @@
 from urllib.parse import urljoin
 
 from ..models import FetchError, Job
+from .jsonld import page_details as fetch_details  # used when a job page carries JSON-LD  # noqa: F401
 
-MAX_PAGES = 10
+MAX_PAGES = 30  # Bain needs 11 "Load more" clicks for ~108 roles
 
 
 def fetch(company, http, roles) -> list[Job]:
@@ -18,28 +19,41 @@ def fetch(company, http, roles) -> list[Job]:
     if not http.allowed(company.careers_url):
         raise FetchError(f"blocked by robots.txt {company.careers_url}")
     jobs: dict[str, Job] = {}
+
+    def read(page):
+        for item in page.query_selector_all(sel["item"]):
+            title, link = item.query_selector(sel["title"]), item.query_selector(sel["link"])
+            if not title or not link or not link.get_attribute("href"):
+                continue
+            url = urljoin(page.url, link.get_attribute("href"))
+            loc_el = item.query_selector(sel["location"]) if sel.get("location") else None
+            location = " ".join(loc_el.inner_text().split()) if loc_el else ""
+            jobs[url] = Job(id=f"playwright:{url}", company=company.name, title=" ".join(title.inner_text().split()),
+                            location=location, url=url, location_known=bool(location))
+
     with sync_playwright() as pw:
-        browser = pw.chromium.launch()
+        try:  # GitHub's runners ship Google Chrome, which saves downloading a browser each run
+            browser = pw.chromium.launch(channel="chrome")
+        except Exception:
+            browser = pw.chromium.launch()
         page = browser.new_page(user_agent=http.client.headers["User-Agent"])
         try:
             page.goto(company.careers_url, wait_until="networkidle")
+            read(page)
             for n in range(MAX_PAGES):
-                for item in page.query_selector_all(sel["item"]):
-                    title, link = item.query_selector(sel["title"]), item.query_selector(sel["link"])
-                    if not title or not link or not link.get_attribute("href"):
-                        continue
-                    url = urljoin(page.url, link.get_attribute("href"))
-                    loc_el = item.query_selector(sel["location"]) if sel.get("location") else None
-                    location = loc_el.inner_text().strip() if loc_el else ""
-                    jobs[url] = Job(id=f"playwright:{url}", company=company.name, title=title.inner_text().strip(),
-                                    location=location, url=url, location_known=bool(location))
                 nxt = page.query_selector(sel["next"]) if sel.get("next") else None
-                if not nxt:
+                if not nxt or not nxt.is_visible() or not nxt.is_enabled():
+                    if n:  # the last "load more" can hide its button before the final items are drawn
+                        page.wait_for_timeout(1500)
+                        read(page)
                     return list(jobs.values())
-                if n == MAX_PAGES - 1:
-                    raise FetchError(f"truncated at {MAX_PAGES} pages")
-                nxt.click()
+                nxt.dispatch_event("click")  # a cookie banner can cover the button; a real click would time out
                 page.wait_for_load_state("networkidle")
+                # shortcut: fixed 1.5 s for the list to redraw after "next"; upgrade to waiting for the
+                # first item to change if a site redraws slower and pages get skipped.
+                page.wait_for_timeout(1500)
+                read(page)
+            raise FetchError(f"truncated at {MAX_PAGES} pages")
         finally:
             browser.close()
     return list(jobs.values())

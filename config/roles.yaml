@@ -37,7 +37,7 @@ search_country: India
 
 # A job is kept only if its location contains one of these.
 locations: [india, bengaluru, bangalore, banglore, hyderabad, pune, gurugram, gurgaon, noida, mumbai,
-            navi mumbai, chennai, remote - india]
+            navi mumbai, chennai, delhi, kolkata, ahmedabad, coimbatore, remote - india]
 
 # Headings that start a posting's requirements section. The text after the first one found is
 # shown as the "requirements:" line in the push. Add the heading a company uses if it is missing.
