@@ -3457,6 +3457,13 @@
         "title": "fe technologist",
         "url": "https://careers.chevron.com/job/bangkok/fe-technologist/38138/103373108656"
       },
+      "sitemap:https://careers.chevron.com/job/barcelona/senior-process-engineer-upgrader/38138/103960547904": {
+        "decision": "dropped",
+        "first_seen": "2026-11-30T00:02+00:00",
+        "rule": "location",
+        "title": "Senior Process Engineer \u2013 Upgrader",
+        "url": "https://careers.chevron.com/job/barcelona/senior-process-engineer-upgrader/38138/103960547904"
+      },
       "sitemap:https://careers.chevron.com/job/belle-chasse/machinist-mechanic/38138/103091448288": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -4142,6 +4149,13 @@
         "rule": null,
         "title": "us tax analyst",
         "url": "https://careers.chevron.com/job/makati-city/us-tax-analyst/38138/103798775424"
+      },
+      "sitemap:https://careers.chevron.com/job/maracaibo/reservoir-simulation-engineer-heavy-oil-boscan-field-maracaibo-basin/38138/103960547968": {
+        "decision": "dropped",
+        "first_seen": "2026-11-30T00:02+00:00",
+        "rule": "location",
+        "title": "Reservoir Simulation Engineer, Heavy Oil (Bosc\u00e1n Field, Maracaibo Basin)",
+        "url": "https://careers.chevron.com/job/maracaibo/reservoir-simulation-engineer-heavy-oil-boscan-field-maracaibo-basin/38138/103960547968"
       },
       "sitemap:https://careers.chevron.com/job/maracaibo/wells-safety-analyst/38138/103568182064": {
         "decision": "baseline",
@@ -6422,6 +6436,13 @@
         "title": "Software Engineer III - DBA, AWS, Aurora PostgreSQL",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801406"
       },
+      "oraclecloud:210801588": {
+        "decision": "near_miss",
+        "first_seen": "2026-11-30T00:02+00:00",
+        "rule": "fuzzy",
+        "title": "Lead Software Engineer - SRE, DevOps, Platform Engineering",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801588"
+      },
       "oraclecloud:210801618": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -6638,6 +6659,13 @@
         "rule": null,
         "title": "Lead Software Engineer Java , React , AWS",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804688"
+      },
+      "oraclecloud:210804723": {
+        "decision": "near_miss",
+        "first_seen": "2026-11-30T00:02+00:00",
+        "rule": "fuzzy",
+        "title": "Software Engineer III- ( Java  Fullstack, AWS)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804723"
       },
       "oraclecloud:210804812": {
         "decision": "baseline",
@@ -11079,6 +11107,13 @@
         "rule": null,
         "title": "foods vn she manager factory and gtm",
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/foods-vn-she-manager-factory-and-gtm/34155/103515595728"
+      },
+      "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/hrbp-factory/34155/103960511776": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T00:02+00:00",
+        "rule": "none",
+        "title": "hrbp factory",
+        "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/hrbp-factory/34155/103960511776"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/legal-counsel-vietnam/34155/103507168896": {
         "decision": "baseline",
