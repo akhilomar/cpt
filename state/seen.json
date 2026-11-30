@@ -2674,6 +2674,27 @@
         "rule": null,
         "title": "India Travel Manager",
         "url": "https://careers.bcg.com/global/en/job/67703"
+      },
+      "phenom:67868": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Global L&D Assistant",
+        "url": "https://careers.bcg.com/global/en/job/67868"
+      },
+      "phenom:67901": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Global People Analytics Senior Manager",
+        "url": "https://careers.bcg.com/global/en/job/67901"
+      },
+      "phenom:67902": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Global L&D Assistant",
+        "url": "https://careers.bcg.com/global/en/job/67902"
       }
     }
   },
@@ -4415,6 +4436,13 @@
         "title": "Cybersecurity AI Platform Advisor (R5)",
         "url": "https://careers.lilly.com/us/en/job/R-112358"
       },
+      "phenom:R-112364": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Advisor / Sr Advisor \u2013 Synthetic Molecule Analytical Chemistry",
+        "url": "https://careers.lilly.com/us/en/job/R-112364"
+      },
       "phenom:R-112436": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -4442,6 +4470,13 @@
         "rule": null,
         "title": "Advisor/Senior Advisor \u2013 Process Engineering and Modeling",
         "url": "https://careers.lilly.com/us/en/job/R-113183"
+      },
+      "phenom:R-113248": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Senior Consultant - Digital Validation & IT Compliance",
+        "url": "https://careers.lilly.com/us/en/job/R-113248"
       },
       "phenom:R-113354": {
         "decision": "baseline",
@@ -6135,6 +6170,13 @@
         "title": "WCR Portfolio Analytics - Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790355"
       },
+      "oraclecloud:210790720": {
+        "decision": "near_miss",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "exclude-override",
+        "title": "Data Scientist Associate - Payments Data & Analytics",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790720"
+      },
       "oraclecloud:210791269": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -6204,6 +6246,13 @@
         "rule": null,
         "title": "Lead Software Engineer - Python, Flask, PostgreSQL",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794397"
+      },
+      "oraclecloud:210794721": {
+        "decision": "near_miss",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "fuzzy",
+        "title": "Lead Infrastructure Engineer- VMware",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794721"
       },
       "oraclecloud:210794788": {
         "decision": "baseline",
@@ -6351,6 +6400,13 @@
         "rule": null,
         "title": "Agility Senior Associate - AI Enablement",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799688"
+      },
+      "oraclecloud:210800029": {
+        "decision": "near_miss",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "fuzzy",
+        "title": "Software Engineer III- ServiceNow QA Analyst",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800029"
       },
       "oraclecloud:210800065": {
         "decision": "baseline",
@@ -7220,6 +7276,13 @@
         "title": "Experience Design - Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809608"
       },
+      "oraclecloud:210809769": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Senior Product Associate - Digital Account Opening",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809769"
+      },
       "oraclecloud:210809931": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -7415,6 +7478,13 @@
         "rule": null,
         "title": "ICB Risk Customer Analytics \u2013 Capital Forecasting Senior Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811443"
+      },
+      "oraclecloud:210811503": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Asset Management - KYC Client Onboarding - Analyst",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811503"
       },
       "oraclecloud:210811522": {
         "decision": "baseline",
@@ -9080,6 +9150,13 @@
         "title": "Associate Manager - BI & Reporting",
         "url": "https://pepsico.jibeapply.com/jobs/476192"
       },
+      "jibe:476355": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Sr Manager- Talent Acquisition",
+        "url": "https://pepsico.jibeapply.com/jobs/476355"
+      },
       "jibe:476357": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -10003,6 +10080,13 @@
         "rule": null,
         "title": "Prod Equip Repair & Maint Associate Supervisor -Packaging",
         "url": "https://pepsico.jibeapply.com/jobs/486100"
+      },
+      "jibe:486830": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "Customer Executive Chaibasa",
+        "url": "https://pepsico.jibeapply.com/jobs/486830"
       }
     }
   },
@@ -10737,6 +10821,13 @@
         "title": "foods philippines major account executive south luzon",
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-major-account-executive-south-luzon/34155/103871668160"
       },
+      "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-major-account-executive-south-luzon/34155/103981386048": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "foods philippines major account executive south luzon",
+        "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-major-account-executive-south-luzon/34155/103981386048"
+      },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-major-account-executive-south-mindanao/34155/103871668128": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -10995,6 +11086,13 @@
         "rule": null,
         "title": "tax manager germany foods m f d",
         "url": "https://careers.unilever.com/en/job/hamburg/tax-manager-germany-foods-m-f-d/34155/102940535040"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hammond/instrumentation-electrical-technician/34155/102741403216": {
+        "decision": "reject",
+        "first_seen": "2026-11-30T08:00+00:00",
+        "rule": "none",
+        "title": "instrumentation electrical technician",
+        "url": "https://careers.unilever.com/en/job/hammond/instrumentation-electrical-technician/34155/102741403216"
       },
       "sitemap:https://careers.unilever.com/en/job/haridwar/asst-process-engineer/34155/103766169312": {
         "decision": "baseline",
