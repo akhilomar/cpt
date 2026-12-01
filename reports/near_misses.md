@@ -32,3 +32,11 @@
 | 2026-11-30 | JPMorgan Chase | Lead Software Engineer - C++, AWS, AI | Mumbai, Maharashtra, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812757) |
 | 2026-11-30 | Goldman Sachs | The Core Engineering-Hyderabad-Analyst-Software Engineering | Hyderabad·India | fuzzy | 76 | [link](https://higher.gs.com/roles/174521) |
 | 2026-11-30 | Bain | Lead Machine Learning Engineer | Bengaluru, APAC; Mumbai, APAC; New Delhi, APAC | fuzzy | 76 | [link](https://www.bain.com/careers/find-a-role/position/?jobid=111258) |
+| 2026-12-01 | Mastercard | Lead Software Engineer | Pune, India, 411006 | fuzzy | 80 | [link](https://careers.mastercard.com/us/en/job/R-289579) |
+| 2026-12-01 | Eli Lilly | Veeva Platform Engineer - CTI MD | Bangalore, Karnātaka, India | fuzzy | 87 | [link](https://careers.lilly.com/us/en/job/R-115633) |
+| 2026-12-01 | Eli Lilly | OT Platform Engineer | Bangalore, Karnātaka, India | fuzzy | 92 | [link](https://careers.lilly.com/us/en/job/R-115715) |
+| 2026-12-01 | JPMorgan Chase | Software Engineer III - Java, Kafka, AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803217) |
+| 2026-12-01 | JPMorgan Chase | Lead Software Engineer Golang AWS Terraform | Bengaluru, Karnataka, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807155) |
+| 2026-12-01 | JPMorgan Chase | Lead Software Engineer -  Python, Kubernetes, Terraform, System Design, AI Agentic Skills | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808750) |
+| 2026-12-01 | JPMorgan Chase | Lead Software Engineer-Java + Golang | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809173) |
+| 2026-12-01 | Bain | Analyst - ENR (Full Stack Developer) CoE | New Delhi, APAC | fuzzy | 82 | [link](https://www.bain.com/careers/find-a-role/position/?jobid=113206) |
