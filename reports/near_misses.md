@@ -40,3 +40,18 @@
 | 2026-12-01 | JPMorgan Chase | Lead Software Engineer -  Python, Kubernetes, Terraform, System Design, AI Agentic Skills | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808750) |
 | 2026-12-01 | JPMorgan Chase | Lead Software Engineer-Java + Golang | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809173) |
 | 2026-12-01 | Bain | Analyst - ENR (Full Stack Developer) CoE | New Delhi, APAC | fuzzy | 82 | [link](https://www.bain.com/careers/find-a-role/position/?jobid=113206) |
+| 2026-12-02 | Chevron | Subsea Asset Integrity Engineer | Bengaluru, Karnātaka, India | fuzzy | 76 | [link](https://careers.chevron.com/job/bengaluru/subsea-asset-integrity-engineer/38138/94953740256) |
+| 2026-12-02 | Mastercard | Principal AI Engineer | Gurgaon, India, 122002; Vadodara, India, 390023 | fuzzy | 84 | [link](https://careers.mastercard.com/us/en/job/R-293551) |
+| 2026-12-02 | Mastercard | Lead Software Integration Engineer(Quality Engineer) | Pune, India, 411006 | fuzzy | 89 | [link](https://careers.mastercard.com/us/en/job/R-287847) |
+| 2026-12-02 | Mastercard | Senior Software Engineer | Pune, India, 411006 | fuzzy | 80 | [link](https://careers.mastercard.com/us/en/job/R-294786) |
+| 2026-12-02 | Mastercard | Senior Vice President, Software Engineering – Authentication | Pune, India, 411006 | fuzzy | 76 | [link](https://careers.mastercard.com/us/en/job/R-293272) |
+| 2026-12-02 | Eli Lilly | Principal Platform Engineer - Research Data Platform | Bangalore, Karnātaka, India | fuzzy | 100 | [link](https://careers.lilly.com/us/en/job/R-112348) |
+| 2026-12-02 | Eli Lilly | Director - Data, Integration & Analytics MQ Tech@Lilly | Bangalore, Karnātaka, India | fuzzy | 78 | [link](https://careers.lilly.com/us/en/job/R-116312) |
+| 2026-12-02 | JPMorgan Chase | Lead Software Engineer | Bengaluru, Karnataka, India | fuzzy | 80 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765001) |
+| 2026-12-02 | JPMorgan Chase | Software Engineer III - Learning Lead | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805023) |
+| 2026-12-02 | JPMorgan Chase | Lead Software Engineer - Java/Python Full stack | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809735) |
+| 2026-12-02 | JPMorgan Chase | Software Engineer II - Python | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812503) |
+| 2026-12-02 | JPMorgan Chase | Director of Software Engineering -  Java, AWS, React(UI) | Bengaluru, Karnataka, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812559) |
+| 2026-12-02 | JPMorgan Chase | Software Engineer II - Python, Agentic AI, UI , RAG/MCP | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805097) |
+| 2026-12-02 | JPMorgan Chase | Lead Software Engineer | Hyderabad, Telangana, India | fuzzy | 80 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806746) |
+| 2026-12-02 | JPMorgan Chase | Security Engineer II | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175) |
