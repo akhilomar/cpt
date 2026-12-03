@@ -96,10 +96,16 @@ class _Page:
     def goto(self, *a, **k):
         pass
 
-    def wait_for_load_state(self, *a):
+    def wait_for_load_state(self, *a, **k):
         pass
 
     def wait_for_selector(self, *a, **k):
+        pass
+
+    def evaluate(self, *a):
+        return str(self.loaded)
+
+    def wait_for_function(self, *a, **k):
         pass
 
     def wait_for_timeout(self, ms):
@@ -132,3 +138,13 @@ def test_playwright_load_more_reads_every_item(monkeypatch):
     assert [j.url for j in jobs] == [f"https://careers.acme.com/job/{i}" for i in range(5)]
     assert (jobs[0].title, jobs[0].location, jobs[0].id) == ("Data Engineer 0", "Pune India",
                                                              "playwright:https://careers.acme.com/job/0")
+
+
+def test_sitemap_title_segment_picks_the_title_part():
+    c = Company("Acme", "sitemap", "https://careers.acme.com",
+                selectors={"url_pattern": "/job/", "title_segment": 1, "sitemap": "https://careers.acme.com/jobs.xml"})
+    xml = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'
+           'https://careers.acme.com/job/senior-data-engineer/bengaluru-karnataka/R-111552/</loc></url></urlset>')
+    http, _ = mock_http({("GET", "https://careers.acme.com/jobs.xml"): [xml]})
+    [job] = sitemap.fetch(c, http, ROLES)
+    assert job.title == "senior data engineer"

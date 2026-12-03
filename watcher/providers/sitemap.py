@@ -1,6 +1,7 @@
 """Job URLs from a site's sitemap; details come from each page's JSON-LD."""
 import re
 import xml.etree.ElementTree as ET
+from urllib.parse import urlsplit
 
 from ..models import FetchError, Job
 from . import jsonld
@@ -29,6 +30,10 @@ def fetch(company, http, roles) -> list[Job]:
     for url in dict.fromkeys(u for u in locs if pattern.search(u)):
         # The last path segment with a letter: Radancy URLs end in /<title>/<org id>/<job id>.
         slug = next((seg for seg in reversed(url.rstrip("/").split("/")) if re.search(r"[a-z]", seg, re.I)), url)
+        if "title_segment" in company.selectors:  # e.g. Expedia: /job/<title>/<city>/<id>/ -> 1
+            segs = [x for x in urlsplit(url).path.split("/") if x]
+            i = int(company.selectors["title_segment"])
+            slug = segs[i] if -len(segs) <= i < len(segs) else slug
         jobs.append(Job(id=f"sitemap:{url}", company=company.name, title=re.sub(r"[-_]+", " ", slug).strip(),
                         location="", url=url, location_known=False))
     return jobs

@@ -24,3 +24,12 @@ def origin(url: str) -> str:
 
 def join(*parts) -> str:
     return "; ".join(dict.fromkeys(p.strip() for p in parts if p and p.strip()))
+
+
+# shortcut: only India is mapped; add a row when roles.yaml search_country names another country.
+COUNTRY_CODES = {"india": ("in", "IND")}  # (ISO-2 for SmartRecruiters, ISO-3 for Amazon)
+
+
+def country_code(roles, iso3=False) -> str | None:
+    codes = COUNTRY_CODES.get((roles.search_country or "").casefold())
+    return codes[iso3] if codes else None

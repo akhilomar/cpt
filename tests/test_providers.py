@@ -187,3 +187,45 @@ def test_oraclecloud_bad_url_and_provider_detected():
     with pytest.raises(FetchError, match="oraclecloud"):
         oraclecloud.fetch(company("oraclecloud", "https://example.com/x"), mock_http({})[0], ROLES)
     assert detect_provider(ORACLE_SITE, PROVIDERS) == "oraclecloud"
+
+
+def test_amazon_pages_country_and_dates():
+    from watcher.providers import amazon
+    row = lambda i: {"id_icims": str(i), "title": f"Data Engineer {i}", "normalized_location": "Bengaluru, Karnataka, IND",
+                     "job_path": f"/en/jobs/{i}/de", "posted_date": "December  1, 2026", "description": "<p>Spark</p>",
+                     "basic_qualifications": "- SQL<br/>- Airflow", "preferred_qualifications": ""}
+    http, calls = mock_http({("GET", amazon.API): [{"hits": 3, "jobs": [row(1), row(2)]}, {"hits": 3, "jobs": [row(3)]}]})
+    jobs = amazon.fetch(company("amazon", "https://www.amazon.jobs"), http, ROLES)
+    assert "country=IND" in calls[0][1] and "offset=100" in calls[1][1]
+    j = jobs[0]
+    assert [x.id for x in jobs] == ["amazon:1", "amazon:2", "amazon:3"]
+    assert (j.location, j.url, j.posted_at) == ("Bengaluru, Karnataka, India", "https://www.amazon.jobs/en/jobs/1/de",
+                                                date(2026, 12, 1))
+    assert j.description == "Spark; Basic qualifications: - SQL - Airflow"
+
+
+def test_atlassian_single_feed():
+    from watcher.providers import atlassian
+    feed = [{"id": 7, "title": "Senior Data Platform Engineer", "locations": ["Bengaluru - India", "Remote - Remote"],
+             "overview": "<p>Hi</p>", "qualifications": "<p>Spark</p>", "portalJobPost": {"portalUrl": "https://x/7"}}]
+    http, _ = mock_http({("GET", atlassian.API): [feed]})
+    [j] = atlassian.fetch(company("atlassian", "https://www.atlassian.com/company/careers"), http, ROLES)
+    assert (j.id, j.location, j.url, j.posted_at) == ("atlassian:7", "Bengaluru - India; Remote - Remote", "https://x/7", None)
+    assert j.description == "Hi Spark"
+
+
+def test_smartrecruiters_list_and_details():
+    from watcher.providers import smartrecruiters as sr
+    api = sr.API + "/PHONEPELIMITED/postings"
+    page = {"totalFound": 1, "content": [{"id": "100", "name": "Data Engineer", "releasedDate": "2026-12-03T12:09:59Z",
+                                          "location": {"city": "Bengaluru", "region": "Karnataka", "country": "in"}}]}
+    detail = {"name": "Data Engineer", "releasedDate": "2026-12-03T12:09:59Z", "jobAd": {"sections": {
+        "jobDescription": {"text": "<p>Build Kafka pipelines</p>"}, "qualifications": {"text": "<li>Spark</li>"}}}}
+    http, calls = mock_http({("GET", api): [page], ("GET", api + "/100"): [detail]})
+    [j] = sr.fetch(company("smartrecruiters", "https://jobs.smartrecruiters.com/PHONEPELIMITED"), http, ROLES)
+    assert "country=in" in calls[0][1]
+    assert (j.id, j.location, j.url, j.posted_at) == ("smartrecruiters:100", "Bengaluru; Karnataka; India",
+                                                      "https://jobs.smartrecruiters.com/PHONEPELIMITED/100", date(2026, 12, 3))
+    assert sr.fetch_details(j, http).description == "Build Kafka pipelines Qualifications: Spark"
+    with pytest.raises(FetchError, match="smartrecruiters"):
+        sr.company_id("https://example.com/x")

@@ -77,10 +77,57 @@ companies:
     careers_url: "https://www.bain.com/careers/find-a-role/?filters=offices(276,275)|"
     selectors: {item: div.card--role-results, title: h4, link: a, next: a.btn--cta}
 
-# Checked 2026-11-29 and NOT added. Each blocks automated visitors or needs something else:
-#   Revolut        - site answers 403 to automated clients
-#   Salesforce     - site answers "Access Denied" to automated browsers
-#   TotalEnergies  - robots.txt disallows the job pages
-#   Shell          - only Workday (shell.wd3, 429); no other official feed found
-#   Synechron      - only Workday (synechron.wd1, 429); careers page links to it
-#   Aramco India   - site drops the browser connection (HTTP/2 protocol error)
+  # Added 2026-12-03. Job boards are detected from the link, so these need no provider line.
+  - {name: Stripe, careers_url: https://boards.greenhouse.io/stripe}
+  - {name: Databricks, careers_url: https://boards.greenhouse.io/databricks}
+  - {name: Rubrik, careers_url: https://boards.greenhouse.io/rubrik}
+  - {name: Druva, careers_url: https://boards.greenhouse.io/druva}
+  - {name: Razorpay, careers_url: https://boards.greenhouse.io/razorpaysoftwareprivatelimited}
+  - {name: 6sense, careers_url: https://boards.greenhouse.io/6sense}
+  - {name: Meesho, careers_url: https://jobs.lever.co/meesho}
+  - {name: CRED, careers_url: https://jobs.lever.co/cred}
+  - {name: Snowflake, careers_url: https://jobs.ashbyhq.com/snowflake}
+  - {name: MSCI, careers_url: https://msci.jibeapply.com/jobs}
+  - {name: Oracle, careers_url: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001}
+
+  - name: Expedia Group
+    provider: sitemap   # real hiring system: workday https://expedia.wd108.myworkdayjobs.com/en-US/search (429 at times)
+    careers_url: https://careers.expediagroup.com
+    selectors: {sitemap: "https://careers.expediagroup.com/jobs-sitemap.xml", url_pattern: /job/, title_segment: 1}
+
+  - name: Intuit
+    provider: sitemap
+    careers_url: https://jobs.intuit.com
+    selectors: {url_pattern: /job/}
+
+  - name: Cisco
+    provider: phenom   # real hiring system: workday https://cisco.wd5.myworkdayjobs.com/Cisco_Careers (429)
+    careers_url: https://careers.cisco.com
+    selectors: {lang: en_global, country: global}
+
+  - {name: PhonePe, careers_url: https://jobs.smartrecruiters.com/PHONEPELIMITED}
+  - {name: American Express, careers_url: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1}
+
+  - name: Amazon
+    provider: amazon   # amazon.jobs' own search feed, asked for India only
+    careers_url: https://www.amazon.jobs
+
+  - name: Atlassian
+    provider: atlassian   # one feed with every job; filtered to India locally
+    careers_url: https://www.atlassian.com/company/careers
+
+  - name: Apple
+    provider: playwright
+    careers_url: https://jobs.apple.com/en-in/search?location=india-INDC
+    selectors: {item: div.job-list-item, title: h3 a, link: h3 a, location: ".job-title-location span:not(.a11y)",
+                next: "button[aria-label='Next Page']"}
+
+# Checked 2026-11-29 and 2026-12-03 and NOT added. Each blocks automated visitors or has no feed:
+#   Blocked by robots.txt : Google, Microsoft, Morgan Stanley, PayPal, VMware (Broadcom),
+#                           TotalEnergies, Flipkart (TurboHire)
+#   Refuse automated visits: Revolut (403), Salesforce (Access Denied), ServiceNow (403),
+#                           Uber (406), Visa (429), Walmart (results never load)
+#   Workday only, 429     : Shell, Synechron, Barclays, Samsung Research, bp
+#   No job feed found     : Myntra (app drawn on a canvas), PayU, Angel One, Dream11 (Lever
+#                           board removed), D. E. Shaw (only evergreen "all positions" pages),
+#                           Aramco India (3 PDF links)

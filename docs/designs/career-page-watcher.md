@@ -454,7 +454,11 @@ Notes on this table:
     per tenant every run. The plan accepts the gap (Alternative F).
 *   **Oracle** was built on 2026-11-29 for JPMorgan Chase and verified live (277 India jobs via the
     `India` location facet; details from `recruitingCEJobRequisitionDetails`).
-*   **SuccessFactors, Darwinbox, Keka and SmartRecruiters** have no starting company.
+*   **SmartRecruiters** was built on 2026-12-03 for PhonePe, together with two single-company
+    adapters: **amazon** (amazon.jobs `search.json`, `country=IND`) and **atlassian** (one
+    `endpoint/careers/listings` feed). The sitemap adapter gained `selectors.title_segment` for
+    sites whose URL puts the title before the city (Expedia).
+*   **SuccessFactors, Darwinbox and Keka** have no starting company.
     Whether their adapters are built now (with fixtures copied from career-ops' documented
     shapes, untested against a live site) or deferred until a company needs one is author
     decision D1. The rows above stand either way, as the design for them.
