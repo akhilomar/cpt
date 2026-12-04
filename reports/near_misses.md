@@ -68,3 +68,17 @@
 | 2026-12-03 | JPMorgan Chase | Software Engineer III- React, TypeScript | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804266) |
 | 2026-12-03 | Thoughtworks | Developer Lead-Java | Bangalore, Karnātaka India | fuzzy | 82 | [link](https://www.thoughtworks.com/en-in/careers/jobs/bb1806dc-b82f-4b45-af24-dec7e1df431b) |
 | 2026-12-03 | Goldman Sachs | Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/185273) |
+| 2026-12-04 | Adobe | Data Architect | Noida, Uttar Pradesh, India | fuzzy | 100 | [link](https://careers.adobe.com/us/en/job/R173709) |
+| 2026-12-04 | PepsiCo | Sr. Sustain Engineer | Hyderabad, India | fuzzy | 76 | [link](https://pepsico.jibeapply.com/jobs/476374) |
+| 2026-12-04 | PepsiCo | Sr. Engineer - BI & Reporting | Hyderabad, India | fuzzy | 76 | [link](https://pepsico.jibeapply.com/jobs/487248) |
+| 2026-12-04 | Chevron | Full stack Software Engineer | Bengaluru, Karnātaka, India | fuzzy | 76 | [link](https://careers.chevron.com/job/bengaluru/full-stack-software-engineer/38138/103239777344) |
+| 2026-12-04 | Chevron | Senior Machinery Engineer | Bengaluru, Karnātaka, India | fuzzy | 76 | [link](https://careers.chevron.com/job/bengaluru/senior-machinery-engineer/38138/102796000384) |
+| 2026-12-04 | Eli Lilly | Principal Digital Solutions Engineer | Hyderabad, Telangāna, India | fuzzy | 76 | [link](https://careers.lilly.com/us/en/job/R-113160) |
+| 2026-12-04 | JPMorgan Chase | Senior Lead Site Reliability Engineer - Cloud Data & Databricks | Hyderabad, Telangana, India | fuzzy | 100 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788302) |
+| 2026-12-04 | JPMorgan Chase | Software Engineer III-Databricks, AI/ML, PySpark, Pythonn | Hyderabad, Telangana, India | fuzzy | 100 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812841) |
+| 2026-12-04 | JPMorgan Chase | Lead Software Engineer Python, Flask/Django/FastAPI with AI | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813882) |
+| 2026-12-04 | JPMorgan Chase | Software Engineer III - Java AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780051) |
+| 2026-12-04 | JPMorgan Chase | Software Engineer III - Java AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784443) |
+| 2026-12-04 | JPMorgan Chase | Software Engineer III - Python Developer | Mumbai, Maharashtra, India | fuzzy | 82 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794804) |
+| 2026-12-04 | JPMorgan Chase | Director of Software Engineering | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796184) |
+| 2026-12-04 | JPMorgan Chase | Lead Software Engineer - Java/Python, AWS | Hyderabad, Telangana, India; Bengaluru, Karnataka, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813474) |
