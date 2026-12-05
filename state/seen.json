@@ -19002,6 +19002,13 @@
         "title": "Data Scientist, 2027 Graduate U.S.",
         "url": "https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job"
       },
+      "atlassian:26004": {
+        "decision": "dropped",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "location",
+        "title": "AI Product Marketing Manager- MBA, 2027 Graduate U.S.",
+        "url": "https://careers-americas.icims.com/jobs/26004/ai-product-marketing-manager--mba%2c-2027-graduate-u.s./job"
+      },
       "atlassian:26013": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -27375,6 +27382,13 @@
         "title": "Staff Product Manager, Serverless Workspaces",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002"
       },
+      "greenhouse:8428818002": {
+        "decision": "dropped",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "location",
+        "title": "Staff Developer Advocate",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8428818002"
+      },
       "greenhouse:8430837002": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -32783,6 +32797,13 @@
         "title": "cloud infrastructure development engineer iii service mesh",
         "url": "http://careers.expediagroup.com/job/cloud-infrastructure-development-engineer-iii-service-mesh/chicago-il/R-107548/"
       },
+      "sitemap:http://careers.expediagroup.com/job/commercial-sales-amp-account-management-graduate-2027-austin/austin-tx/R-110390/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "exclude",
+        "title": "commercial sales amp account management graduate 2027 austin",
+        "url": "http://careers.expediagroup.com/job/commercial-sales-amp-account-management-graduate-2027-austin/austin-tx/R-110390/"
+      },
       "sitemap:http://careers.expediagroup.com/job/compensation-system-specialist/london-london-city-of/R-110607/": {
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
@@ -33070,6 +33091,13 @@
         "title": "intern business development associate",
         "url": "http://careers.expediagroup.com/job/intern-business-development-associate/sao-paulo-sao-paulo/R-106236/"
       },
+      "sitemap:http://careers.expediagroup.com/job/it-technical-support-tech/montreal-quebec/R-111217/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "it technical support tech",
+        "url": "http://careers.expediagroup.com/job/it-technical-support-tech/montreal-quebec/R-111217/"
+      },
       "sitemap:http://careers.expediagroup.com/job/lead-product-designer-personalization-amp-ai-experiences/austin-tx/R-110486-1/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -33090,6 +33118,13 @@
         "rule": null,
         "title": "lead product designer personalization amp ai experiences",
         "url": "http://careers.expediagroup.com/job/lead-product-designer-personalization-amp-ai-experiences/seattle-wa/R-110486-2/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/learning-amp-development-specialist/vancouver-british-columbia/R-111650/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "learning amp development specialist",
+        "url": "http://careers.expediagroup.com/job/learning-amp-development-specialist/vancouver-british-columbia/R-111650/"
       },
       "sitemap:http://careers.expediagroup.com/job/machine-learning-engineer-iii/bangalore-bangalore/R-111412/": {
         "decision": "baseline",
@@ -33343,6 +33378,13 @@
         "title": "principal product manager ui platform",
         "url": "http://careers.expediagroup.com/job/principal-product-manager-ui-platform/seattle-wa/R-111284/"
       },
+      "sitemap:http://careers.expediagroup.com/job/principal-software-development-engineer-business-to-agent/seattle-wa/R-106238/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "location",
+        "title": "Principal Software Development Engineer - Business to Agent",
+        "url": "http://careers.expediagroup.com/job/principal-software-development-engineer-business-to-agent/seattle-wa/R-106238/"
+      },
       "sitemap:http://careers.expediagroup.com/job/product-designer-iii-supply-amp-payments/austin-tx/R-111591/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -33454,6 +33496,27 @@
         "rule": null,
         "title": "senior business development manager advertising",
         "url": "http://careers.expediagroup.com/job/senior-business-development-manager-advertising/chicago-il/R-111056/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/austin-tx/R-111563-1/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "senior business programs manager",
+        "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/austin-tx/R-111563-1/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/london-london-city-of/R-111563/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "senior business programs manager",
+        "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/london-london-city-of/R-111563/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/seattle-wa/R-111563-2/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "senior business programs manager",
+        "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/seattle-wa/R-111563-2/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-copy-editor/london-london-city-of/R-111307/": {
         "decision": "reject",
@@ -33644,6 +33707,13 @@
         "title": "senior software development engineer",
         "url": "http://careers.expediagroup.com/job/senior-software-development-engineer/bangalore-bangalore/R-111146/"
       },
+      "sitemap:http://careers.expediagroup.com/job/senior-software-development-engineer/gurgaon-hary-na/R-111465/": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Senior Software Development Engineer",
+        "url": "http://careers.expediagroup.com/job/senior-software-development-engineer/gurgaon-hary-na/R-111465/"
+      },
       "sitemap:http://careers.expediagroup.com/job/senior-software-development-engineer/london-london-city-of/R-101702/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -33763,6 +33833,13 @@
         "title": "software development engineer iii",
         "url": "http://careers.expediagroup.com/job/software-development-engineer-iii/london-london-city-of/R-104524/"
       },
+      "sitemap:http://careers.expediagroup.com/job/software-development-engineer-iii/seattle-wa/R-111493/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "location",
+        "title": "Software Development Engineer III",
+        "url": "http://careers.expediagroup.com/job/software-development-engineer-iii/seattle-wa/R-111493/"
+      },
       "sitemap:http://careers.expediagroup.com/job/solution-engineer/london-london-city-of/R-111263/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -33819,6 +33896,27 @@
         "title": "sr technical program manager emerging business adtech",
         "url": "http://careers.expediagroup.com/job/sr-technical-program-manager-emerging-business-adtech/chicago-il/R-110348/"
       },
+      "sitemap:http://careers.expediagroup.com/job/strategic-initiative-manager/austin-tx/R-111167-1/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "strategic initiative manager",
+        "url": "http://careers.expediagroup.com/job/strategic-initiative-manager/austin-tx/R-111167-1/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/strategic-initiative-manager/chicago-il/R-111167/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "strategic initiative manager",
+        "url": "http://careers.expediagroup.com/job/strategic-initiative-manager/chicago-il/R-111167/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/strategic-initiative-manager/seattle-wa/R-111167-2/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "strategic initiative manager",
+        "url": "http://careers.expediagroup.com/job/strategic-initiative-manager/seattle-wa/R-111167-2/"
+      },
       "sitemap:http://careers.expediagroup.com/job/supply-access-amp-compliance-specialist/singapore-singapore/R-111349/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -33832,6 +33930,20 @@
         "rule": null,
         "title": "tax manager international",
         "url": "http://careers.expediagroup.com/job/tax-manager-international/seattle-wa/R-110086/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/technical-amp-ai-solutions-engineer-ii/london-london-city-of/R-111739/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "location",
+        "title": "Technical &amp; AI Solutions Engineer II",
+        "url": "http://careers.expediagroup.com/job/technical-amp-ai-solutions-engineer-ii/london-london-city-of/R-111739/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/technical-amp-ai-solutions-engineer-ii/madrid-madrid/R-111739-1/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "location",
+        "title": "Technical &amp; AI Solutions Engineer II",
+        "url": "http://careers.expediagroup.com/job/technical-amp-ai-solutions-engineer-ii/madrid-madrid/R-111739-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/technical-product-manager-iii/madrid-madrid/R-111281/": {
         "decision": "baseline",
@@ -35035,6 +35147,13 @@
         "title": "east area sale director mid market sales",
         "url": "https://jobs.intuit.com/job/atlanta/east-area-sale-director-mid-market-sales/27595/104185657696"
       },
+      "sitemap:https://jobs.intuit.com/job/atlanta/east-area-sales-director-mid-market-sales/27595/104185657696": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "exclude",
+        "title": "east area sales director mid market sales",
+        "url": "https://jobs.intuit.com/job/atlanta/east-area-sales-director-mid-market-sales/27595/104185657696"
+      },
       "sitemap:https://jobs.intuit.com/job/atlanta/manager-payroll-tax-operations/27595/103274381120": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -35076,6 +35195,13 @@
         "rule": null,
         "title": "money sales lending specialist",
         "url": "https://jobs.intuit.com/job/atlanta/money-sales-lending-specialist/27595/97097980064"
+      },
+      "sitemap:https://jobs.intuit.com/job/atlanta/partner-development-manager/27595/104194108816": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "partner development manager",
+        "url": "https://jobs.intuit.com/job/atlanta/partner-development-manager/27595/104194108816"
       },
       "sitemap:https://jobs.intuit.com/job/atlanta/partner-experience-lead-principal/27595/103738658096": {
         "decision": "baseline",
@@ -36834,6 +36960,13 @@
         "title": "senior staff people analytics executive insights lead",
         "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-people-analytics-executive-insights-lead/27595/101418957328"
       },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/senior-staff-product-designer-fintech-risk/27595/104194108608": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "senior staff product designer fintech risk",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-designer-fintech-risk/27595/104194108608"
+      },
       "sitemap:https://jobs.intuit.com/job/mountain-view/senior-staff-product-designer-quickbooks-capital/27595/101575725696": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -38199,6 +38332,13 @@
         "title": "senior ai scientist credit karma",
         "url": "https://jobs.intuit.com/job/oakland/senior-ai-scientist-credit-karma/27595/102266837904"
       },
+      "sitemap:https://jobs.intuit.com/job/oakland/senior-data-scientist-engagement/27595/104194109104": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "exclude",
+        "title": "senior data scientist engagement",
+        "url": "https://jobs.intuit.com/job/oakland/senior-data-scientist-engagement/27595/104194109104"
+      },
       "sitemap:https://jobs.intuit.com/job/oakland/senior-data-scientist-personal-finance/27595/99777862688": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -38562,6 +38702,13 @@
         "rule": null,
         "title": "lead accountant money movement",
         "url": "https://jobs.intuit.com/job/san-diego/lead-accountant-money-movement/27595/103086040736"
+      },
+      "sitemap:https://jobs.intuit.com/job/san-diego/lead-accountant-turbo-tax-fast-money/27595/104194108960": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "lead accountant turbo tax fast money",
+        "url": "https://jobs.intuit.com/job/san-diego/lead-accountant-turbo-tax-fast-money/27595/104194108960"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/lead-sox-program-strategy-and-audit-excellence-itgc-itac/27595/100680231344": {
         "decision": "baseline",
@@ -39066,6 +39213,13 @@
         "rule": null,
         "title": "principal product marketing manager field services",
         "url": "https://jobs.intuit.com/job/san-francisco/principal-product-marketing-manager-field-services/27595/104148831568"
+      },
+      "sitemap:https://jobs.intuit.com/job/san-francisco/principal-product-marketing-manager-quickbooks-capital/27595/104194108720": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "principal product marketing manager quickbooks capital",
+        "url": "https://jobs.intuit.com/job/san-francisco/principal-product-marketing-manager-quickbooks-capital/27595/104194108720"
       },
       "sitemap:https://jobs.intuit.com/job/san-francisco/principal-product-marketing-manager-quickbooks/27595/102111822912": {
         "decision": "baseline",
@@ -43829,6 +43983,13 @@
         "title": "Principal Core Infrastructure Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/341165"
       },
+      "oraclecloud:341468": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/341468"
+      },
       "oraclecloud:341529": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -44143,6 +44304,13 @@
         "rule": null,
         "title": "Program Manager 4",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346551"
+      },
+      "oraclecloud:346574": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346574"
       },
       "oraclecloud:346653": {
         "decision": "baseline",
@@ -46839,6 +47007,13 @@
         "title": "Senior Principal Consultant",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352038"
       },
+      "oraclecloud:352053": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Senior Network Hardware Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352053"
+      },
       "oraclecloud:352054": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -46943,6 +47118,13 @@
         "rule": null,
         "title": "Principal Core Infrastructure Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352378"
+      },
+      "oraclecloud:352381": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Principal Application Solution Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352381"
       },
       "oraclecloud:352393": {
         "decision": "baseline",
@@ -47077,12 +47259,145 @@
         "title": "Principal Advanced Services Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352581"
       },
+      "oraclecloud:352772": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Principal Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352772"
+      },
+      "oraclecloud:352779": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Application Software Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352779"
+      },
+      "oraclecloud:352781": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 3-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352781"
+      },
+      "oraclecloud:352783": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Application Software Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352783"
+      },
+      "oraclecloud:352784": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 3-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352784"
+      },
       "oraclecloud:352785": {
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "none",
         "title": "Analyst, IVT",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352785"
+      },
+      "oraclecloud:352786": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 3-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352786"
+      },
+      "oraclecloud:352787": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 3-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352787"
+      },
+      "oraclecloud:352792": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352792"
+      },
+      "oraclecloud:352794": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Supervisor-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352794"
+      },
+      "oraclecloud:352795": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352795"
+      },
+      "oraclecloud:352797": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352797"
+      },
+      "oraclecloud:352798": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352798"
+      },
+      "oraclecloud:352801": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352801"
+      },
+      "oraclecloud:352802": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352802"
+      },
+      "oraclecloud:352804": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352804"
+      },
+      "oraclecloud:352806": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352806"
+      },
+      "oraclecloud:352809": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352809"
+      },
+      "oraclecloud:352817": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "none",
+        "title": "Principal Product Manager",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352817"
+      },
+      "oraclecloud:352828": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T04:43+00:00",
+        "rule": "fuzzy",
+        "title": "Application Solution Developer 1",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828"
       }
     }
   },

@@ -121,3 +121,10 @@
 | 2026-12-04 | Amazon | Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra) |
 | 2026-12-04 | Amazon | Business Intelligence Engineer | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer) |
 | 2026-12-04 | Atlassian | Sr. Solutions Engineer, ITSM - LATAM |  | location-unknown | 76 | [link](https://careers-americas.icims.com/jobs/28787/sr.-solutions-engineer%2c-itsm---latam/job) |
+| 2026-12-05 | Oracle | Principal Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352772) |
+| 2026-12-05 | Oracle | Application Software Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352779) |
+| 2026-12-05 | Oracle | Application Software Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352783) |
+| 2026-12-05 | Oracle | Application Solution Developer 1 | BENGALURU, KARNATAKA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828) |
+| 2026-12-05 | Oracle | Principal Application Solution Developer | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352381) |
+| 2026-12-05 | Oracle | Senior Network Hardware Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352053) |
+| 2026-12-05 | Expedia Group | Senior Software Development Engineer | Gurgaon, Haryāna, India | fuzzy | 76 | [link](http://careers.expediagroup.com/job/senior-software-development-engineer/gurgaon-hary-na/R-111465/) |
