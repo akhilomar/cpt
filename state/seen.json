@@ -47315,6 +47315,13 @@
         "title": "Principal Advanced Services Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352581"
       },
+      "oraclecloud:352764": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T21:59+00:00",
+        "rule": "none",
+        "title": "Principal Technical Account Manager",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352764"
+      },
       "oraclecloud:352772": {
         "decision": "near_miss",
         "first_seen": "2026-12-05T04:43+00:00",
@@ -62930,6 +62937,13 @@
         "rule": null,
         "title": "customer development manager",
         "url": "https://careers.unilever.com/en/job/navi-mumbai/customer-development-manager/34155/103863513392"
+      },
+      "sitemap:https://careers.unilever.com/en/job/navi-mumbai/finance-executive/34155/97002249536": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T21:59+00:00",
+        "rule": "none",
+        "title": "finance executive",
+        "url": "https://careers.unilever.com/en/job/navi-mumbai/finance-executive/34155/97002249536"
       },
       "sitemap:https://careers.unilever.com/en/job/navi-mumbai/modern-trade-account-specialist/34155/99338063536": {
         "decision": "baseline",
