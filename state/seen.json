@@ -3612,6 +3612,13 @@
         "title": "Sr. Fire Protection Engineer, Mech, Fire and Water System Engineering",
         "url": "https://www.amazon.jobs/en/jobs/10469555/sr-fire-protection-engineer-mech-fire-and-water-system-engineering"
       },
+      "amazon:10469733": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "none",
+        "title": "Early Lifecycle Manager, INRME",
+        "url": "https://www.amazon.jobs/en/jobs/10469733/early-lifecycle-manager-inrme"
+      },
       "amazon:10469758": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -4521,6 +4528,13 @@
         "rule": null,
         "title": "Data Engineer II, CMT",
         "url": "https://www.amazon.jobs/en/jobs/10499545/data-engineer-ii-cmt"
+      },
+      "amazon:10499561": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "none",
+        "title": "Senior Product Manager, Amazon Now",
+        "url": "https://www.amazon.jobs/en/jobs/10499561/senior-product-manager-amazon-now"
       },
       "amazon:10499594": {
         "decision": "baseline",
@@ -11683,6 +11697,13 @@
         "title": "Sr Associate, Quality Services, QS, Access point QS",
         "url": "https://www.amazon.jobs/en/jobs/10600954/sr-associate-quality-services-qs-access-point-qs"
       },
+      "amazon:10600973": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "fuzzy",
+        "title": "Quality Assurance Engineer, IES Prime Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10600973/quality-assurance-engineer-ies-prime-tech"
+      },
       "amazon:10601320": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -12018,6 +12039,13 @@
         "rule": null,
         "title": "RME Cluster Manager, RME Team",
         "url": "https://www.amazon.jobs/en/jobs/10603065/rme-cluster-manager-rme-team"
+      },
+      "amazon:10603066": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "none",
+        "title": "Quality Manager, Last Mile ACES - Quality",
+        "url": "https://www.amazon.jobs/en/jobs/10603066/quality-manager-last-mile-aces-quality"
       },
       "amazon:10603067": {
         "decision": "baseline",
@@ -16861,6 +16889,13 @@
         "rule": null,
         "title": "Senior Manager-Technology Risk & Control",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016041"
+      },
+      "oraclecloud:26016044": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "none",
+        "title": "Apprentice",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016044"
       },
       "oraclecloud:26016064": {
         "decision": "baseline",
@@ -32902,6 +32937,13 @@
         "title": "data scientist iii loyalty analytics",
         "url": "http://careers.expediagroup.com/job/data-scientist-iii-loyalty-analytics/bangalore-bangalore/R-111579/"
       },
+      "sitemap:http://careers.expediagroup.com/job/data-scientist-iii-product-analytics-payments-orders-amp-reservations/gurgaon-hary-na/R-111402/": {
+        "decision": "reject",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "exclude",
+        "title": "data scientist iii product analytics payments orders amp reservations",
+        "url": "http://careers.expediagroup.com/job/data-scientist-iii-product-analytics-payments-orders-amp-reservations/gurgaon-hary-na/R-111402/"
+      },
       "sitemap:http://careers.expediagroup.com/job/director-creator-amp-social/seattle-wa/R-111276/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -47076,6 +47118,20 @@
         "rule": null,
         "title": "Oracle Fusion ERP Functional Architect",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352171"
+      },
+      "oraclecloud:352231": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "fuzzy",
+        "title": "Principal Advanced Services Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352231"
+      },
+      "oraclecloud:352242": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-05T14:14+00:00",
+        "rule": "fuzzy",
+        "title": "Principal Advanced Services Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352242"
       },
       "oraclecloud:352278": {
         "decision": "baseline",
