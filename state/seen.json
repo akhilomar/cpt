@@ -36715,6 +36715,13 @@
         "title": "senior ai scientist consumer group ai",
         "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-consumer-group-ai/27595/99560732928"
       },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-fintech-risk-ai-ml/27595/104198582032": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T03:11+00:00",
+        "rule": "none",
+        "title": "senior ai scientist fintech risk ai ml",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-fintech-risk-ai-ml/27595/104198582032"
+      },
       "sitemap:https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-fintech-risk-ai/27595/101632992352": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -47314,6 +47321,13 @@
         "rule": null,
         "title": "Principal Advanced Services Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352581"
+      },
+      "oraclecloud:352584": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-06T03:11+00:00",
+        "rule": "fuzzy",
+        "title": "Senior Quality Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352584"
       },
       "oraclecloud:352764": {
         "decision": "reject",
