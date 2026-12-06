@@ -16464,6 +16464,20 @@
         "title": "Business Intelligence Engineer",
         "url": "https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer"
       },
+      "amazon:10621656": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Executive Assistant, IES CFX and Prime",
+        "url": "https://www.amazon.jobs/en/jobs/10621656/executive-assistant-ies-cfx-and-prime"
+      },
+      "amazon:10621659": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Sr. Visual Designer, WHS Safety Engagement Team",
+        "url": "https://www.amazon.jobs/en/jobs/10621659/sr-visual-designer-whs-safety-engagement-team"
+      },
       "amazon:3104755": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -47475,6 +47489,125 @@
         "rule": "fuzzy",
         "title": "Application Solution Developer 1",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828"
+      },
+      "oraclecloud:352830": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Billing Analyst- Netsuite",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352830"
+      },
+      "oraclecloud:352831": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352831"
+      },
+      "oraclecloud:352833": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352833"
+      },
+      "oraclecloud:352836": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Project Accounting Analyst",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352836"
+      },
+      "oraclecloud:352840": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352840"
+      },
+      "oraclecloud:352843": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352843"
+      },
+      "oraclecloud:352844": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352844"
+      },
+      "oraclecloud:352848": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352848"
+      },
+      "oraclecloud:352849": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352849"
+      },
+      "oraclecloud:352850": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352850"
+      },
+      "oraclecloud:352879": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352879"
+      },
+      "oraclecloud:352882": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352882"
+      },
+      "oraclecloud:352885": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352885"
+      },
+      "oraclecloud:352888": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352888"
+      },
+      "oraclecloud:352889": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352889"
+      },
+      "oraclecloud:352890": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352890"
+      },
+      "oraclecloud:352891": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "Accounting Support A1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352891"
       }
     }
   },
@@ -53945,6 +54078,13 @@
         "rule": null,
         "title": "Software Engineer - Dynamic Tables",
         "url": "https://jobs.ashbyhq.com/snowflake/99dfc810-9487-4ac1-91a8-50acefd05bae"
+      },
+      "ashby:9b20c768-ca5a-48b0-886a-1dbd8a283c68": {
+        "decision": "dropped",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "location",
+        "title": "Enterprise Account Executive, Acquisition",
+        "url": "https://jobs.ashbyhq.com/snowflake/9b20c768-ca5a-48b0-886a-1dbd8a283c68"
       },
       "ashby:9b8581c8-764c-44cf-aa40-f866e650cf6e": {
         "decision": "baseline",
@@ -63175,6 +63315,13 @@
         "rule": null,
         "title": "she supervisor gateway",
         "url": "https://careers.unilever.com/en/job/plaeng-yao/she-supervisor-gateway/34155/97167710560"
+      },
+      "sitemap:https://careers.unilever.com/en/job/pondi/assistant-finance-manager/34155/101749518800": {
+        "decision": "reject",
+        "first_seen": "2026-12-06T12:34+00:00",
+        "rule": "none",
+        "title": "assistant finance manager",
+        "url": "https://careers.unilever.com/en/job/pondi/assistant-finance-manager/34155/101749518800"
       },
       "sitemap:https://careers.unilever.com/en/job/port-sunlight/project-technician/34155/104092418784": {
         "decision": "reject",
