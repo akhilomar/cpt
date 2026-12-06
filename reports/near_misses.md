@@ -132,3 +132,4 @@
 | 2026-12-05 | Oracle | Principal Advanced Services Engineer | BENGALURU, KARNATAKA, India; NOIDA, UTTAR PRADESH, India; CHENNAI, TAMIL NADU, India; HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352242) |
 | 2026-12-05 | Amazon | Quality Assurance Engineer, IES Prime Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10600973/quality-assurance-engineer-ies-prime-tech) |
 | 2026-12-06 | Oracle | Senior Quality Engineer | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352584) |
+| 2026-12-06 | Stripe | Software Engineer, New Grad | Bangalore; IN-Bengaluru | fuzzy | 76 | [link](https://stripe.com/jobs/search?gh_jid=8130876) |

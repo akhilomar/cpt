@@ -28,7 +28,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 2005,
+    "last_job_count": 2010,
     "last_success": "2026-12-06"
   },
   "American Express": {
@@ -36,7 +36,15 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 77,
+    "last_job_count": 71,
+    "last_success": "2026-12-06"
+  },
+  "Angel One": {
+    "alerted": null,
+    "consecutive_failures": 0,
+    "last_attempt": "2026-12-06",
+    "last_error": null,
+    "last_job_count": 2,
     "last_success": "2026-12-06"
   },
   "Apple": {
@@ -71,6 +79,12 @@
     "last_job_count": 107,
     "last_success": "2026-12-06"
   },
+  "Barclays": {
+    "alerted": null,
+    "consecutive_failures": 1,
+    "last_attempt": "2026-12-06",
+    "last_error": "HTTP 429 https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs"
+  },
   "CRED": {
     "alerted": null,
     "consecutive_failures": 0,
@@ -84,7 +98,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 111,
+    "last_job_count": 110,
     "last_success": "2026-12-06"
   },
   "Cisco": {
@@ -100,7 +114,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 846,
+    "last_job_count": 845,
     "last_success": "2026-12-06"
   },
   "Druva": {
@@ -116,7 +130,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 32,
+    "last_job_count": 29,
     "last_success": "2026-12-06"
   },
   "Expedia Group": {
@@ -124,7 +138,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 189,
+    "last_job_count": 180,
     "last_success": "2026-12-06"
   },
   "Goldman Sachs": {
@@ -175,12 +189,28 @@
     "last_job_count": 60,
     "last_success": "2026-12-06"
   },
+  "Myntra": {
+    "alerted": null,
+    "consecutive_failures": 0,
+    "last_attempt": "2026-12-06",
+    "last_error": null,
+    "last_job_count": 57,
+    "last_success": "2026-12-06"
+  },
   "Oracle": {
     "alerted": null,
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 515,
+    "last_job_count": 513,
+    "last_success": "2026-12-06"
+  },
+  "PayU": {
+    "alerted": null,
+    "consecutive_failures": 0,
+    "last_attempt": "2026-12-06",
+    "last_error": null,
+    "last_job_count": 147,
     "last_success": "2026-12-06"
   },
   "PepsiCo": {
@@ -215,6 +245,18 @@
     "last_job_count": 230,
     "last_success": "2026-12-06"
   },
+  "Samsung Research": {
+    "alerted": null,
+    "consecutive_failures": 1,
+    "last_attempt": "2026-12-06",
+    "last_error": "HTTP 429 https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+  },
+  "Shell": {
+    "alerted": null,
+    "consecutive_failures": 1,
+    "last_attempt": "2026-12-06",
+    "last_error": "HTTP 429 https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
+  },
   "Snowflake": {
     "alerted": null,
     "consecutive_failures": 0,
@@ -231,6 +273,12 @@
     "last_job_count": 750,
     "last_success": "2026-12-06"
   },
+  "Synechron": {
+    "alerted": null,
+    "consecutive_failures": 1,
+    "last_attempt": "2026-12-06",
+    "last_error": "HTTP 429 https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/SynechronCareers/jobs"
+  },
   "Thoughtworks": {
     "alerted": null,
     "consecutive_failures": 0,
@@ -244,7 +292,19 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-06",
     "last_error": null,
-    "last_job_count": 303,
+    "last_job_count": 290,
     "last_success": "2026-12-06"
+  },
+  "VMware (Broadcom)": {
+    "alerted": null,
+    "consecutive_failures": 1,
+    "last_attempt": "2026-12-06",
+    "last_error": "HTTP 429 https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs"
+  },
+  "bp": {
+    "alerted": null,
+    "consecutive_failures": 1,
+    "last_attempt": "2026-12-06",
+    "last_error": "HTTP 429 https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs"
   }
 }
