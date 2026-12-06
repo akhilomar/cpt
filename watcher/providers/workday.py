@@ -8,7 +8,7 @@ from ._util import join, parse_date
 PAGE = 20
 MAX_PAGES = 100
 ROW_CAP = 2000  # some tenants stop paging at offset 2000 and report total == 2000
-SPACING = 0.25
+SPACING = 2.0  # one request every 2 s per site: faster bursts get HTTP 429
 HOST = re.compile(r"([a-z0-9-]+)\.(wd\d+)\.myworkdayjobs\.com")
 
 

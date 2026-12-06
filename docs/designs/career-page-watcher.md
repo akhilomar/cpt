@@ -458,6 +458,12 @@ Notes on this table:
     adapters: **amazon** (amazon.jobs `search.json`, `country=IND`) and **atlassian** (one
     `endpoint/careers/listings` feed). The sitemap adapter gained `selectors.title_segment` for
     sites whose URL puts the title before the city (Expedia).
+*   **2026-12-06:** two single-company feeds, **mynexthire** (Angel One, one `reqlist/get` POST) and
+    **spire2grow** (Myntra, the public `requisition/_search` API its app reads). The sitemap adapter
+    accepts any sitemap namespace (SuccessFactors uses Google's old one) and a fixed
+    `selectors.location` (PayU). Workday requests are spaced 2 s apart and HTTP 429 backs off
+    15/30/60 s. `seen.json` records now store `location` and a `closed` date when a job leaves the
+    site, and `python -m watcher trends` writes `reports/trends.md` after every run.
 *   **SuccessFactors, Darwinbox and Keka** have no starting company.
     Whether their adapters are built now (with fixtures copied from career-ops' documented
     shapes, untested against a live site) or deferred until a company needs one is author

@@ -7,15 +7,14 @@ from ..models import FetchError, Job
 from . import jsonld
 from ._util import origin
 
-NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
-
-
 def _locs(xml: str) -> tuple[str, list[str]]:
     try:
         root = ET.fromstring(xml.encode())  # bytes: a UTF-8 BOM is accepted
     except ET.ParseError as e:
         raise FetchError(f"sitemap: invalid XML ({e})") from e
-    return root.tag.removeprefix(NS), [e.text.strip() for e in root.iter(f"{NS}loc") if e.text]
+    # Any namespace: SuccessFactors (PayU) still uses Google's old http://www.google.com/schemas/sitemap/0.9.
+    local = lambda tag: tag.rsplit("}", 1)[-1]
+    return local(root.tag), [e.text.strip() for e in root.iter() if local(e.tag) == "loc" and e.text]
 
 
 def fetch(company, http, roles) -> list[Job]:
@@ -34,8 +33,11 @@ def fetch(company, http, roles) -> list[Job]:
             segs = [x for x in urlsplit(url).path.split("/") if x]
             i = int(company.selectors["title_segment"])
             slug = segs[i] if -len(segs) <= i < len(segs) else slug
+        # shortcut: selectors.location fixes one location for every job (PayU: India-only site whose pages
+        # have no JSON-LD), so generic titles get no description; parse the page's microdata if that matters.
+        fixed = company.selectors.get("location", "")
         jobs.append(Job(id=f"sitemap:{url}", company=company.name, title=re.sub(r"[-_]+", " ", slug).strip(),
-                        location="", url=url, location_known=False))
+                        location=fixed, url=url, location_known=bool(fixed)))
     return jobs
 
 

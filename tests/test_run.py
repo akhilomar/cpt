@@ -198,3 +198,32 @@ def test_missing_topic_fails(env, monkeypatch):
     monkeypatch.delenv("NTFY_TOPIC")
     with pytest.raises(Exception, match="NTFY_TOPIC"):
         env.go()
+
+
+def test_closed_stamped_when_a_job_disappears_and_cleared_when_back(env):
+    env.fake.jobs = [job(1), job(2)]
+    env.go()
+    env.fake.jobs = [job(1)]
+    env.go(now=NOW + timedelta(days=3))
+    jobs = env.state("seen")["Acme"]["jobs"]
+    assert jobs["fake:2"]["closed"] == "2026-12-01" and "closed" not in jobs["fake:1"]
+    env.fake.jobs = [job(1), job(2)]
+    env.go(now=NOW + timedelta(days=4))
+    assert "closed" not in env.state("seen")["Acme"]["jobs"]["fake:2"]
+
+
+def test_trends_report():
+    from datetime import date
+    from watcher import trends
+    rec = lambda d, dec, title="Data Engineer", loc="Bangalore, India", **kw: {  # noqa: E731
+        "first_seen": d + "T06:00+00:00", "title": title, "url": "u", "location": loc, "decision": dec, **kw}
+    seen = {"Acme": {"jobs": {
+        "a": rec("2026-12-01", "accept", closed="2026-12-05"),
+        "b": rec("2026-12-02", "reject", title="Designer", loc="Pune"),
+        "c": rec("2026-11-01", "baseline"),       # baseline: not counted as new
+        "d": rec("2026-12-02", "dropped", loc="Singapore")}}}
+    out = trends.build(seen, ["india", "bengaluru", "bangalore", "pune"], date(2026, 12, 6))
+    assert "| 2026-11-30 | 2 | 1 |" in out          # week of Monday 30 Nov: 2 India jobs, 1 data role
+    assert "| Acme | 2 | 1 | 2 | 4 |" in out        # open now: b and c (d is outside India); a was open 4 days
+    assert "| bengaluru | 1 |" in out and "| pune | 1 |" in out
+    assert "| Data Engineer | 1 |" in out

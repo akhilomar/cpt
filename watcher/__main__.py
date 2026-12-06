@@ -19,6 +19,7 @@ def main(argv=None) -> int:
     run.add_argument("--dry-run", action="store_true")
     run.add_argument("--company")
     sub.add_parser("notify-test", help="send one test push to NTFY_TOPIC")
+    sub.add_parser("trends", help="write reports/trends.md from state/seen.json")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="replace")  # Windows consoles cannot print every job title
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s", stream=sys.stdout)
@@ -40,6 +41,10 @@ def main(argv=None) -> int:
         if args.cmd == "run":
             from .runner import run as do_run
             summary = do_run(dry_run=args.dry_run, only=args.company)
+            return 0
+        if args.cmd == "trends":
+            from .trends import write
+            write()
             return 0
         if args.cmd == "notify-test":
             from .notify import notify_test

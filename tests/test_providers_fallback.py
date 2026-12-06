@@ -148,3 +148,12 @@ def test_sitemap_title_segment_picks_the_title_part():
     http, _ = mock_http({("GET", "https://careers.acme.com/jobs.xml"): [xml]})
     [job] = sitemap.fetch(c, http, ROLES)
     assert job.title == "senior data engineer"
+
+
+def test_sitemap_old_google_namespace_and_fixed_location():
+    c = Company("PayU", "sitemap", "https://careers.payu.in", selectors={"url_pattern": "/job/", "location": "India"})
+    xml = ('<urlset xmlns="http://www.google.com/schemas/sitemap/0.9"><url><loc>'
+           'https://careers.payu.in/PayU/job/Bengaluru-Data-Engineer/3795780/</loc></url></urlset>')
+    http, _ = mock_http({("GET", "https://careers.payu.in/sitemap.xml"): [xml]})
+    [job] = sitemap.fetch(c, http, ROLES)
+    assert (job.title, job.location, job.location_known) == ("Bengaluru Data Engineer", "India", True)

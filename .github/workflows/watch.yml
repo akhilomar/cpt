@@ -31,7 +31,7 @@ permissions:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
 
@@ -51,7 +51,7 @@ jobs:
           fi
 
       - name: Watcher
-        timeout-minutes: 15   # ~31 companies took 3.5 min locally; GitHub runners can be slower
+        timeout-minutes: 30   # ~31 companies took 3.5 min locally; each Workday site backing off on HTTP 429 adds up to 2 min
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           COMMAND: ${{ inputs.command || 'run' }}
@@ -63,7 +63,8 @@ jobs:
             run)
               [ "$DRY_RUN" = "true" ] && args+=(--dry-run)
               [ -n "$ARG" ] && args+=(--company "$ARG")
-              python -m watcher run "${args[@]}" ;;
+              python -m watcher run "${args[@]}"
+              [ "$DRY_RUN" = "true" ] || python -m watcher trends ;;
             check-company) python -m watcher check-company "$ARG" --dump dumps ;;
             test-match) python -m watcher test-match "$ARG" ;;
             notify-test) python -m watcher notify-test ;;

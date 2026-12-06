@@ -40,7 +40,7 @@ def make(*responses, robots=None):
 def test_429_twice_then_ok():
     http, waits = make(httpx.Response(429), httpx.Response(429), httpx.Response(200, json={"a": 1}))
     assert http.get_json(URL) == {"a": 1}
-    assert waits == [2, 4]
+    assert waits == [15, 30]
 
 
 def test_retry_after_used_when_small_and_ignored_when_large():

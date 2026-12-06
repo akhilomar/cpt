@@ -41,10 +41,19 @@ class Seen:
     def mark(self, company: str, job, decision: str, rule, now: datetime) -> None:
         self.data.setdefault(company, {"jobs": {}})["jobs"][job.id] = _record(job, decision, rule, now)
 
+    def close_missing(self, company: str, current_ids, now: datetime) -> None:
+        """Stamp "closed" on jobs the site no longer lists (for reports/trends.md); clear it if one returns.
+        Only closing jobs change, so the committed file stays small."""
+        for job_id, rec in self.data.get(company, {}).get("jobs", {}).items():
+            if job_id in current_ids:
+                rec.pop("closed", None)
+            elif "closed" not in rec:
+                rec["closed"] = now.date().isoformat()
+
 
 def _record(job, decision, rule, now) -> dict:
     return {"first_seen": now.isoformat(timespec="minutes"), "title": job.title, "url": job.url,
-            "decision": decision, "rule": rule}
+            "location": job.location, "decision": decision, "rule": rule}
 
 
 class Health:

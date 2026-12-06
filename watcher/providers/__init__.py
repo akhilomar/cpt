@@ -5,7 +5,7 @@ Darwinbox, Keka and SuccessFactors are designed in the
 design doc (section 4) and detected by check-company, but not built until a company needs one.
 """
 
-from . import amazon, ashby, atlassian, greenhouse, jibe, jsonld, lever, oraclecloud, phenom, playwright_adapter, sitemap, smartrecruiters, workday
+from . import amazon, ashby, atlassian, greenhouse, jibe, jsonld, lever, mynexthire, oraclecloud, phenom, playwright_adapter, sitemap, smartrecruiters, spire2grow, workday
 
 PROVIDERS: dict = {
     "amazon": amazon,
@@ -15,10 +15,12 @@ PROVIDERS: dict = {
     "jibe": jibe,
     "jsonld": jsonld,
     "lever": lever,
+    "mynexthire": mynexthire,
     "oraclecloud": oraclecloud,
     "phenom": phenom,
     "playwright": playwright_adapter,
     "sitemap": sitemap,
     "smartrecruiters": smartrecruiters,
+    "spire2grow": spire2grow,
     "workday": workday,
 }

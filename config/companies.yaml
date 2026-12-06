@@ -122,12 +122,38 @@ companies:
     selectors: {item: div.job-list-item, title: h3 a, link: h3 a, location: ".job-title-location span:not(.a11y)",
                 next: "button[aria-label='Next Page']"}
 
-# Checked 2026-11-29 and 2026-12-03 and NOT added. Each blocks automated visitors or has no feed:
-#   Blocked by robots.txt : Google, Microsoft, Morgan Stanley, PayPal, VMware (Broadcom),
-#                           TotalEnergies, Flipkart (TurboHire)
+  # Added 2026-12-06.
+  - name: Angel One
+    provider: mynexthire   # the feed behind angelone.in/careers
+    careers_url: https://angelone.mynexthire.com
+    front_end: https://www.angelone.in/careers
+
+  - name: Myntra
+    provider: spire2grow   # the public feed jobs.myntra.com's app reads (the page is drawn on a canvas)
+    careers_url: https://jobs.myntra.com
+    selectors: {workspace: MYNTRA-93as3, workflow: WFU_1796553264741000}
+
+  - name: PayU
+    provider: sitemap   # SuccessFactors site, India only; its pages carry no JSON-LD
+    careers_url: https://careers.payu.in
+    selectors: {url_pattern: /job/, location: India}
+
+  # Workday only. Requests are spaced 2 s apart and back off on HTTP 429; Workday has rate-limited
+  # these at times (2026-12-06 from a home IP). If one keeps failing you get one "failing" alert.
+  - {name: Shell, careers_url: https://shell.wd3.myworkdayjobs.com/ShellCareers}
+  - {name: Barclays, careers_url: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays}
+  - {name: Synechron, careers_url: https://synechron.wd1.myworkdayjobs.com/SynechronCareers}
+  - {name: Samsung Research, careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers}
+  - {name: bp, careers_url: https://bpinternational.wd3.myworkdayjobs.com/bpCareers}
+  - {name: VMware (Broadcom), careers_url: https://broadcom.wd1.myworkdayjobs.com/External_Career}
+
+# Checked 2026-11-29, 2026-12-03 and 2026-12-06 and NOT added:
+#   Blocked by robots.txt : Google, Microsoft, Morgan Stanley (eightfold), PayPal (eightfold; careers.pypl.com
+#                           sitemap lists only events), TotalEnergies (job search disallowed; sitemap has no
+#                           jobs), Flipkart (TurboHire)
 #   Refuse automated visits: Revolut (403), Salesforce (Access Denied), ServiceNow (403),
 #                           Uber (406), Visa (429), Walmart (results never load)
-#   Workday only, 429     : Shell, Synechron, Barclays, Samsung Research, bp
-#   No job feed found     : Myntra (app drawn on a canvas), PayU, Angel One, Dream11 (Lever
-#                           board removed), D. E. Shaw (only evergreen "all positions" pages),
-#                           Aramco India (3 PDF links)
+#   No job list           : Dream11 (Dream Sports site has no openings list; Lever board removed),
+#                           D. E. Shaw (only evergreen "apply" pages), Aramco India (3 PDF links)
+# Workday-fed career sites (Adobe, Chevron, Mastercard, Eli Lilly, Unilever, Cisco, Expedia) list the same
+# jobs as their Workday board: checked for Expedia on 2026-12-06 (all 10 Workday India data jobs on the site).

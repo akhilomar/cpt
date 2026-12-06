@@ -47,7 +47,7 @@ def test_workday_paging_ids_and_locations():
     assert jobs[0].id == "workday:R1000"
     assert jobs[0].url == WD_URL + "/job/Bangalore/Data-Engineer-0_R1000"
     assert jobs[0].location_known and not jobs[1].location_known
-    assert http.slept["t"] == pytest.approx(0.25)
+    assert http.slept["t"] == pytest.approx(workday.SPACING)
 
 
 def test_workday_merges_passes_by_id():
@@ -229,3 +229,33 @@ def test_smartrecruiters_list_and_details():
     assert sr.fetch_details(j, http).description == "Build Kafka pipelines Qualifications: Spark"
     with pytest.raises(FetchError, match="smartrecruiters"):
         sr.company_id("https://example.com/x")
+
+
+def test_mynexthire_feed():
+    from watcher.providers import mynexthire
+    feed = {"reqDetailsBOList": [{"reqId": 7403, "reqTitle": "Data Engineer 2 ", "location": "Bengaluru",
+                                  "locationList": [{"office": "Bengaluru"}, {"office": "Mumbai"}],
+                                  "approvedOn": "2026-12-03T11:14:31.973+0000", "jdDisplay": "<p>Spark</p>"}]}
+    http, calls = mock_http({("POST", "https://angelone.mynexthire.com/employer/careers/reqlist/get"): [feed]})
+    [j] = mynexthire.fetch(company("mynexthire", "https://angelone.mynexthire.com"), http, ROLES)
+    assert (j.id, j.title, j.location, j.posted_at, j.description) == (
+        "mynexthire:7403", "Data Engineer 2", "Bengaluru; Mumbai", date(2026, 12, 3), "Spark")
+    assert j.url.startswith("https://angelone.mynexthire.com/employer/jobs?src=careers&p=eyJwYWdlVHlwZSI6ImpkIi")
+    with pytest.raises(FetchError, match="mynexthire"):
+        mynexthire.fetch(company("mynexthire", "https://example.com"), http, ROLES)
+
+
+def test_spire2grow_pages_until_total():
+    from watcher.providers import spire2grow
+    row = lambda n: {"displayId": str(n), "jobTitle": f"Job {n}", "jobDescription": "<p>Kafka</p>",  # noqa: E731
+                     "jobLocation": [{"fqLocationName": "Bangalore, Karnataka, India"}],
+                     "jobPosting": {"startDate": 1796374402000}}
+    pages = [{"total": 101, "entities": [row(n) for n in range(100)]}, {"total": 101, "entities": [row(100)]}]
+    http, calls = mock_http({("GET", spire2grow.API): pages})
+    c = company("spire2grow", "https://jobs.myntra.com", selectors={"workspace": "W", "workflow": "F"})
+    jobs = spire2grow.fetch(c, http, ROLES)
+    assert len(jobs) == 101 and len(calls) == 2
+    assert (jobs[0].id, jobs[0].url, jobs[0].location, jobs[0].description) == (
+        "spire2grow:0", "https://jobs.myntra.com/jobs/0", "Bangalore, Karnataka, India", "Kafka")
+    with pytest.raises(FetchError, match="workspace"):
+        spire2grow.fetch(company("spire2grow", "https://jobs.myntra.com"), http, ROLES)

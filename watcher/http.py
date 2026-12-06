@@ -14,6 +14,7 @@ log = logging.getLogger("watcher")
 
 RETRY_EXC = (httpx.TimeoutException, httpx.ConnectError, httpx.RemoteProtocolError)
 BACKOFF = (2, 4, 8)  # waits between the 4 attempts
+BACKOFF_429 = (15, 30, 60)  # "too many requests": back off for longer (Workday rate-limits bursts)
 AGENT = "career-page-watcher"
 
 
@@ -75,7 +76,8 @@ class Http:
                     raise FetchError(err)
             if attempt == 3:
                 raise FetchError(err)
-            self.sleep(_retry_after(resp) or BACKOFF[attempt])
+            slow = resp is not None and resp.status_code == 429
+            self.sleep(_retry_after(resp) or (BACKOFF_429 if slow else BACKOFF)[attempt])
         raise AssertionError("unreachable")
 
     def get_json(self, url: str, **kw):

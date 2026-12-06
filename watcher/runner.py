@@ -110,6 +110,7 @@ def run(dry_run=False, only=None, now=None, http=None, send=notify.send, state_d
             log.info("%s: %d jobs", c.name, len(jobs))
             if alert := health.success(c.name, len(jobs), today):
                 alerts.append(alert)
+            seen.close_missing(c.name, {j.id for j in jobs}, now)
             fp = fingerprint(c, roles)
             if seen.needs_baseline(c.name, fp):
                 log.info("%s %s (%d jobs, no pushes)", "would baseline" if dry_run else "baseline", c.name, len(jobs))
