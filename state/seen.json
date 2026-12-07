@@ -16641,6 +16641,22 @@
         "title": "Sr. Visual Designer, WHS Safety Engagement Team",
         "url": "https://www.amazon.jobs/en/jobs/10621659/sr-visual-designer-whs-safety-engagement-team"
       },
+      "amazon:10621689": {
+        "decision": "reject",
+        "first_seen": "2026-12-07T02:28+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "DCO Tech 3, HYD-Infinity - DCO",
+        "url": "https://www.amazon.jobs/en/jobs/10621689/dco-tech-3-hyd-infinity-dco"
+      },
+      "amazon:10621690": {
+        "decision": "reject",
+        "first_seen": "2026-12-07T02:28+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "DCO Tech 3, HYD-Infinity - DCO",
+        "url": "https://www.amazon.jobs/en/jobs/10621690/dco-tech-3-hyd-infinity-dco"
+      },
       "amazon:3104755": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -20125,6 +20141,7 @@
         "url": "https://globalcareers-atlassian.icims.com/jobs/27693/manager%2c-deal-operations--%28emea%29/job"
       },
       "atlassian:27696": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26288,6 +26305,14 @@
         "title": "Senior Software Engineer",
         "url": "https://careers.cisco.com/global/en/job/2032501"
       },
+      "phenom:2032521": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-07T02:28+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2032521"
+      },
       "phenom:2032547": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -32367,7 +32392,6 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002"
       },
       "greenhouse:8967979002": {
-        "closed": "2026-12-06",
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
@@ -34063,6 +34087,7 @@
         "url": "http://careers.expediagroup.com/job/senior-product-manager-advertising-measurement/seattle-wa/R-111489/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-product-manager-growth/gurgaon-hary-na/R-108701/": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -34354,6 +34379,7 @@
         "url": "http://careers.expediagroup.com/job/strategic-initiative-manager/seattle-wa/R-111167-2/"
       },
       "sitemap:http://careers.expediagroup.com/job/supply-access-amp-compliance-specialist/singapore-singapore/R-111349/": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -35811,6 +35837,7 @@
         "url": "https://jobs.intuit.com/job/bengaluru/senior-manager-data-science/27595/101599762128"
       },
       "sitemap:https://jobs.intuit.com/job/bengaluru/senior-software-engineer/27595/104085225536": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -40292,6 +40319,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785227"
       },
       "oraclecloud:210785335": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -41308,7 +41336,6 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806694"
       },
       "oraclecloud:210806703": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -42392,6 +42419,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812370"
       },
       "oraclecloud:210812421": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -42509,6 +42537,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812823"
       },
       "oraclecloud:210812841": {
+        "closed": "2026-12-07",
         "decision": "near_miss",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "fuzzy",
@@ -42545,6 +42574,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175"
       },
       "oraclecloud:210813197": {
+        "closed": "2026-12-07",
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "none",
@@ -62990,6 +63020,14 @@
         "title": "Sales Manager, Startups & AI AUNZ",
         "url": "https://stripe.com/jobs/search?gh_jid=8440260"
       },
+      "greenhouse:8441541": {
+        "decision": "dropped",
+        "first_seen": "2026-12-07T02:28+00:00",
+        "location": "Singapore; Singapore Locations",
+        "rule": "location",
+        "title": "Account Executive, China (Grower)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8441541"
+      },
       "greenhouse:8442867": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -63362,6 +63400,7 @@
         "url": "https://careers.unilever.com/en/job/6th-of-october-city/c-and-ca-assistant-manager/34155/103687655520"
       },
       "sitemap:https://careers.unilever.com/en/job/6th-of-october-city/foods-security-coordinator/34155/103687655408": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -63785,6 +63824,7 @@
         "url": "https://careers.unilever.com/en/job/burton-on-trent/waste-water-treatment-plant-operator/34155/104084188608"
       },
       "sitemap:https://careers.unilever.com/en/job/buxtehude/ausbildung-chemielaborant-in-d-w-m/34155/99093733008": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -63792,6 +63832,7 @@
         "url": "https://careers.unilever.com/en/job/buxtehude/ausbildung-chemielaborant-in-d-w-m/34155/99093733008"
       },
       "sitemap:https://careers.unilever.com/en/job/buxtehude/maschinen-und-anlagenbediener-d-w-m/34155/90526330672": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -63799,6 +63840,7 @@
         "url": "https://careers.unilever.com/en/job/buxtehude/maschinen-und-anlagenbediener-d-w-m/34155/90526330672"
       },
       "sitemap:https://careers.unilever.com/en/job/buxtehude/mitarbeiter-in-werkslager-d-w-m/34155/99975727904": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -63813,6 +63855,7 @@
         "url": "https://careers.unilever.com/en/job/buxtehude/schichtschlosser-in-d-w-m/34155/100976378544"
       },
       "sitemap:https://careers.unilever.com/en/job/buxtehude/werkstudent-in-praktikant-in-d-w-m-digitalisierung-arbeitsicherheit/34155/102932194816": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -64628,6 +64671,7 @@
         "url": "https://careers.unilever.com/en/job/heilbronn/praktikum-d-w-m-technik/34155/102766086560"
       },
       "sitemap:https://careers.unilever.com/en/job/heilbronn/produktionsmitarbeiter-d-w-m-in-der-lebensmittelproduktion/34155/90789480880": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -65141,6 +65185,7 @@
         "url": "https://careers.unilever.com/en/job/istanbul/assistant-product-manager-gdt-finance/34155/102852309600"
       },
       "sitemap:https://careers.unilever.com/en/job/istanbul/turkiye-manager-corporate-affairs/34155/103687655232": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -65486,6 +65531,7 @@
         "url": "https://careers.unilever.com/en/job/mannheim/anlagenmechaniker-in-d-w-m-herstellung/34155/101991755744"
       },
       "sitemap:https://careers.unilever.com/en/job/mannheim/automatisierungstechniker-in-maschinen-und-anlagentechnik-d-w-m/34155/103081928304": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -66433,6 +66479,7 @@
         "url": "https://careers.unilever.com/en/job/solna/key-account-manager-chains-and-industry/34155/104036274128"
       },
       "sitemap:https://careers.unilever.com/en/job/solna/key-account-manager-foods/34155/103679258544": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -66440,6 +66487,7 @@
         "url": "https://careers.unilever.com/en/job/solna/key-account-manager-foods/34155/103679258544"
       },
       "sitemap:https://careers.unilever.com/en/job/solna/nordic-financial-account-and-control-specialist/34155/103679258704": {
+        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
