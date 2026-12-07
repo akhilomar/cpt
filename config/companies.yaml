@@ -138,14 +138,15 @@ companies:
     careers_url: https://careers.payu.in
     selectors: {url_pattern: /job/, location: India}
 
-  # Workday only. Requests are spaced 2 s apart and back off on HTTP 429; Workday has rate-limited
-  # these at times (2026-12-06 from a home IP). If one keeps failing you get one "failing" alert.
-  - {name: Shell, careers_url: https://shell.wd3.myworkdayjobs.com/ShellCareers}
-  - {name: Barclays, careers_url: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays}
-  - {name: Synechron, careers_url: https://synechron.wd1.myworkdayjobs.com/SynechronCareers}
-  - {name: Samsung Research, careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers}
-  - {name: bp, careers_url: https://bpinternational.wd3.myworkdayjobs.com/bpCareers}
-  - {name: VMware (Broadcom), careers_url: https://broadcom.wd1.myworkdayjobs.com/External_Career}
+  # Workday only, disabled 2026-12-07: Workday answered HTTP 429 to every request, from a home IP
+  # (2026-12-06) and from GitHub's runners (3 runs, 2026-12-06/07), even at one request every 2 s.
+  # Use each site's own job alert instead. Re-enable one (enabled: true) to try again.
+  - {name: Shell, careers_url: https://shell.wd3.myworkdayjobs.com/ShellCareers, enabled: false}
+  - {name: Barclays, careers_url: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays, enabled: false}
+  - {name: Synechron, careers_url: https://synechron.wd1.myworkdayjobs.com/SynechronCareers, enabled: false}
+  - {name: Samsung Research, careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers, enabled: false}
+  - {name: bp, careers_url: https://bpinternational.wd3.myworkdayjobs.com/bpCareers, enabled: false}
+  - {name: VMware (Broadcom), careers_url: https://broadcom.wd1.myworkdayjobs.com/External_Career, enabled: false}
 
 # Checked 2026-11-29, 2026-12-03 and 2026-12-06 and NOT added:
 #   Blocked by robots.txt : Google, Microsoft, Morgan Stanley (eightfold), PayPal (eightfold; careers.pypl.com
