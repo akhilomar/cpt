@@ -43,6 +43,8 @@ def fetch(company, http, roles) -> list[Job]:
                                      f"({term!r} matched {total})")
             page = data.get("jobPostings") or []
             for p in page:
+                if "externalPath" not in p or "title" not in p:  # Nasdaq 2026-12-08: only bulletFields
+                    raise FetchError("workday sent jobs without title or link (stripped response)")
                 path = p["externalPath"]
                 location = (p.get("locationsText") or "").strip()
                 job = Job(

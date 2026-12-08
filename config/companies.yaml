@@ -147,6 +147,9 @@ companies:
   - {name: Samsung Research, careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers, enabled: false}
   - {name: bp, careers_url: https://bpinternational.wd3.myworkdayjobs.com/bpCareers, enabled: false}
   - {name: VMware (Broadcom), careers_url: https://broadcom.wd1.myworkdayjobs.com/External_Career, enabled: false}
+  # Nasdaq 2026-12-08: answered after a 429 retry, but every job came back as only a requisition
+  # number (no title, location or link). nasdaq.com/about/careers has no job list of its own.
+  - {name: Nasdaq, careers_url: https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site, enabled: false}
 
 # Checked 2026-11-29, 2026-12-03 and 2026-12-06 and NOT added:
 #   Blocked by robots.txt : Google, Microsoft, Morgan Stanley (eightfold), PayPal (eightfold; careers.pypl.com

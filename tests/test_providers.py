@@ -63,6 +63,12 @@ def test_workday_truncation_raises():
         workday.fetch(company("workday", WD_URL), http, ONE_TERM)
 
 
+def test_workday_stripped_postings_raise():
+    http, _ = mock_http({("POST", WD_API + "/jobs"): [{"total": 1, "jobPostings": [{"bulletFields": ["R1"]}]}]})
+    with pytest.raises(FetchError, match="stripped"):
+        workday.fetch(company("workday", WD_URL), http, ONE_TERM)
+
+
 def test_workday_page_failure_raises():
     http, _ = mock_http({("POST", WD_API + "/jobs"): [load_fixture("workday", "adobe-page1.json"),
                                                       404]})
