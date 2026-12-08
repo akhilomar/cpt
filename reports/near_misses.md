@@ -181,3 +181,17 @@
 | 2026-12-07 | Apple | Machine Learning Engineer - Finance Data and Technology (FDT) | Bengaluru | fuzzy | 100 | [link](https://jobs.apple.com/en-in/details/200698104-0321/machine-learning-engineer-finance-data-and-technology-fdt?team=CORSV) |
 | 2026-12-07 | Apple | Software Engineer - Experimentation Platform | Hyderabad | fuzzy | 87 | [link](https://jobs.apple.com/en-in/details/200696858-1052/software-engineer-experimentation-platform?team=SFTWR) |
 | 2026-12-07 | Angel One | Staff Engineer | Bengaluru | fuzzy | 100 | [link](https://angelone.mynexthire.com/employer/jobs?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOiI3NDE2IiwicmVxdWVzdGVyIjp7ImlkIjoiIiwiY29kZSI6IiIsIm5hbWUiOiIifSwicGFnZSI6ImNhcmVlcnMiLCJidWZpbHRlciI6LTEsImN1c3RvbUZpZWxkcyI6W119) |
+| 2026-12-08 | Mastercard | Senior Software Integration Engineer(Quality Engineer) | Pune, India, 411006 | fuzzy | 89 | [link](https://careers.mastercard.com/us/en/job/R-287852) |
+| 2026-12-08 | Mastercard | Lead Software Engineer | Pune, India, 411006 | fuzzy | 80 | [link](https://careers.mastercard.com/us/en/job/R-281852) |
+| 2026-12-08 | Mastercard | Manager, Software Engineering | Pune, India, 411006 | fuzzy | 80 | [link](https://careers.mastercard.com/us/en/job/R-288167) |
+| 2026-12-08 | Eli Lilly | AI & Agentic Software Engineer | Hyderabad, Telangāna, India | fuzzy | 76 | [link](https://careers.lilly.com/us/en/job/R-116362) |
+| 2026-12-08 | JPMorgan Chase | Lead Software Engineer - Java, Cloud, AI Business Banking | Hyderabad, Telangana, India | fuzzy | 85 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802833) |
+| 2026-12-08 | JPMorgan Chase | Lead Software Engineer - Python, AWS, AI | Mumbai, Maharashtra, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813128) |
+| 2026-12-08 | Bain | Senior Associate (Full Stack Developer) - Performance Improvement CoE | New Delhi, APAC | fuzzy | 82 | [link](https://www.bain.com/careers/find-a-role/position/?jobid=113309) |
+| 2026-12-08 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352520) |
+| 2026-12-08 | Oracle | Senior Manager, Core Infrastructure Engineering | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352736) |
+| 2026-12-08 | Oracle | Senior Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352740) |
+| 2026-12-08 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2032737) |
+| 2026-12-08 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031876) |
+| 2026-12-08 | Amazon | System Development Engineer, SNOW | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10622196/system-development-engineer-snow) |
+| 2026-12-08 | Amazon | Software Dev Engineer II - Advertising | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10607231/software-dev-engineer-ii-advertising) |
