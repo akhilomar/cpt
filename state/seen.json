@@ -186,6 +186,7 @@
         "url": "https://boards.greenhouse.io/6sense/jobs/8352600?gh_jid=8352600"
       },
       "greenhouse:8352604": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -256,6 +257,14 @@
         "rule": null,
         "title": "Enterprise Account Executive",
         "url": "https://boards.greenhouse.io/6sense/jobs/8413785?gh_jid=8413785"
+      },
+      "greenhouse:8444277": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "United States, Remote",
+        "rule": "location",
+        "title": "Staff Product Manager - Agentic Activation",
+        "url": "https://boards.greenhouse.io/6sense/jobs/8444277?gh_jid=8444277"
       },
       "greenhouse:8444293": {
         "decision": "dropped",
@@ -438,7 +447,6 @@
         "url": "https://careers.adobe.com/us/en/job/R171578"
       },
       "phenom:R171692": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -1227,6 +1235,7 @@
         "url": "https://careers.airbnb.com/positions/8095365?gh_jid=8095365"
       },
       "greenhouse:8107160": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -1234,6 +1243,7 @@
         "url": "https://careers.airbnb.com/positions/8107160?gh_jid=8107160"
       },
       "greenhouse:8107161": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -1286,6 +1296,7 @@
         "url": "https://careers.airbnb.com/positions/8154705?gh_jid=8154705"
       },
       "greenhouse:8163100": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -1439,6 +1450,7 @@
         "url": "https://careers.airbnb.com/positions/8242793?gh_jid=8242793"
       },
       "greenhouse:8243975": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -1561,6 +1573,7 @@
         "url": "https://careers.airbnb.com/positions/8271903?gh_jid=8271903"
       },
       "greenhouse:8272848": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -1597,6 +1610,7 @@
         "url": "https://careers.airbnb.com/positions/8274152?gh_jid=8274152"
       },
       "greenhouse:8275370": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -2334,6 +2348,7 @@
         "url": "https://careers.airbnb.com/positions/8393253?gh_jid=8393253"
       },
       "greenhouse:8393522": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -2551,6 +2566,7 @@
         "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
       },
       "greenhouse:8431720": {
+        "closed": "2026-12-09",
         "decision": "dropped",
         "first_seen": "2026-12-02T08:14+00:00",
         "rule": "location",
@@ -2636,6 +2652,14 @@
         "rule": "location",
         "title": "Staff Technical Program Manager, App & Cloud Infrastructure",
         "url": "https://careers.airbnb.com/positions/8458256?gh_jid=8458256"
+      },
+      "greenhouse:8462246": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Tokyo, Japan",
+        "rule": "location",
+        "title": "Customer Service Partner Operations Manager, Japanese Speaking",
+        "url": "https://careers.airbnb.com/positions/8462246?gh_jid=8462246"
       }
     }
   },
@@ -8251,6 +8275,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10571498/transportation-specialist-i"
       },
       "amazon:10571501": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10830,6 +10855,14 @@
         "title": "Applied Scientist",
         "url": "https://www.amazon.jobs/en/jobs/10593555/applied-scientist"
       },
+      "amazon:10593557": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Software Dev Engineer II, Minerva",
+        "url": "https://www.amazon.jobs/en/jobs/10593557/software-dev-engineer-ii-minerva"
+      },
       "amazon:10593639": {
         "closed": "2026-12-08",
         "decision": "baseline",
@@ -11254,6 +11287,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10595185/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc"
       },
       "amazon:10595186": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -11261,6 +11295,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10595186/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc"
       },
       "amazon:10595187": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -12783,6 +12818,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10605157/account-manager-rbs-flex"
       },
       "amazon:10605159": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -13972,6 +14008,14 @@
         "title": "Quality Analyst II, Flex Investigations and Offboarding",
         "url": "https://www.amazon.jobs/en/jobs/10611080/quality-analyst-ii-flex-investigations-and-offboarding"
       },
+      "amazon:10611081": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Investigation Specialist II - ES, Flex Investigations and Offboarding",
+        "url": "https://www.amazon.jobs/en/jobs/10611081/investigation-specialist-ii-es-flex-investigations-and-offboarding"
+      },
       "amazon:10611100": {
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
@@ -14165,6 +14209,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10611247/manager-vendor-consultant-rbs-vendor-consultant-program"
       },
       "amazon:10611253": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14235,6 +14280,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services"
       },
       "amazon:10611676": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14411,6 +14457,14 @@
         "title": "Investigation SME, Flex Investigations and Offboarding",
         "url": "https://www.amazon.jobs/en/jobs/10612388/investigation-sme-flex-investigations-and-offboarding"
       },
+      "amazon:10612389": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Investigation SME, Flex Investigations and Offboarding",
+        "url": "https://www.amazon.jobs/en/jobs/10612389/investigation-sme-flex-investigations-and-offboarding"
+      },
       "amazon:10612390": {
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
@@ -14492,6 +14546,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612413/software-development-manager-iii-rnropseval-tech"
       },
       "amazon:10612429": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14499,6 +14554,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612429/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612430": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14506,6 +14562,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612430/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612431": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14513,6 +14570,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612431/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612432": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14520,6 +14578,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612432/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612433": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14527,6 +14586,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612433/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612434": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14558,6 +14618,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612437/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612438": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14565,6 +14626,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612438/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612464": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14572,6 +14634,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612464/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612465": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14579,6 +14642,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612465/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612466": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14586,6 +14650,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10612466/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc"
       },
       "amazon:10612479": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16581,6 +16646,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10619783/data-engineering-manager-alexa-shopping"
       },
       "amazon:10619789": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17467,6 +17533,14 @@
         "title": "Digital Marketing Associate, Optimus",
         "url": "https://www.amazon.jobs/en/jobs/10622556/digital-marketing-associate-optimus"
       },
+      "amazon:10622655": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Risk Manager II, TSI, SCI and REs-Q",
+        "url": "https://www.amazon.jobs/en/jobs/10622655/risk-manager-ii-tsi-sci-and-res-q"
+      },
       "amazon:10622856": {
         "decision": "near_miss",
         "first_seen": "2026-12-08T13:06+00:00",
@@ -17676,6 +17750,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition"
       },
       "amazon:10623024": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -17699,6 +17774,54 @@
         "title": "Compliance-TL, Quick Commerce, Operations Compliance",
         "url": "https://www.amazon.jobs/en/jobs/10623026/compliance-tl-quick-commerce-operations-compliance"
       },
+      "amazon:10623066": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Process Specialist, Operations as a Service (OaaS), North America Supply Chain (NASC)",
+        "url": "https://www.amazon.jobs/en/jobs/10623066/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc"
+      },
+      "amazon:10623095": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Telangana, India",
+        "rule": "none",
+        "title": "Transportation Representative, AV",
+        "url": "https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av"
+      },
+      "amazon:10623109": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "VRMO Seller Onboard Asc - CN,  In-Person Verification - VAR",
+        "url": "https://www.amazon.jobs/en/jobs/10623109/vrmo-seller-onboard-asc-cn-in-person-verification-var"
+      },
+      "amazon:10623110": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "VRMO Seller Onboard Asc - PT,  In-Person Verification - VAR",
+        "url": "https://www.amazon.jobs/en/jobs/10623110/vrmo-seller-onboard-asc-pt-in-person-verification-var"
+      },
+      "amazon:10623197": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Software Development Engineer II, Account Compliance Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10623197/software-development-engineer-ii-account-compliance-tech"
+      },
+      "amazon:10623362": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Software Development Engineer, Amazon",
+        "url": "https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon"
+      },
       "amazon:3104755": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -17721,6 +17844,7 @@
         "url": "https://www.amazon.jobs/en/jobs/3132982/data-centre-engineering-operations-cluster-manager-aws-data-center-operations"
       },
       "amazon:3132998": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17840,6 +17964,7 @@
         "url": "https://www.amazon.jobs/en/jobs/3176655/transportation-representative-av"
       },
       "amazon:3178503": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18136,6 +18261,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014879"
       },
       "oraclecloud:26015040": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Gurugram, HR, India",
@@ -18191,6 +18317,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015881"
       },
       "oraclecloud:26016017": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Gurugram, HR, India",
@@ -18243,6 +18370,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016190"
       },
       "oraclecloud:26016196": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18415,6 +18543,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016892"
       },
       "oraclecloud:26016916": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18422,6 +18551,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016916"
       },
       "oraclecloud:26016918": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18564,6 +18694,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017107"
       },
       "oraclecloud:26017114": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18571,6 +18702,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017114"
       },
       "oraclecloud:26017117": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18613,6 +18745,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017162"
       },
       "oraclecloud:26017170": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18651,6 +18784,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017230"
       },
       "oraclecloud:26017231": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18658,6 +18792,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017231"
       },
       "oraclecloud:26017232": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18688,6 +18823,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017262"
       },
       "oraclecloud:26017263": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18709,6 +18845,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017266"
       },
       "oraclecloud:26017273": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18724,6 +18861,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017276"
       },
       "oraclecloud:26017288": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18737,6 +18875,14 @@
         "title": "Apprentice",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017293"
       },
+      "oraclecloud:26017297": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Analyst-Compliance",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017297"
+      },
       "oraclecloud:26017299": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -18745,6 +18891,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017299"
       },
       "oraclecloud:26017300": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18752,6 +18899,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017300"
       },
       "oraclecloud:26017301": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18792,6 +18940,14 @@
         "rule": null,
         "title": "Customer Service Analyst T2-II",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017344"
+      },
+      "oraclecloud:26017345": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Customer Service Analyst T2-II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017345"
       },
       "oraclecloud:26017347": {
         "decision": "reject",
@@ -18895,6 +19051,14 @@
         "rule": "none",
         "title": "Customer Service Analyst T2-II",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017485"
+      },
+      "oraclecloud:26017581": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Senior Analyst-Control Management",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017581"
       },
       "oraclecloud:26017627": {
         "decision": "reject",
@@ -20430,6 +20594,14 @@
         "title": "Account Executive, Mid-Market UKI",
         "url": "https://globalcareers-atlassian.icims.com/jobs/25089/account-executive%2c-mid-market-uki/job"
       },
+      "atlassian:25090": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "New York - United States -   New York, New York 10003 United States; Remote - Remote; Washington DC - United States -   Washington DC, Washington, DC  United States",
+        "rule": "location",
+        "title": "Strategic Account Executive - East",
+        "url": "https://careers-americas.icims.com/jobs/25090/strategic-account-executive---east/job"
+      },
       "atlassian:25170": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -20679,6 +20851,14 @@
         "rule": null,
         "title": "Account Executive, Mid Market | DX",
         "url": "https://careers-americas.icims.com/jobs/26075/account-executive%2c-mid-market-%7c-dx/job"
+      },
+      "atlassian:26245": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "San Francisco - United States -   San Francisco, California 94104 United States; Remote - Remote",
+        "rule": "location",
+        "title": "Head of Customer Success - Strategic",
+        "url": "https://careers-americas.icims.com/jobs/26245/head-of-customer-success---strategic/job"
       },
       "atlassian:26246": {
         "decision": "baseline",
@@ -21013,6 +21193,14 @@
         "title": "Senior AR Manager, Developer Solutions",
         "url": "https://careers-americas.icims.com/jobs/27022/senior-ar-manager%2c-developer-solutions/job"
       },
+      "atlassian:27081": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Sydney - Australia -   Sydney,  2000 Australia; Remote - Remote",
+        "rule": "location",
+        "title": "Principal Incident Response Analyst",
+        "url": "https://careers-australia-atlassian.icims.com/jobs/27081/principal-incident-response-analyst/job"
+      },
       "atlassian:27091": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -21324,6 +21512,14 @@
         "title": "Senior Principal Outbound Product Manager, Service Collection",
         "url": "https://careers-americas.icims.com/jobs/27426/senior-principal-outbound-product-manager%2c-service-collection/job"
       },
+      "atlassian:27427": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Sydney - Australia -   Sydney,  2000 Australia; Remote - Remote",
+        "rule": "location",
+        "title": "Principal Product Designer, Service Collection",
+        "url": "https://careers-australia-atlassian.icims.com/jobs/27427/principal-product-designer%2c-service-collection/job"
+      },
       "atlassian:27428": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -21562,6 +21758,7 @@
         "url": "https://globalcareers-atlassian.icims.com/jobs/27769/sales-development-representative---german-speaking/job"
       },
       "atlassian:27780": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -21676,6 +21873,7 @@
         "url": "https://careers-americas.icims.com/jobs/28103/senior-partner-services-lead/job"
       },
       "atlassian:28169": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -21711,6 +21909,7 @@
         "url": "https://careers-americas.icims.com/jobs/28446/solutions-engineer%2c-mid-market-%28central%29/job"
       },
       "atlassian:28517": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -21997,6 +22196,7 @@
         "url": "https://careers-australia-atlassian.icims.com/jobs/31035/executive-assistant/job"
       },
       "atlassian:31102": {
+        "closed": "2026-12-09",
         "decision": "dropped",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Mountain View - United States or Remote -   Mountain View, California 94041 United States; Remote - Remote; Remote - Americas - Remote",
@@ -22013,6 +22213,7 @@
         "url": "https://careers-americas.icims.com/jobs/31266/lead%2c-executive-compensation-strategy/job"
       },
       "atlassian:31299": {
+        "closed": "2026-12-09",
         "decision": "dropped",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "San Francisco - United States -   San Francisco, California 94104 United States; Remote - Remote; New York - United States -   New York, New York 10003 United States",
@@ -22021,6 +22222,7 @@
         "url": "https://careers-americas.icims.com/jobs/31299/principal-strategist%2c-amer-gtm/job"
       },
       "atlassian:31300": {
+        "closed": "2026-12-09",
         "decision": "dropped",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Singapore - Singapore -   Central Singapore  Singapore; Remote - Remote",
@@ -22231,6 +22433,7 @@
         "url": "https://careers.bcg.com/global/en/job/59389"
       },
       "phenom:59419": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -22631,6 +22834,7 @@
         "url": "https://careers.bcg.com/global/en/job/61330"
       },
       "phenom:61331": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24062,6 +24266,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/baec-ghg-reporting-analyst/38138/104028305392"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/chemical-management-and-digital-system-specialist/38138/102586055328": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -24106,6 +24311,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/cost-engineering-lead/38138/93788070640"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/data-analyst/38138/103679302608": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24127,6 +24333,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/digital-system-engineer-smart-plant-p-and-id/38138/103804203024"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/digital-systems-engineer-3d/38138/102152074032": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24134,6 +24341,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/digital-systems-engineer-3d/38138/102152074032"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/document-controller/38138/103766230832": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24178,6 +24386,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/full-stack-software-engineer/38138/103239777344"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/99163705360": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24208,11 +24417,20 @@
         "url": "https://careers.chevron.com/job/bengaluru/java-developer/38138/103373108592"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/occupational-hygiene-specialist-chemical-exposure-monitoring-and-data-management/38138/102586055296": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
         "title": "occupational hygiene specialist chemical exposure monitoring and data management",
         "url": "https://careers.chevron.com/job/bengaluru/occupational-hygiene-specialist-chemical-exposure-monitoring-and-data-management/38138/102586055296"
+      },
+      "sitemap:https://careers.chevron.com/job/bengaluru/offshore-i-and-e-project-facility-engineer/38138/104334051680": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karn\u0101taka, India",
+        "rule": "fuzzy",
+        "title": "Offshore I&E Project Facility Engineer",
+        "url": "https://careers.chevron.com/job/bengaluru/offshore-i-and-e-project-facility-engineer/38138/104334051680"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/organizational-learning-and-investigation-support-coordinator/38138/102586055376": {
         "decision": "baseline",
@@ -24250,6 +24468,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/risk-analyst/38138/102895919776"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/senior-business-consultant/38138/103766230944": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24358,6 +24577,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/technical-safety-engineer/38138/99695380400"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/technical-writer/38138/103766230624": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -24379,6 +24599,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/wells-engineer/38138/98691063856"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/workflow-transition-advisor/38138/104329535648": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "",
@@ -24597,6 +24818,14 @@
         "rule": "none",
         "title": "production specialist subsurface",
         "url": "https://careers.chevron.com/job/carlsbad/production-specialist-subsurface/38138/104012079520"
+      },
+      "sitemap:https://careers.chevron.com/job/city-of-balikpapan/logistics-assistant/38138/104342677104": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "logistics assistant",
+        "url": "https://careers.chevron.com/job/city-of-balikpapan/logistics-assistant/38138/104342677104"
       },
       "sitemap:https://careers.chevron.com/job/el-tigre/drill-site-representative/38138/103424714224": {
         "closed": "2026-12-06",
@@ -25198,6 +25427,7 @@
         "url": "https://careers.chevron.com/job/ningbo/senior-lab-technician/38138/100015037216"
       },
       "sitemap:https://careers.chevron.com/job/ningbo/shift-team-lead/38138/92447853040": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -25391,6 +25621,7 @@
         "url": "https://careers.cisco.com/global/en/job/2011857"
       },
       "phenom:2011886": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26107,6 +26338,14 @@
         "title": "Senior Software Engineer \u2013 Full Stack, Ruby on Rails/Python/React.js | 7+ Years | Bangalore",
         "url": "https://careers.cisco.com/global/en/job/2025664"
       },
+      "phenom:2025667": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Senior Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2025667"
+      },
       "phenom:2025668": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -26535,7 +26774,6 @@
         "url": "https://careers.cisco.com/global/en/job/2027877"
       },
       "phenom:2027880": {
-        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -27626,6 +27864,14 @@
         "rule": "fuzzy",
         "title": "Software Engineer - Python, BBD/BORG, COLD, Docker, Kubernetes, AWS/GCP/Azure | 5 - 7 Years",
         "url": "https://careers.cisco.com/global/en/job/2031091"
+      },
+      "phenom:2031092": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer - Python, Angular/React, Docker, Kubernetes, AWS/GCP/Azure | 5 - 7 Years",
+        "url": "https://careers.cisco.com/global/en/job/2031092"
       },
       "phenom:2031151": {
         "decision": "baseline",
@@ -29438,6 +29684,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8374096002"
       },
       "greenhouse:8379331002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -29916,6 +30163,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8480642002"
       },
       "greenhouse:8482037002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -29923,6 +30171,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002"
       },
       "greenhouse:8482086002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -30278,6 +30527,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002"
       },
       "greenhouse:8552484002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -30285,6 +30535,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8552484002"
       },
       "greenhouse:8554840002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -30666,6 +30917,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8586534002"
       },
       "greenhouse:8586857002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -31038,6 +31290,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8643831002"
       },
       "greenhouse:8644000002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -31325,6 +31578,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8693190002"
       },
       "greenhouse:8700398002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -31353,6 +31607,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8701067002"
       },
       "greenhouse:8702736002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -31593,6 +31848,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739484002"
       },
       "greenhouse:8739519002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -31734,6 +31990,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8760165002"
       },
       "greenhouse:8760167002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -32770,6 +33027,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884587002"
       },
       "greenhouse:8884751002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -33317,6 +33575,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8912711002"
       },
       "greenhouse:8913000002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -33646,6 +33905,14 @@
         "title": "Solutions Architect, CustomerLake",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002"
       },
+      "greenhouse:8927855002": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "United States; Remote - California",
+        "rule": "location",
+        "title": "AVP, Field Engineering",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002"
+      },
       "greenhouse:8928346002": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -33750,6 +34017,14 @@
         "rule": null,
         "title": "Field Capability Manager",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931269002"
+      },
+      "greenhouse:8931449002": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Maryland; Virginia; Washington, D.C.; Remote - Washington D.C.",
+        "rule": "location",
+        "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002"
       },
       "greenhouse:8931581002": {
         "decision": "baseline",
@@ -33920,6 +34195,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002"
       },
       "greenhouse:8937360002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -34004,6 +34280,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002"
       },
       "greenhouse:8948868002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -34011,6 +34288,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002"
       },
       "greenhouse:8948870002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -34018,6 +34296,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948870002"
       },
       "greenhouse:8948900002": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -34291,6 +34570,14 @@
         "title": "Named Enterprise Account Executive",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002"
       },
+      "greenhouse:8969148002": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Austin, Texas; Philadelphia, Pennsylvania; Remote - Texas",
+        "rule": "location",
+        "title": "Solutions Architect - Public Sector (SLED)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002"
+      },
       "greenhouse:8969701002": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -34475,6 +34762,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-107299"
       },
       "phenom:R-107528": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -34520,6 +34808,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-110326"
       },
       "phenom:R-111209": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Bangalore, Karn\u0101taka, India",
@@ -34869,6 +35158,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-116340"
       },
       "phenom:R-116362": {
+        "closed": "2026-12-09",
         "decision": "near_miss",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Hyderabad, Telang\u0101na, India",
@@ -35077,6 +35367,22 @@
         "title": "area manager hotels pga",
         "url": "http://careers.expediagroup.com/job/area-manager-hotels-pga/prague-prague/R-111413/"
       },
+      "sitemap:http://careers.expediagroup.com/job/associate-account-management-pga-portuguese-amp-english-speaking/prague-prague/R-111765/": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "associate account management pga portuguese amp english speaking",
+        "url": "http://careers.expediagroup.com/job/associate-account-management-pga-portuguese-amp-english-speaking/prague-prague/R-111765/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/associate-account-management-pga-spanish-speaking/prague-prague/R-111219/": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "associate account management pga spanish speaking",
+        "url": "http://careers.expediagroup.com/job/associate-account-management-pga-spanish-speaking/prague-prague/R-111219/"
+      },
       "sitemap:http://careers.expediagroup.com/job/associate-account-manager-pga-english-speaking/prague-prague/R-111221/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -35249,6 +35555,14 @@
         "title": "data scientist i competitive intelligence",
         "url": "http://careers.expediagroup.com/job/data-scientist-i-competitive-intelligence/london-london-city-of/R-110175/"
       },
+      "sitemap:http://careers.expediagroup.com/job/data-scientist-ii-analytics/london-london-city-of/R-111224/": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "data scientist ii analytics",
+        "url": "http://careers.expediagroup.com/job/data-scientist-ii-analytics/london-london-city-of/R-111224/"
+      },
       "sitemap:http://careers.expediagroup.com/job/data-scientist-ii-analytics/london-london-city-of/R-111258/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -35288,6 +35602,7 @@
         "url": "http://careers.expediagroup.com/job/data-scientist-ii/bangalore-bangalore/R-110969/"
       },
       "sitemap:http://careers.expediagroup.com/job/data-scientist-iii-loyalty-analytics/bangalore-bangalore/R-111579/": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -35502,6 +35817,14 @@
         "title": "it technical support tech",
         "url": "http://careers.expediagroup.com/job/it-technical-support-tech/montreal-quebec/R-111217/"
       },
+      "sitemap:http://careers.expediagroup.com/job/l-amp-d-trainer/gurgaon-hary-na/R-109815/": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "l amp d trainer",
+        "url": "http://careers.expediagroup.com/job/l-amp-d-trainer/gurgaon-hary-na/R-109815/"
+      },
       "sitemap:http://careers.expediagroup.com/job/lead-product-designer-personalization-amp-ai-experiences/austin-tx/R-110486-1/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -35643,6 +35966,7 @@
         "url": "http://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/gurgaon-hary-na/R-111464/"
       },
       "sitemap:http://careers.expediagroup.com/job/partner-growth-amp-agility-associate-account-manager-korean-language/subang-jaya-selangor/R-111199/": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -35795,6 +36119,14 @@
         "title": "Principal Software Development Engineer - Business to Agent",
         "url": "http://careers.expediagroup.com/job/principal-software-development-engineer-business-to-agent/seattle-wa/R-106238/"
       },
+      "sitemap:http://careers.expediagroup.com/job/principal-software-development-engineer-genai-platform/gurgaon-hary-na/R-109400/": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Gurgaon, Hary\u0101na, India",
+        "rule": "fuzzy",
+        "title": "Principal Software Development Engineer, GenAI Platform",
+        "url": "http://careers.expediagroup.com/job/principal-software-development-engineer-genai-platform/gurgaon-hary-na/R-109400/"
+      },
       "sitemap:http://careers.expediagroup.com/job/product-designer-iii-motion-visual-design-focus/san-francisco-ca/R-111566-1/": {
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
@@ -35927,6 +36259,7 @@
         "url": "http://careers.expediagroup.com/job/senior-business-development-manager-advertising/chicago-il/R-111056/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/austin-tx/R-111563-1/": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-05T04:43+00:00",
         "rule": "none",
@@ -35934,6 +36267,7 @@
         "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/austin-tx/R-111563-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/london-london-city-of/R-111563/": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-05T04:43+00:00",
         "rule": "none",
@@ -35941,6 +36275,7 @@
         "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/london-london-city-of/R-111563/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/seattle-wa/R-111563-2/": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-05T04:43+00:00",
         "rule": "none",
@@ -36044,6 +36379,14 @@
         "rule": null,
         "title": "senior manager strategy vrbo",
         "url": "http://careers.expediagroup.com/job/senior-manager-strategy-vrbo/austin-tx/R-111140/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-marketing-specialist-hotel-marketing/london-london-city-of/R-111713/": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior marketing specialist hotel marketing",
+        "url": "http://careers.expediagroup.com/job/senior-marketing-specialist-hotel-marketing/london-london-city-of/R-111713/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-mobile-engineer-flutter-ios-amp-android-layla-ai/austin-tx/R-111609-1/": {
         "decision": "dropped",
@@ -36197,6 +36540,7 @@
         "url": "http://careers.expediagroup.com/job/senior-software-development-engineer/london-london-city-of/R-107083/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-software-engineer-distribution-and-supply/seattle-wa/R-110161/": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -36265,6 +36609,14 @@
         "rule": null,
         "title": "senior technical product manager bidding amp optimization",
         "url": "http://careers.expediagroup.com/job/senior-technical-product-manager-bidding-amp-optimization/seattle-wa/R-107410-1/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/software-development-engineer-ii-full-stack-front-end-heavy/shenzhen-guangdong/R-111398/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Shenzhen, Guangdong, China",
+        "rule": "location",
+        "title": "Software Development Engineer II - Full Stack Front End Heavy",
+        "url": "http://careers.expediagroup.com/job/software-development-engineer-ii-full-stack-front-end-heavy/shenzhen-guangdong/R-111398/"
       },
       "sitemap:http://careers.expediagroup.com/job/software-development-engineer-ii/london-london-city-of/R-111232/": {
         "decision": "baseline",
@@ -37249,6 +37601,7 @@
         "url": "https://higher.gs.com/roles/188066"
       },
       "playwright:https://higher.gs.com/roles/188067": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-29T06:17+00:00",
         "rule": null,
@@ -37629,6 +37982,7 @@
         "url": "https://higher.gs.com/roles/190218"
       },
       "playwright:https://higher.gs.com/roles/190223": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Bengaluru\u00b7India",
@@ -37637,6 +37991,7 @@
         "url": "https://higher.gs.com/roles/190223"
       },
       "playwright:https://higher.gs.com/roles/190226": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Bengaluru\u00b7India",
@@ -37744,6 +38099,7 @@
         "url": "https://jobs.intuit.com/job/atlanta/money-sales-lending-specialist/27595/97097980064"
       },
       "sitemap:https://jobs.intuit.com/job/atlanta/partner-development-manager/27595/104194108816": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-05T04:43+00:00",
         "rule": "none",
@@ -37794,6 +38150,7 @@
         "url": "https://jobs.intuit.com/job/atlanta/staff-customer-experience-partner-manager-payroll-tax-operations/27595/103695139824"
       },
       "sitemap:https://jobs.intuit.com/job/atlanta/staff-incentive-compensation-systems-analyst/27595/102595491040": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -37813,6 +38170,14 @@
         "rule": null,
         "title": "enterprise account executive agentic ai",
         "url": "https://jobs.intuit.com/job/austin/enterprise-account-executive-agentic-ai/27595/103560855408"
+      },
+      "sitemap:https://jobs.intuit.com/job/austin/var-partner-development-manager/27595/104194108816": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "var partner development manager",
+        "url": "https://jobs.intuit.com/job/austin/var-partner-development-manager/27595/104194108816"
       },
       "sitemap:https://jobs.intuit.com/job/bellevue/business-tax-expert-turbotax-store-seattle/27595/100040217168": {
         "decision": "baseline",
@@ -37943,6 +38308,7 @@
         "url": "https://jobs.intuit.com/job/bengaluru/senior-staff-software-engineer/27595/103560855392"
       },
       "sitemap:https://jobs.intuit.com/job/bengaluru/software-engineer-2/27595/104331264048": {
+        "closed": "2026-12-09",
         "decision": "near_miss",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "",
@@ -37999,6 +38365,14 @@
         "rule": null,
         "title": "staff software engineer full stack finance",
         "url": "https://jobs.intuit.com/job/bengaluru/staff-software-engineer-full-stack-finance/27595/99834291664"
+      },
+      "sitemap:https://jobs.intuit.com/job/bengaluru/staff-software-engineer-ml-engineering/27595/104343900592": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bangalore, Karn\u0101taka, India",
+        "rule": "fuzzy",
+        "title": "Staff Software Engineer - ML Engineering",
+        "url": "https://jobs.intuit.com/job/bengaluru/staff-software-engineer-ml-engineering/27595/104343900592"
       },
       "sitemap:https://jobs.intuit.com/job/bengaluru/staff-software-engineer-sre-business-intelligence/27595/101619852720": {
         "decision": "baseline",
@@ -38311,12 +38685,28 @@
         "title": "graduate software engineer 1",
         "url": "https://jobs.intuit.com/job/london/graduate-software-engineer-1/27595/103261389616"
       },
+      "sitemap:https://jobs.intuit.com/job/london/growth-and-retention-lead-customer-success/27595/104354822512": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "growth and retention lead customer success",
+        "url": "https://jobs.intuit.com/job/london/growth-and-retention-lead-customer-success/27595/104354822512"
+      },
       "sitemap:https://jobs.intuit.com/job/london/principal-product-marketing-manager-b2b-saas/27595/100667525088": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
         "title": "principal product marketing manager b2b saas",
         "url": "https://jobs.intuit.com/job/london/principal-product-marketing-manager-b2b-saas/27595/100667525088"
+      },
+      "sitemap:https://jobs.intuit.com/job/london/senior-marketing-capabilities-and-mmm-scientist/27595/104349906112": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior marketing capabilities and mmm scientist",
+        "url": "https://jobs.intuit.com/job/london/senior-marketing-capabilities-and-mmm-scientist/27595/104349906112"
       },
       "sitemap:https://jobs.intuit.com/job/london/senior-strategy-and-revops-analyst-customer-success/27595/101941414592": {
         "decision": "baseline",
@@ -38599,6 +38989,14 @@
         "title": "group manager product marketing manager emerging mid market",
         "url": "https://jobs.intuit.com/job/mountain-view/group-manager-product-marketing-manager-emerging-mid-market/27595/99179864384"
       },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/group-manager-smb-brand-management/27595/104354834608": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "group manager smb brand management",
+        "url": "https://jobs.intuit.com/job/mountain-view/group-manager-smb-brand-management/27595/104354834608"
+      },
       "sitemap:https://jobs.intuit.com/job/mountain-view/group-product-manager-emerging-products-risk/27595/99048102816": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -38685,6 +39083,14 @@
         "title": "manager 3 ai science mlops ai data science",
         "url": "https://jobs.intuit.com/job/mountain-view/manager-3-ai-science-mlops-ai-data-science/27595/101018801920"
       },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/manager-3-ai-science-virtual-expert-platform-vep/27595/104349906160": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "manager 3 ai science virtual expert platform vep",
+        "url": "https://jobs.intuit.com/job/mountain-view/manager-3-ai-science-virtual-expert-platform-vep/27595/104349906160"
+      },
       "sitemap:https://jobs.intuit.com/job/mountain-view/manager-3-ai-science/27595/103274381136": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -38719,6 +39125,14 @@
         "rule": null,
         "title": "money revenue strategy and operations",
         "url": "https://jobs.intuit.com/job/mountain-view/money-revenue-strategy-and-operations/27595/103585000256"
+      },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/partner-development-manager-workforce-solutions/27595/104354834688": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "partner development manager workforce solutions",
+        "url": "https://jobs.intuit.com/job/mountain-view/partner-development-manager-workforce-solutions/27595/104354834688"
       },
       "sitemap:https://jobs.intuit.com/job/mountain-view/principal-accountant-lending/27595/101676663680": {
         "decision": "baseline",
@@ -39239,6 +39653,14 @@
         "rule": null,
         "title": "principal technical program manager enterprise finance",
         "url": "https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager-enterprise-finance/27595/102909173216"
+      },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager/27595/104349906128": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "principal technical program manager",
+        "url": "https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager/27595/104349906128"
       },
       "sitemap:https://jobs.intuit.com/job/mountain-view/principal-visual-communications-and-presentation-designer/27595/102224474192": {
         "decision": "baseline",
@@ -39779,6 +40201,7 @@
         "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-technical-program-manager-international-programs/27595/103142265936"
       },
       "sitemap:https://jobs.intuit.com/job/mountain-view/senior-technical-program-manager/27595/102478019024": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -40267,6 +40690,7 @@
         "url": "https://jobs.intuit.com/job/mountain-view/staff-sales-strategy-and-operations-emerging-mid-market/27595/97197172656"
       },
       "sitemap:https://jobs.intuit.com/job/mountain-view/staff-security-engineer/27595/100131938240": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -41198,6 +41622,14 @@
         "title": "staff ai scientist for intuit cyber security",
         "url": "https://jobs.intuit.com/job/petah-tikva/staff-ai-scientist-for-intuit-cyber-security/27595/103517101168"
       },
+      "sitemap:https://jobs.intuit.com/job/petah-tikva/staff-back-end-engineer-risk-platform/27595/104335253840": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Petach Tikva, Tel Aviv District, Israel",
+        "rule": "location",
+        "title": "Staff Back End Engineer,  Risk Platform",
+        "url": "https://jobs.intuit.com/job/petah-tikva/staff-back-end-engineer-risk-platform/27595/104335253840"
+      },
       "sitemap:https://jobs.intuit.com/job/petah-tikva/staff-product-designer-foresight/27595/100260341760": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -41607,6 +42039,7 @@
         "url": "https://jobs.intuit.com/job/san-diego/senior-revenue-accountant/27595/102816434944"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/senior-security-engineer-workforce-security-identity-access-and-authorization/27595/102521440000": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -41654,6 +42087,14 @@
         "rule": null,
         "title": "senior strategic sourcing manager technology",
         "url": "https://jobs.intuit.com/job/san-diego/senior-strategic-sourcing-manager-technology/27595/102873747376"
+      },
+      "sitemap:https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "San Diego, California, United States",
+        "rule": "location",
+        "title": "Software Engineer 1, Distributed Tracing Platform",
+        "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/software-engineer/27595/103261394672": {
         "decision": "baseline",
@@ -41782,6 +42223,14 @@
         "title": "staff performance marketing manager",
         "url": "https://jobs.intuit.com/job/san-diego/staff-performance-marketing-manager/27595/104104539280"
       },
+      "sitemap:https://jobs.intuit.com/job/san-diego/staff-product-manager-organic-and-ai-discovery/27595/104349906144": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "staff product manager organic and ai discovery",
+        "url": "https://jobs.intuit.com/job/san-diego/staff-product-manager-organic-and-ai-discovery/27595/104349906144"
+      },
       "sitemap:https://jobs.intuit.com/job/san-diego/staff-product-marketing-manager-field-services/27595/101656359632": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -41874,6 +42323,7 @@
         "url": "https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/summer-2027-mba-strategic-sourcing-intern-technology/27595/101062769088": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -42594,6 +43044,14 @@
         "rule": null,
         "title": "CRE Environmental Risk Review Analyst",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787750"
+      },
+      "oraclecloud:210787954": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Senior Lead Software Engineer Java and architect",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787954"
       },
       "oraclecloud:210788144": {
         "decision": "baseline",
@@ -44154,6 +44612,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809529"
       },
       "oraclecloud:210809543": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -45003,6 +45462,14 @@
         "title": "Technology Support II, Digital Enablement Production Management",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812580"
       },
+      "oraclecloud:210812635": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer III - Java, Kafka",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812635"
+      },
       "oraclecloud:210812676": {
         "closed": "2026-12-06",
         "decision": "reject",
@@ -45245,6 +45712,14 @@
         "title": "Billing Ops Payment Lifecycle",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813912"
       },
+      "oraclecloud:210813914": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Lead Infrastructure Engineer - NICE, NICE NTR-X, Verint, VOIP, AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813914"
+      },
       "oraclecloud:210813917": {
         "closed": "2026-12-06",
         "decision": "near_miss",
@@ -45276,6 +45751,14 @@
         "rule": "none",
         "title": "Asset and Wealth Management - Treasury Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813991"
+      },
+      "oraclecloud:210814146": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Mumbai, Maharashtra, India",
+        "rule": "fuzzy",
+        "title": "Sr. Director of Software Engineering - Data and AI Analytics",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814146"
       },
       "oraclecloud:210814290": {
         "decision": "near_miss",
@@ -46231,6 +46714,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-292034"
       },
       "phenom:R-292040": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -46586,6 +47070,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-293613"
       },
       "phenom:R-293737": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -47333,6 +47818,14 @@
         "title": "Associate -Demand",
         "url": "https://jobs.myntra.com/jobs/2019377662"
       },
+      "spire2grow:2084361960": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bangalore, Karnataka, India",
+        "rule": "none",
+        "title": "Deputy Director - Growth",
+        "url": "https://jobs.myntra.com/jobs/2084361960"
+      },
       "spire2grow:217895733": {
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
@@ -47569,6 +48062,7 @@
         "url": "https://jobs.myntra.com/jobs/5748021850"
       },
       "spire2grow:582171200": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
         "location": "Bangalore, Karnataka, India",
@@ -47859,6 +48353,14 @@
         "rule": "none",
         "title": "Customer Service Coordinator",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/339176"
+      },
+      "oraclecloud:339190": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Customer Service Coordinator",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/339190"
       },
       "oraclecloud:339240": {
         "decision": "baseline",
@@ -48785,6 +49287,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348200"
       },
       "oraclecloud:348218": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -48842,6 +49345,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348234"
       },
       "oraclecloud:348236": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -49453,6 +49957,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349766"
       },
       "oraclecloud:349769": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -49823,6 +50328,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350979"
       },
       "oraclecloud:351026": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -50102,6 +50608,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351575"
       },
       "oraclecloud:351576": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -51666,6 +52173,14 @@
         "title": "Project Accounting Analyst",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352836"
       },
+      "oraclecloud:352839": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352839"
+      },
       "oraclecloud:352840": {
         "closed": "2026-12-08",
         "decision": "reject",
@@ -51687,6 +52202,22 @@
         "rule": "none",
         "title": "Accounting Support A1-Fin",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352844"
+      },
+      "oraclecloud:352846": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Revenue Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352846"
+      },
+      "oraclecloud:352847": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 1",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352847"
       },
       "oraclecloud:352848": {
         "closed": "2026-12-08",
@@ -51727,6 +52258,14 @@
         "title": "Accounting Support A1-Fin",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352882"
       },
+      "oraclecloud:352883": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352883"
+      },
       "oraclecloud:352885": {
         "decision": "reject",
         "first_seen": "2026-12-06T12:34+00:00",
@@ -51742,6 +52281,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352888"
       },
       "oraclecloud:352889": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-06T12:34+00:00",
         "rule": "none",
@@ -51762,6 +52302,22 @@
         "title": "Accounting Support A1-Fin",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352891"
       },
+      "oraclecloud:352892": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352892"
+      },
+      "oraclecloud:352901": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352901"
+      },
       "oraclecloud:352928": {
         "decision": "near_miss",
         "first_seen": "2026-12-07T12:02+00:00",
@@ -51769,6 +52325,46 @@
         "rule": "fuzzy",
         "title": "Principal Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352928"
+      },
+      "oraclecloud:353118": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353118"
+      },
+      "oraclecloud:353119": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353119"
+      },
+      "oraclecloud:353120": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353120"
+      },
+      "oraclecloud:353123": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Credit & Collections Analyst 1-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353123"
+      },
+      "oraclecloud:353125": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "exclude",
+        "title": "Sales Commission Analyst 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353125"
       },
       "oraclecloud:353133": {
         "decision": "near_miss",
@@ -51785,6 +52381,22 @@
         "rule": "none",
         "title": "Credit & Collections Analyst 1-Fin",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353144"
+      },
+      "oraclecloud:353310": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Data Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353310"
+      },
+      "oraclecloud:353311": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Data Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353311"
       }
     }
   },
@@ -56466,6 +57078,14 @@
         "title": "Senior Associate, Emerging Business",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005"
       },
+      "greenhouse:4761656005": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Bengaluru; Payments",
+        "rule": "none",
+        "title": "Senior Manager, Key Accounts",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005"
+      },
       "greenhouse:4761661005": {
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
@@ -57089,7 +57709,6 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8274601?gh_jid=8274601"
       },
       "greenhouse:8274666": {
-        "closed": "2026-12-08",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -57139,6 +57758,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8300939?gh_jid=8300939"
       },
       "greenhouse:8301296": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -57322,6 +57942,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8336565?gh_jid=8336565"
       },
       "greenhouse:8336677": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -57910,6 +58531,14 @@
         "title": "Account Executive, Product Sales Specialist - Identity Resilience",
         "url": "https://www.rubrik.com/company/careers/departments/job.8395135?gh_jid=8395135"
       },
+      "greenhouse:8395270": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "London, UK; United Kingdom - Remote",
+        "rule": "location",
+        "title": "Marketing Programs Specialist EMEA",
+        "url": "https://www.rubrik.com/company/careers/departments/job.8395270?gh_jid=8395270"
+      },
       "greenhouse:8395431": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -58142,6 +58771,14 @@
         "rule": null,
         "title": "Staff AI Engineer, Enterprise Agentic Systems",
         "url": "https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777"
+      },
+      "greenhouse:8463864": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "USA - Remote; United States - Remote",
+        "rule": "location",
+        "title": "Vice President, Professional Services",
+        "url": "https://www.rubrik.com/company/careers/departments/job.8463864?gh_jid=8463864"
       }
     }
   },
@@ -58759,6 +59396,14 @@
         "title": "Manager, Solution Engineering (Acquisition)",
         "url": "https://jobs.ashbyhq.com/snowflake/352e97c8-ae93-4651-b5d0-6c80c2efd76f"
       },
+      "ashby:35320566-ce01-4204-b366-80b1b914c785": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-CA-Dublin; US-CA-Menlo Park",
+        "rule": "location",
+        "title": "Events Program Manager",
+        "url": "https://jobs.ashbyhq.com/snowflake/35320566-ce01-4204-b366-80b1b914c785"
+      },
       "ashby:357d22a5-666d-476d-9f39-a5d5c120dbab": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -58939,6 +59584,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/45fd2192-852d-4cf4-bffe-b0fcc46b7426"
       },
       "ashby:466cb97a-809c-46bc-a15c-a8464915ab66": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59072,6 +59718,14 @@
         "title": "Content Operations & AI Workflows Manager",
         "url": "https://jobs.ashbyhq.com/snowflake/4f97d4c5-3a6a-4e67-8ef1-be26e36e473c"
       },
+      "ashby:5007110a-cc07-475f-ad81-8c1e5f4fee94": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-DC-Remote",
+        "rule": "location",
+        "title": "Senior Solution Engineer, Public Sector",
+        "url": "https://jobs.ashbyhq.com/snowflake/5007110a-cc07-475f-ad81-8c1e5f4fee94"
+      },
       "ashby:5008c8de-ee9b-48d0-bede-b0ed77c67af3": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -59164,6 +59818,14 @@
         "title": "Intermediate/ Senior Software Engineer - Cortex LLM Training Platform",
         "url": "https://jobs.ashbyhq.com/snowflake/55e9aa63-e7b6-43b7-9ca7-8cc398dbbb00"
       },
+      "ashby:56643af8-6fc9-45d2-a8ec-bd142e25dfc8": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-CA-Menlo Park; US-WA-Bellevue",
+        "rule": "location",
+        "title": "Senior People Partner \u2013 Engineering",
+        "url": "https://jobs.ashbyhq.com/snowflake/56643af8-6fc9-45d2-a8ec-bd142e25dfc8"
+      },
       "ashby:570cbac3-875a-4ce4-83b4-3c19e4b279db": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -59219,6 +59881,14 @@
         "rule": null,
         "title": "Sales Development Representative Intern (Summer 2027, Atlanta)",
         "url": "https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b"
+      },
+      "ashby:5b9e3174-088d-4531-b018-09e5e521247d": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-WA-Bellevue",
+        "rule": "location",
+        "title": "Senior Engineering Manager",
+        "url": "https://jobs.ashbyhq.com/snowflake/5b9e3174-088d-4531-b018-09e5e521247d"
       },
       "ashby:5db01aa4-92eb-4796-bd7e-446ea98402f2": {
         "decision": "baseline",
@@ -59480,6 +60150,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/737e26ff-7ac1-493e-8385-868093ec4b78"
       },
       "ashby:752270ca-cdc2-4942-9a8a-a69200af0a75": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59515,6 +60186,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/76c2b246-59ee-41c1-b55e-85650592cba3"
       },
       "ashby:76e65492-9ff5-4ca1-950a-3565f075f6cb": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59585,6 +60257,14 @@
         "rule": null,
         "title": "Senior Solution Engineer - Expansion",
         "url": "https://jobs.ashbyhq.com/snowflake/7d56d42e-4157-47df-81b3-d5e2f5abacde"
+      },
+      "ashby:7dead18f-9364-4b83-a638-bb8ae816c285": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-CA-Menlo Park; US-WA-Bellevue",
+        "rule": "location",
+        "title": "Senior Corporate Business Development Manager",
+        "url": "https://jobs.ashbyhq.com/snowflake/7dead18f-9364-4b83-a638-bb8ae816c285"
       },
       "ashby:7e7eb6a8-fc30-46dd-b9d7-c881447b04c9": {
         "decision": "baseline",
@@ -59700,6 +60380,14 @@
         "rule": null,
         "title": "Manager, Priority Support",
         "url": "https://jobs.ashbyhq.com/snowflake/870be6c3-504f-423c-add6-f67ec80795d9"
+      },
+      "ashby:875b5512-fefb-4ffb-9062-d6c6c8655d76": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-CA-Dublin",
+        "rule": "location",
+        "title": "Principal Security Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/875b5512-fefb-4ffb-9062-d6c6c8655d76"
       },
       "ashby:87a3a6ce-e7a2-4ec4-8b25-f17a49beff4d": {
         "decision": "baseline",
@@ -60027,6 +60715,14 @@
         "title": "Senior Solution Engineer",
         "url": "https://jobs.ashbyhq.com/snowflake/a04d9a72-3a76-4446-9241-afc721db39c3"
       },
+      "ashby:a054ee9e-3137-45c9-b57a-0ab7caed6f05": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-CO-Denver; US-GA-Atlanta",
+        "rule": "location",
+        "title": "Solution Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/a054ee9e-3137-45c9-b57a-0ab7caed6f05"
+      },
       "ashby:a14ea6ec-9be5-4de1-8494-1a044a319c4e": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -60210,6 +60906,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/ac537112-ca39-4f5e-8165-a70e7c782f63"
       },
       "ashby:ac7e29e2-35d0-4670-aff8-5dd2e98833a9": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -60405,6 +61102,14 @@
         "rule": null,
         "title": "Senior Marketing Systems Architect",
         "url": "https://jobs.ashbyhq.com/snowflake/bd570db9-73d3-4aa9-a238-307407677cc5"
+      },
+      "ashby:bdfa43b2-c989-4e7b-a0f6-7481ae9271ba": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-WA-Bellevue",
+        "rule": "location",
+        "title": "Senior Software Engineer/Tech Lead",
+        "url": "https://jobs.ashbyhq.com/snowflake/bdfa43b2-c989-4e7b-a0f6-7481ae9271ba"
       },
       "ashby:be406932-652d-4967-aa7d-47e74cf583dd": {
         "decision": "baseline",
@@ -60741,6 +61446,14 @@
         "rule": null,
         "title": "Enterprise Account Executive, Observability",
         "url": "https://jobs.ashbyhq.com/snowflake/e093b7c6-3c7a-47ce-860c-7c65a6f56b8d"
+      },
+      "ashby:e0ffd65a-3914-47a3-b65b-1e0dcf57e304": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-NC-Remote",
+        "rule": "location",
+        "title": "Senior Solution Engineer, SLED",
+        "url": "https://jobs.ashbyhq.com/snowflake/e0ffd65a-3914-47a3-b65b-1e0dcf57e304"
       },
       "ashby:e285a14e-4c03-4899-b180-f69276b5a8c9": {
         "decision": "baseline",
@@ -61559,11 +62272,20 @@
         "url": "https://stripe.com/jobs/search?gh_jid=7737248"
       },
       "greenhouse:7742552": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
         "title": "Enterprise Risk Management (ERM) Program Lead, MALPB",
         "url": "https://stripe.com/jobs/search?gh_jid=7742552"
+      },
+      "greenhouse:7747640": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada; US",
+        "rule": "location",
+        "title": "Forward Deployed AI Accelerator, Marketing",
+        "url": "https://stripe.com/jobs/search?gh_jid=7747640"
       },
       "greenhouse:7769005": {
         "decision": "baseline",
@@ -61883,6 +62605,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=7983854"
       },
       "greenhouse:7983856": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -62183,11 +62906,20 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8089353"
       },
       "greenhouse:8089815": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
         "title": "Staff Backend Engineer - CI Services",
         "url": "https://stripe.com/jobs/search?gh_jid=8089815"
+      },
+      "greenhouse:8090126": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-NYC; US-San Francisco; US-Seattle; US-Remote; US- Chicago; US-Atlanta; Canada-Toronto; Canada-Remote; US",
+        "rule": "location",
+        "title": "Partner Development Manager, Link - Payments Partnerships",
+        "url": "https://stripe.com/jobs/search?gh_jid=8090126"
       },
       "greenhouse:8090203": {
         "decision": "baseline",
@@ -62281,6 +63013,14 @@
         "title": "Enterprise Account Executive - Hunter",
         "url": "https://stripe.com/jobs/search?gh_jid=8109607"
       },
+      "greenhouse:8110416": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "San Francisco; US",
+        "rule": "location",
+        "title": "Head of Startup Sales (Grower) - AMER",
+        "url": "https://stripe.com/jobs/search?gh_jid=8110416"
+      },
       "greenhouse:8112043": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -62296,6 +63036,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8112448"
       },
       "greenhouse:8113100": {
+        "closed": "2026-12-09",
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
@@ -62394,6 +63135,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8127182"
       },
       "greenhouse:8127894": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -62740,6 +63482,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8157838"
       },
       "greenhouse:8158082": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -62873,6 +63616,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8171095"
       },
       "greenhouse:8171220": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -62993,6 +63737,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8175656"
       },
       "greenhouse:8175661": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -63330,6 +64075,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8191706"
       },
       "greenhouse:8191708": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -63640,6 +64386,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8210218"
       },
       "greenhouse:8210228": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -63851,6 +64598,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8227570"
       },
       "greenhouse:8227572": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -63872,6 +64620,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8230306"
       },
       "greenhouse:8231145": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -64070,6 +64819,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8241294"
       },
       "greenhouse:8241299": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -64214,6 +64964,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8250475"
       },
       "greenhouse:8250483": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -64292,6 +65043,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8261010"
       },
       "greenhouse:8261012": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -64701,6 +65453,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8287920"
       },
       "greenhouse:8288334": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -64955,6 +65708,14 @@
         "title": "Engineering Manager, Stream Analytics",
         "url": "https://stripe.com/jobs/search?gh_jid=8317310"
       },
+      "greenhouse:8318506": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US - San Francisco, Seattle, New York City; US",
+        "rule": "location",
+        "title": "Software Engineer, Terminal Developer Productivity",
+        "url": "https://stripe.com/jobs/search?gh_jid=8318506"
+      },
       "greenhouse:8318509": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -65068,6 +65829,14 @@
         "rule": null,
         "title": "Processing Cost Analyst",
         "url": "https://stripe.com/jobs/search?gh_jid=8324207"
+      },
+      "greenhouse:8324988": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Ireland; Ireland Locations",
+        "rule": "location",
+        "title": "Technical Account Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8324988"
       },
       "greenhouse:8324997": {
         "decision": "baseline",
@@ -66041,7 +66810,6 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8384567"
       },
       "greenhouse:8384780": {
-        "closed": "2026-12-08",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -66145,6 +66913,14 @@
         "rule": null,
         "title": "Account Executive, New Business, UK Financial Services, Banking",
         "url": "https://stripe.com/jobs/search?gh_jid=8395417"
+      },
+      "greenhouse:8395851": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada; US",
+        "rule": "location",
+        "title": "Forward Deployed AI Accelerator, Marketing",
+        "url": "https://stripe.com/jobs/search?gh_jid=8395851"
       },
       "greenhouse:8396168": {
         "decision": "baseline",
@@ -66312,7 +67088,6 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8406660"
       },
       "greenhouse:8406995": {
-        "closed": "2026-12-08",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -66446,6 +67221,14 @@
         "title": "Sales Development Representative (Swedish Fluency)",
         "url": "https://stripe.com/jobs/search?gh_jid=8419418"
       },
+      "greenhouse:8419657": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Dublin; Ireland Locations",
+        "rule": "location",
+        "title": "Software Engineer, Differentiated Onboarding",
+        "url": "https://stripe.com/jobs/search?gh_jid=8419657"
+      },
       "greenhouse:8420283": {
         "closed": "2026-12-08",
         "decision": "baseline",
@@ -66530,6 +67313,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8421434"
       },
       "greenhouse:8421452": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -66600,6 +67384,14 @@
         "title": "Product Operations Manager",
         "url": "https://stripe.com/jobs/search?gh_jid=8435342"
       },
+      "greenhouse:8438345": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US-REM; US",
+        "rule": "location",
+        "title": "Manager, Recruiting and Interviewing Operations",
+        "url": "https://stripe.com/jobs/search?gh_jid=8438345"
+      },
       "greenhouse:8439330": {
         "decision": "dropped",
         "first_seen": "2026-12-08T01:52+00:00",
@@ -66653,12 +67445,28 @@
         "title": "Employee Relations Partner (Fixed Term Contract)",
         "url": "https://stripe.com/jobs/search?gh_jid=8444693"
       },
+      "greenhouse:8446427": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Dublin; Ireland Locations",
+        "rule": "location",
+        "title": "Account Executive, Fraud & Risk",
+        "url": "https://stripe.com/jobs/search?gh_jid=8446427"
+      },
       "greenhouse:8447249": {
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
         "title": "Product Lead, Authorization Boost",
         "url": "https://stripe.com/jobs/search?gh_jid=8447249"
+      },
+      "greenhouse:8448104": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US / Canada; Canada Locations",
+        "rule": "location",
+        "title": "Product Designer, Revenue",
+        "url": "https://stripe.com/jobs/search?gh_jid=8448104"
       },
       "greenhouse:8456595": {
         "decision": "dropped",
@@ -66667,6 +67475,46 @@
         "rule": "location",
         "title": "Account Executive, Startups (Grower - France)",
         "url": "https://stripe.com/jobs/search?gh_jid=8456595"
+      },
+      "greenhouse:8458015": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "New York City; US",
+        "rule": "location",
+        "title": "Sales Manager, AI Startups - Grower",
+        "url": "https://stripe.com/jobs/search?gh_jid=8458015"
+      },
+      "greenhouse:8461052": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "United States; US",
+        "rule": "location",
+        "title": "Market Researcher, Pricing Strategy",
+        "url": "https://stripe.com/jobs/search?gh_jid=8461052"
+      },
+      "greenhouse:8464591": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US / Canada; US",
+        "rule": "location",
+        "title": "Product Designer, Design AI",
+        "url": "https://stripe.com/jobs/search?gh_jid=8464591"
+      },
+      "greenhouse:8464634": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "US / Canada; US",
+        "rule": "location",
+        "title": "Design Engineer, Design AI",
+        "url": "https://stripe.com/jobs/search?gh_jid=8464634"
+      },
+      "greenhouse:8465328": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "San Francisco, Seattle; US",
+        "rule": "location",
+        "title": "Android Engineer, Terminal, US",
+        "url": "https://stripe.com/jobs/search?gh_jid=8465328"
       }
     }
   },
@@ -66713,7 +67561,6 @@
         "url": "https://www.thoughtworks.com/en-in/careers/jobs/1800839f-e415-4bff-b037-557644e75d17"
       },
       "playwright:https://www.thoughtworks.com/en-in/careers/jobs/1a0625a9-0f37-4815-9551-f8ea46747b75": {
-        "closed": "2026-12-08",
         "decision": "dropped",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Singapore Singapore",
@@ -66801,7 +67648,6 @@
         "url": "https://www.thoughtworks.com/en-in/careers/jobs/57553e5a-d2f9-4253-9194-ea31650e9a00"
       },
       "playwright:https://www.thoughtworks.com/en-in/careers/jobs/62de561f-b140-49df-97ff-33c488077598": {
-        "closed": "2026-12-07",
         "decision": "baseline",
         "first_seen": "2026-11-29T08:40+00:00",
         "rule": null,
@@ -67390,6 +68236,7 @@
         "url": "https://careers.unilever.com/en/job/bengaluru/payroll-specialist/34155/99338063488"
       },
       "sitemap:https://careers.unilever.com/en/job/bengaluru/procurement-strategy-and-insights-manager/34155/103731227632": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -67429,6 +68276,7 @@
         "url": "https://careers.unilever.com/en/job/bengaluru/senior-manager-agentic-finops/34155/103850574144"
       },
       "sitemap:https://careers.unilever.com/en/job/bengaluru/software-and-hardware-telecom-procurement-manager/34155/103761464448": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -67474,6 +68322,7 @@
         "url": "https://careers.unilever.com/en/job/boksburg/unemployed-learner/34155/104036274752"
       },
       "sitemap:https://careers.unilever.com/en/job/boksburg/unemployed-learner/34155/104072710032": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -67519,6 +68368,14 @@
         "rule": null,
         "title": "safety health and environment lead",
         "url": "https://careers.unilever.com/en/job/budapest/safety-health-and-environment-lead/34155/103731227792"
+      },
+      "sitemap:https://careers.unilever.com/en/job/budapest/tax-analyst/34155/104342817088": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "tax analyst",
+        "url": "https://careers.unilever.com/en/job/budapest/tax-analyst/34155/104342817088"
       },
       "sitemap:https://careers.unilever.com/en/job/burlington/seventh-generation-content-and-community-associate/34155/100084243824": {
         "closed": "2026-12-06",
@@ -67593,6 +68450,14 @@
         "title": "lider zespo%c5%82u automatyki i elektryki k m",
         "url": "https://careers.unilever.com/en/job/bydgoszcz/lider-zespo%c5%82u-automatyki-i-elektryki-k-m/34155/104300106976"
       },
+      "sitemap:https://careers.unilever.com/en/job/cancun/supervisor-de-ventas-ic/34155/102306611152": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "supervisor de ventas ic",
+        "url": "https://careers.unilever.com/en/job/cancun/supervisor-de-ventas-ic/34155/102306611152"
+      },
       "sitemap:https://careers.unilever.com/en/job/casalpusterlengo/industrial-finance-controller-assistant/34155/104191527840": {
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
@@ -67601,6 +68466,7 @@
         "url": "https://careers.unilever.com/en/job/casalpusterlengo/industrial-finance-controller-assistant/34155/104191527840"
       },
       "sitemap:https://careers.unilever.com/en/job/catalonia/condiments-csp-manager-1ul-spain/34155/103774482800": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -67615,6 +68481,7 @@
         "url": "https://careers.unilever.com/en/job/catalonia/controlling-and-tax-lead/34155/103810349904"
       },
       "sitemap:https://careers.unilever.com/en/job/catalonia/kar-norte-galicia/34155/103766169328": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -67682,6 +68549,14 @@
         "title": "site packing engineer",
         "url": "https://careers.unilever.com/en/job/cavite/site-packing-engineer/34155/102147358352"
       },
+      "sitemap:https://careers.unilever.com/en/job/cavite/site-packing-engineer/34155/104342817328": {
+        "decision": "dropped",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "Cavite, Cavite, Philippines",
+        "rule": "location",
+        "title": "Site Packing Engineer",
+        "url": "https://careers.unilever.com/en/job/cavite/site-packing-engineer/34155/104342817328"
+      },
       "sitemap:https://careers.unilever.com/en/job/cebu-city/foods-philippines-key-account-manager-alturas-la-neuva-gaisano-grand-cebu/34155/104291694864": {
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
@@ -67696,6 +68571,14 @@
         "rule": "none",
         "title": "kae regional oxxo y six",
         "url": "https://careers.unilever.com/en/job/ceylan/kae-regional-oxxo-y-six/34155/104134699184"
+      },
+      "sitemap:https://careers.unilever.com/en/job/ceylan/supervisor-de-ventas/34155/100188621632": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "supervisor de ventas",
+        "url": "https://careers.unilever.com/en/job/ceylan/supervisor-de-ventas/34155/100188621632"
       },
       "sitemap:https://careers.unilever.com/en/job/chennai/assistant-area-sales-and-customer-manager/34155/103994360704": {
         "decision": "reject",
@@ -67743,6 +68626,7 @@
         "url": "https://careers.unilever.com/en/job/chicago/maintenance-mechanic-team-lead-line-technician/34155/97936957040"
       },
       "sitemap:https://careers.unilever.com/en/job/cikarang/foods-id-asst-supply-chain-finance-manager/34155/103755910352": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -67764,6 +68648,14 @@
         "rule": null,
         "title": "foods ga risk and control assistant manager",
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-ga-risk-and-control-assistant-manager/34155/102932194656"
+      },
+      "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-ga-s-and-op-data-and-analytics/34155/104350960160": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "foods ga s and op data and analytics",
+        "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-ga-s-and-op-data-and-analytics/34155/104350960160"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-ph-condiments-assistant-brand-manager/34155/101646164752": {
         "decision": "reject",
@@ -67967,6 +68859,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-store-operations-puregold-group-nws/34155/104291695120"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/operations-manager-source-to-pay/34155/103755910384": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -68018,6 +68911,7 @@
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/financial-control-analyst/34155/104146027536"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/foods-mexico-finance-business-partner/34155/104308356736": {
+        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -68075,6 +68969,7 @@
         "url": "https://careers.unilever.com/en/job/colombo/commercial-finance-manager-foods-sri-lanka/34155/103813381504"
       },
       "sitemap:https://careers.unilever.com/en/job/colombo/finance-controller-foods-sri-lanka/34155/103810350032": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -68280,6 +69175,14 @@
         "title": "people partner",
         "url": "https://careers.unilever.com/en/job/etobicoke-west-mall/people-partner/34155/104054187408"
       },
+      "sitemap:https://careers.unilever.com/en/job/fornebu/senior-key-account-manager/34155/104350960400": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior key account manager",
+        "url": "https://careers.unilever.com/en/job/fornebu/senior-key-account-manager/34155/104350960400"
+      },
       "sitemap:https://careers.unilever.com/en/job/gandhidham/senior-finance-executive/34155/102852309232": {
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -68359,7 +69262,6 @@
         "url": "https://careers.unilever.com/en/job/guayaquil/hr-generalist/34155/103782744384"
       },
       "sitemap:https://careers.unilever.com/en/job/gujranwala/key-account-manager-gujranwala/34155/103559678160": {
-        "closed": "2026-12-06",
         "decision": "reject",
         "first_seen": "2026-12-01T10:10+00:00",
         "rule": "none",
@@ -68487,7 +69389,16 @@
         "title": "praktikum d w m technik",
         "url": "https://careers.unilever.com/en/job/heilbronn/praktikum-d-w-m-technik/34155/102766086560"
       },
+      "sitemap:https://careers.unilever.com/en/job/heilbronn/produktionsmitarbeiter-d-w-m-in-der-lebensmittelproduktion/34155/104342817264": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "produktionsmitarbeiter d w m in der lebensmittelproduktion",
+        "url": "https://careers.unilever.com/en/job/heilbronn/produktionsmitarbeiter-d-w-m-in-der-lebensmittelproduktion/34155/104342817264"
+      },
       "sitemap:https://careers.unilever.com/en/job/heilbronn/produktionsmitarbeiter-d-w-m-in-der-lebensmittelproduktion/34155/90789480880": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -68523,6 +69434,14 @@
         "rule": null,
         "title": "commercial excellence specialist",
         "url": "https://careers.unilever.com/en/job/helsinki/commercial-excellence-specialist/34155/103731227648"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hermosillo/lider-de-ventas/34155/104350960256": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "lider de ventas",
+        "url": "https://careers.unilever.com/en/job/hermosillo/lider-de-ventas/34155/104350960256"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/cu-chi-engineering-manager-foods-vietnam/34155/103515595504": {
         "decision": "baseline",
@@ -68563,6 +69482,7 @@
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/cyber-security-and-engineer-foods-vietnam/34155/103515595952"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/foods-vietnam-dt-and-rtm-lead/34155/102414377280": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -68672,6 +69592,14 @@
         "title": "associate digital content and media",
         "url": "https://careers.unilever.com/en/job/hoboken/associate-digital-content-and-media/34155/104054187184"
       },
+      "sitemap:https://careers.unilever.com/en/job/hoboken/associate-director-channel-strategy-planning-and-operations-cooking-aids-and-mini-meals-us/34155/99066964816": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "associate director channel strategy planning and operations cooking aids and mini meals us",
+        "url": "https://careers.unilever.com/en/job/hoboken/associate-director-channel-strategy-planning-and-operations-cooking-aids-and-mini-meals-us/34155/99066964816"
+      },
       "sitemap:https://careers.unilever.com/en/job/hoboken/associate-director-dove-deo-na-innovation-and-equity/34155/104191527808": {
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
@@ -68685,6 +69613,14 @@
         "rule": null,
         "title": "associate director operations wild",
         "url": "https://careers.unilever.com/en/job/hoboken/associate-director-operations-wild/34155/98710441728"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hoboken/associate-director-procurement-rigid-packaging/34155/102655873616": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "associate director procurement rigid packaging",
+        "url": "https://careers.unilever.com/en/job/hoboken/associate-director-procurement-rigid-packaging/34155/102655873616"
       },
       "sitemap:https://careers.unilever.com/en/job/hoboken/associate-director-tax-reporting/34155/103468069824": {
         "decision": "reject",
@@ -68738,7 +69674,6 @@
         "url": "https://careers.unilever.com/en/job/hoboken/finance-business-partner-north-america-ufs/34155/104181813328"
       },
       "sitemap:https://careers.unilever.com/en/job/hoboken/head-of-business-intelligence-foods/34155/103489257904": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -68782,6 +69717,22 @@
         "rule": null,
         "title": "transfer pricing and tax planning manager",
         "url": "https://careers.unilever.com/en/job/hoboken/transfer-pricing-and-tax-planning-manager/34155/103468069664"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hong-kong/assistant-customer-manager/34155/104350959952": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "assistant customer manager",
+        "url": "https://careers.unilever.com/en/job/hong-kong/assistant-customer-manager/34155/104350959952"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hong-kong/associate-sales-manager/34155/104350960416": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "associate sales manager",
+        "url": "https://careers.unilever.com/en/job/hong-kong/associate-sales-manager/34155/104350960416"
       },
       "sitemap:https://careers.unilever.com/en/job/hong-kong/cbd-modern-trade-manager-hk-foods-retail/34155/102233144688": {
         "decision": "baseline",
@@ -68906,7 +69857,6 @@
         "url": "https://careers.unilever.com/en/job/indaiatuba/tecnico-de-laboratorio/34155/104092418768"
       },
       "sitemap:https://careers.unilever.com/en/job/indaiatuba/tecnico-em-instrumentacao-fabrica-de-indaiatuba/34155/103863513632": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -68950,7 +69900,6 @@
         "url": "https://careers.unilever.com/en/job/independence/instrumentation-technician/34155/101930385872"
       },
       "sitemap:https://careers.unilever.com/en/job/independence/maintenance-process-and-packaging-technician/34155/103711966032": {
-        "closed": "2026-12-08",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69002,6 +69951,14 @@
         "title": "tecnico de laboratorio de qualidade 2",
         "url": "https://careers.unilever.com/en/job/ipojuca/tecnico-de-laboratorio-de-qualidade-2/34155/103696030448"
       },
+      "sitemap:https://careers.unilever.com/en/job/islamabad/territory-manager-rawalpindi/34155/102332087232": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "territory manager rawalpindi",
+        "url": "https://careers.unilever.com/en/job/islamabad/territory-manager-rawalpindi/34155/102332087232"
+      },
       "sitemap:https://careers.unilever.com/en/job/istanbul/accounting-manager/34155/104300106096": {
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
@@ -69025,6 +69982,7 @@
         "url": "https://careers.unilever.com/en/job/istanbul/assistant-manager-treasury/34155/104102013120"
       },
       "sitemap:https://careers.unilever.com/en/job/istanbul/assistant-product-manager-gdt-finance/34155/102852309600": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69048,6 +70006,7 @@
         "url": "https://careers.unilever.com/en/job/jeddah/assistant-key-account-manager-pharmacy-channel/34155/99850306608"
       },
       "sitemap:https://careers.unilever.com/en/job/jeddah/automation-technician/34155/101948406800": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69143,6 +70102,7 @@
         "url": "https://careers.unilever.com/en/job/karachi/key-account-manager-super-marts/34155/103855295984"
       },
       "sitemap:https://careers.unilever.com/en/job/katowice/logistics-procurement-manager-italy-united-kingdom-and-germany-lead/34155/102296787600": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69433,6 +70393,14 @@
         "title": "associate director beauty and wellbeing target",
         "url": "https://careers.unilever.com/en/job/minneapolis/associate-director-beauty-and-wellbeing-target/34155/103534357424"
       },
+      "sitemap:https://careers.unilever.com/en/job/monterrey/gerente-regional-ic/34155/104350960096": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "gerente regional ic",
+        "url": "https://careers.unilever.com/en/job/monterrey/gerente-regional-ic/34155/104350960096"
+      },
       "sitemap:https://careers.unilever.com/en/job/mumbai/assistant-manager-distribution-planning/34155/102723395584": {
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
@@ -69546,6 +70514,7 @@
         "url": "https://careers.unilever.com/en/job/north-rocks/credit-controller/34155/103515595648"
       },
       "sitemap:https://careers.unilever.com/en/job/north-rocks/foods-new-zealand-category-manager/34155/100469825008": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69601,6 +70570,7 @@
         "url": "https://careers.unilever.com/en/job/north-rocks/store-person-night-shift/34155/103761464016"
       },
       "sitemap:https://careers.unilever.com/en/job/north-rocks/supply-chain-finance-business-partner-foods-anz/34155/102790617840": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69699,7 +70669,6 @@
         "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/102221825200"
       },
       "sitemap:https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/103244407600": {
-        "closed": "2026-12-08",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -69739,6 +70708,22 @@
         "rule": "none",
         "title": "promotor de merchandising",
         "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/104308356064"
+      },
+      "sitemap:https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/104342817184": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "promotor de merchandising",
+        "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/104342817184"
+      },
+      "sitemap:https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/104342817216": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "promotor de merchandising",
+        "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/104342817216"
       },
       "sitemap:https://careers.unilever.com/en/job/pilar/asistente-de-she/34155/103792281568": {
         "decision": "baseline",
@@ -69915,7 +70900,6 @@
         "url": "https://careers.unilever.com/en/job/recife/executivo-de-negocios-home-care-belem-pa/34155/101443031408"
       },
       "sitemap:https://careers.unilever.com/en/job/recife/gestor-de-execucao-natal-rn/34155/102618903664": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69937,6 +70921,30 @@
         "rule": null,
         "title": "promotor de merchandising natal rn exclusiva para pessoas com deficiencia",
         "url": "https://careers.unilever.com/en/job/recife/promotor-de-merchandising-natal-rn-exclusiva-para-pessoas-com-deficiencia/34155/99713993792"
+      },
+      "sitemap:https://careers.unilever.com/en/job/recife/promotor-de-merchandising/34155/104342817072": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "promotor de merchandising",
+        "url": "https://careers.unilever.com/en/job/recife/promotor-de-merchandising/34155/104342817072"
+      },
+      "sitemap:https://careers.unilever.com/en/job/recife/promotor-de-merchandising/34155/104350960464": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "promotor de merchandising",
+        "url": "https://careers.unilever.com/en/job/recife/promotor-de-merchandising/34155/104350960464"
+      },
+      "sitemap:https://careers.unilever.com/en/job/rio-de-janeiro/lider-de-execucao-merchandising/34155/104360352496": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "lider de execucao merchandising",
+        "url": "https://careers.unilever.com/en/job/rio-de-janeiro/lider-de-execucao-merchandising/34155/104360352496"
       },
       "sitemap:https://careers.unilever.com/en/job/rio-de-janeiro/promotor-de-merchandising-vaga-exclusiva-para-pessoas-com-deficiencia-baixada-fluminense-rj/34155/102179119008": {
         "closed": "2026-12-08",
@@ -70072,6 +71080,7 @@
         "url": "https://careers.unilever.com/en/job/rotterdam/foods-global-issues-management-and-public-affairs-lead/34155/104308356192"
       },
       "sitemap:https://careers.unilever.com/en/job/rotterdam/foods-global-media-relations-lead/34155/103774482672": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -70294,6 +71303,14 @@
         "title": "process and project engineer",
         "url": "https://careers.unilever.com/en/job/salinas-victoria/process-and-project-engineer/34155/103711966096"
       },
+      "sitemap:https://careers.unilever.com/en/job/salinas-victoria/ums-manager/34155/104360352816": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "ums manager",
+        "url": "https://careers.unilever.com/en/job/salinas-victoria/ums-manager/34155/104360352816"
+      },
       "sitemap:https://careers.unilever.com/en/job/san-salvador/hr-make-generalist/34155/103881302800": {
         "closed": "2026-12-06",
         "decision": "baseline",
@@ -70351,6 +71368,14 @@
         "rule": "none",
         "title": "coordenador de controladoria comercial",
         "url": "https://careers.unilever.com/en/job/sao-paulo/coordenador-de-controladoria-comercial/34155/104102013536"
+      },
+      "sitemap:https://careers.unilever.com/en/job/sao-paulo/coordenador-fiscal/34155/100629722368": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "coordenador fiscal",
+        "url": "https://careers.unilever.com/en/job/sao-paulo/coordenador-fiscal/34155/100629722368"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/especialista-de-tax-indiretos-e-contencioso/34155/104002628272": {
         "closed": "2026-12-07",
@@ -70530,6 +71555,14 @@
         "rule": null,
         "title": "customer development executive tacloban",
         "url": "https://careers.unilever.com/en/job/tacloban-city/customer-development-executive-tacloban/34155/102027631632"
+      },
+      "sitemap:https://careers.unilever.com/en/job/taipei/assistant-key-account-manager-ec-costco/34155/104350960320": {
+        "decision": "reject",
+        "first_seen": "2026-12-09T00:03+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "assistant key account manager ec costco",
+        "url": "https://careers.unilever.com/en/job/taipei/assistant-key-account-manager-ec-costco/34155/104350960320"
       },
       "sitemap:https://careers.unilever.com/en/job/taipei/associate-customer-strategy-and-planning-manager/34155/103515595872": {
         "decision": "baseline",
@@ -70925,6 +71958,7 @@
         "url": "https://careers.unilever.com/en/job/warsaw/marketing-internship/34155/104084188304"
       },
       "sitemap:https://careers.unilever.com/en/job/warsaw/procurement-project-specialist/34155/103749385952": {
+        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
