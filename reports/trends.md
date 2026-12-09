@@ -10,43 +10,43 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 |---|---|---|
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
-| 2026-12-07 | 469 | 144 |
+| 2026-12-07 | 630 | 191 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Unilever | 233 | 0 | 297 | 5 |
-| Amazon | 174 | 35 | 2021 | 1 |
-| JPMorgan Chase | 157 | 83 | 273 | 4.5 |
-| Oracle | 95 | 28 | 465 | 2 |
-| Chevron | 55 | 11 | 105 | 5 |
-| PepsiCo | 53 | 5 | 203 | 4.0 |
-| Mastercard | 48 | 26 | 107 | 6.0 |
-| American Express | 39 | 10 | 76 | 1.0 |
-| Cisco | 39 | 36 | 368 | 1 |
-| Adobe | 30 | 5 | 63 | 4 |
-| Expedia Group | 29 | 2 | 164 | 4.0 |
-| Intuit | 29 | 3 | 603 | 2 |
-| BCG | 21 | 3 | 122 | 3.0 |
-| Goldman Sachs | 19 | 3 | 138 | 4 |
-| Eli Lilly | 18 | 10 | 25 | 5.0 |
-| PhonePe | 15 | 6 | 177 | - |
-| Apple | 7 | 5 | 190 | - |
-| PayU | 7 | 3 | 150 | 1 |
-| Razorpay | 6 | 0 | 14 | 0.5 |
-| Bain | 4 | 3 | 105 | - |
-| Databricks | 4 | 3 | 804 | - |
+| Unilever | 254 | 0 | 306 | 4 |
+| Amazon | 203 | 42 | 2011 | 1 |
+| JPMorgan Chase | 161 | 86 | 256 | 4 |
+| Oracle | 132 | 54 | 492 | 2.0 |
+| PepsiCo | 57 | 5 | 203 | 4 |
+| Chevron | 56 | 11 | 104 | 6 |
+| Mastercard | 49 | 27 | 109 | 6 |
+| Cisco | 47 | 43 | 368 | 1 |
+| American Express | 44 | 10 | 77 | 1 |
+| Expedia Group | 44 | 2 | 174 | 4.0 |
+| Intuit | 34 | 3 | 605 | 1.5 |
+| Adobe | 33 | 5 | 64 | 4.0 |
+| Goldman Sachs | 24 | 4 | 145 | 5 |
+| PhonePe | 23 | 6 | 182 | 2 |
+| BCG | 22 | 3 | 121 | 6 |
+| Eli Lilly | 19 | 10 | 26 | 5.0 |
+| Apple | 11 | 6 | 193 | - |
+| PayU | 10 | 3 | 151 | 1.0 |
+| Razorpay | 8 | 0 | 16 | 0.5 |
+| Atlassian | 4 | 1 | 190 | - |
+| Bain | 4 | 3 | 103 | - |
+| Databricks | 4 | 3 | 801 | - |
+| Myntra | 4 | 1 | 56 | - |
 | Airbnb | 3 | 0 | 155 | 4 |
 | Angel One | 3 | 1 | 5 | - |
-| Atlassian | 3 | 1 | 193 | - |
-| Myntra | 3 | 0 | 55 | - |
-| Snowflake | 3 | 1 | 374 | - |
-| Stripe | 3 | 1 | 705 | - |
-| Rubrik | 2 | 1 | 223 | - |
-| 6sense | 1 | 0 | 34 | - |
-| CRED | 1 | 0 | 10 | - |
-| Meesho | 1 | 0 | 61 | - |
+| Snowflake | 3 | 1 | 371 | - |
+| Stripe | 3 | 1 | 703 | - |
+| CRED | 2 | 0 | 11 | - |
+| Meesho | 2 | 0 | 62 | - |
+| Rubrik | 2 | 1 | 222 | - |
+| 6sense | 1 | 0 | 33 | - |
 | Thoughtworks | 1 | 1 | 24 | 4 |
 | Druva | 0 | 0 | 15 | - |
 | MSCI | 0 | 0 | 23 | - |
@@ -55,14 +55,14 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 202 |
-| hyderabad | 62 |
-| gurugram | 41 |
-| india (city not given) | 31 |
-| mumbai | 25 |
-| pune | 11 |
-| delhi | 4 |
-| chennai | 3 |
+| bengaluru | 269 |
+| hyderabad | 82 |
+| india (city not given) | 50 |
+| gurugram | 48 |
+| mumbai | 26 |
+| pune | 13 |
+| chennai | 5 |
+| delhi | 5 |
 | kolkata | 1 |
 | noida | 1 |
 
@@ -70,23 +70,23 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | title | times |
 |---|---|
-| Software Engineer | 7 |
+| Software Engineer | 11 |
+| Senior Platform Software Engineer | 9 |
+| Senior Core Infrastructure Engineer | 8 |
 | Senior Software Engineer | 6 |
 | Lead Software Engineer | 5 |
+| Senior Application Software Engineer | 5 |
 | Senior Solutions Engineer | 3 |
-| Senior Platform Software Engineer | 3 |
+| Principal Application Software Engineer | 3 |
 | Senior Technical Support Engineer | 2 |
+| Software Development Engineer | 2 |
 | Senior Software Engineer I | 2 |
 | Associate-Tech Ops Engineering | 2 |
 | Software Engineer II | 2 |
+| Junior Software Engineer – System QA | 2 |
 | Software Engineer III - Java AWS | 2 |
 | Director of Software Engineering | 2 |
 | Data Engineer III | 2 |
 | Software Engineer III - Fullstack | 2 |
 | Software Engineer II - Python | 2 |
-| Senior Application Software Engineer | 2 |
-| Principal Application Software Engineer | 2 |
-| Senior Core Infrastructure Engineer | 2 |
 | Principal Advanced Services Engineer | 2 |
-| Application Software Engineer 2 | 2 |
-| Senior Data Systems Software Engineer | 2 |
