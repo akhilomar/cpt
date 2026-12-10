@@ -338,3 +338,39 @@
 | 2026-12-10 | Amazon | Senior Business Intelligence Engineer, AB Data Analytics and Insights | Hyderabad, Telangana, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10624822/senior-business-intelligence-engineer-ab-data-analytics-and-insights) |
 | 2026-12-10 | Amazon | Front End Engineer II | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10595616/front-end-engineer-ii) |
 | 2026-12-10 | Apple | Machine Learning Engineer – Apple Ads | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR) |
+| 2026-12-10 | Chevron | Senior Integration Software Engineer - Geophysics | Bengaluru, Karnātaka, India | fuzzy | 89 | [link](https://careers.chevron.com/job/bengaluru/senior-integration-software-engineer-geophysics/38138/104415004240) |
+| 2026-12-10 | Chevron | Senior Wells Engineer | Bengaluru, Karnātaka, India | fuzzy | 76 | [link](https://careers.chevron.com/job/bengaluru/senior-wells-engineer/38138/104415004352) |
+| 2026-12-10 | BCG | Global IT Configuration Engineer Senior Specialist | Gurgaon, Haryana, India | fuzzy | 76 | [link](https://careers.bcg.com/global/en/job/70739) |
+| 2026-12-10 | JPMorgan Chase | Lead Software Engineer- Java, Kafka, AWS, AI | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789752) |
+| 2026-12-10 | JPMorgan Chase | Software Engineer III - Python Backend, Kubernetes, AWS | Bengaluru, Karnataka, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810327) |
+| 2026-12-10 | JPMorgan Chase | Software Engineer III - Fullstack, AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811943) |
+| 2026-12-10 | JPMorgan Chase | Security Engineer III – React, Java/Python | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814755) |
+| 2026-12-10 | JPMorgan Chase | Security Engineer III - React, Typescript, NodeJS, Python | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815091) |
+| 2026-12-10 | Druva | Senior Staff Software Engineer (Distributed Filesystem) | Pune; Pune, Maharashtra, India | fuzzy | 76 | [link](https://www.druva.com/why-druva/explore/careers/jobs/7775798002/?gh_jid=7775798002) |
+| 2026-12-10 | Meesho | Automation Lead Engineer | Bangalore, Karnataka | fuzzy | 76 | [link](https://jobs.lever.co/meesho/e76198e4-cf6f-44c4-94bc-5cddca50ecf2) |
+| 2026-12-10 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348320) |
+| 2026-12-10 | Oracle | Lead Principal Site Reliability Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353509) |
+| 2026-12-10 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353227) |
+| 2026-12-10 | Oracle | Principal Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351619) |
+| 2026-12-10 | Oracle | Lead Principal Systems Software Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351623) |
+| 2026-12-10 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351632) |
+| 2026-12-10 | Expedia Group | Software Development Engineer II - (Backend) | Gurgaon, Haryāna, India | fuzzy | 76 | [link](http://careers.expediagroup.com/job/software-development-engineer-ii-backend/gurgaon-hary-na/R-111652/) |
+| 2026-12-10 | Expedia Group | Software Development Engineer II | Gurgaon, Haryāna, India | fuzzy | 76 | [link](http://careers.expediagroup.com/job/software-development-engineer-ii/gurgaon-hary-na/R-111497/) |
+| 2026-12-10 | Cisco | Mechanical Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033080) |
+| 2026-12-10 | Cisco | Senior Software Engineer - C/C++ with Firmware & Networking(Layer2/Layer 3) /8-12 years | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2031726) |
+| 2026-12-10 | Cisco | Cloud Engineer | Bangalore, India | fuzzy | 100 | [link](https://careers.cisco.com/global/en/job/2032632) |
+| 2026-12-10 | Cisco | ASIC Design Verification Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033666) |
+| 2026-12-10 | Cisco | Technical Marketing Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2023593) |
+| 2026-12-10 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2026657) |
+| 2026-12-10 | Cisco | Principal ASIC Engineer | Bangalore, India | fuzzy | 77 | [link](https://careers.cisco.com/global/en/job/2034069) |
+| 2026-12-10 | American Express | Dir-Software Engineering | Bengaluru, KA, India | fuzzy | 76 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017109) |
+| 2026-12-10 | American Express | AI Engineer II | Bengaluru, KA, India | fuzzy | 84 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017302) |
+| 2026-12-10 | American Express | Sr AI Engineer I | Bengaluru, KA, India | fuzzy | 84 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017303) |
+| 2026-12-10 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10625763/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-10 | Amazon | System Development Engineer II, GREF Tech, Finance Automation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10625291/system-development-engineer-ii-gref-tech-finance-automation) |
+| 2026-12-10 | Amazon | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10624251/support-engineer-intelligent-document-processing-cors-rapid-solutions) |
+| 2026-12-10 | Amazon | Systems Development Engineer, Grocery Shared Services | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10617610/systems-development-engineer-grocery-shared-services) |
+| 2026-12-10 | Amazon | Quality Assurance Engineer I, Alexa Subscriptions and Monetization | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization) |
+| 2026-12-10 | Amazon | Data Engineer, Amazon Ads Sales Analytics (DIGI) | Bengaluru, Karnataka, India | exclude+synonym | 100 | [link](https://www.amazon.jobs/en/jobs/10625354/data-engineer-amazon-ads-sales-analytics-digi) |
+| 2026-12-10 | Amazon | Data center Engineering Operations Manager, Data center engineering operation | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10625625/data-center-engineering-operations-manager-data-center-engineering-operation) |
+| 2026-12-10 | Amazon | Senior Civil/Structural Substation Design Engineer, Design Engineering | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10518467/senior-civil-structural-substation-design-engineer-design-engineering) |
