@@ -309,3 +309,32 @@
 | 2026-12-09 | Amazon | Software Development Engineer II | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii) |
 | 2026-12-09 | Apple | Senior Engineering Manager - Finance Data and Technology (FDT) | Bengaluru | fuzzy | 100 | [link](https://jobs.apple.com/en-in/details/200696999-0321/senior-engineering-manager-finance-data-and-technology-fdt?team=CORSV) |
 | 2026-12-09 | Myntra | Senior Software Engineer - Frontend | Bangalore, Karnataka, India | fuzzy | 76 | [link](https://jobs.myntra.com/jobs/5057564538) |
+| 2026-12-10 | PepsiCo | Network Engineer | Hyderabad, India | fuzzy | 76 | [link](https://pepsico.jibeapply.com/jobs/486706) |
+| 2026-12-10 | PepsiCo | Infrastructure Delivery & Operations Engineer | Hyderabad, India | fuzzy | 76 | [link](https://pepsico.jibeapply.com/jobs/486607) |
+| 2026-12-10 | Chevron | Integration Software Engineer | Bengaluru, Karnātaka, India | fuzzy | 89 | [link](https://careers.chevron.com/job/bengaluru/integration-software-engineer/38138/104376635808) |
+| 2026-12-10 | Mastercard | Vice President, Site Reliability Engineer | Pune, India, 411006 | fuzzy | 76 | [link](https://careers.mastercard.com/us/en/job/R-293568) |
+| 2026-12-10 | Oracle | Senior Manager, Core Infrastructure Engineering | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352094) |
+| 2026-12-10 | Oracle | Senior Platform Software Engineer | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337420) |
+| 2026-12-10 | Oracle | Senior Platform Software Engineer | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348204) |
+| 2026-12-10 | Oracle | Senior Site Reliability Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353409) |
+| 2026-12-10 | Oracle | Senior Quality Engineer | HYDERABAD, TELANGANA, India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353384) |
+| 2026-12-10 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353128) |
+| 2026-12-10 | Oracle | Software Developer Engineer | BENGALURU, KARNATAKA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352946) |
+| 2026-12-10 | Oracle | Senior Software Developer | BENGALURU, KARNATAKA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353004) |
+| 2026-12-10 | Oracle | Principal Software Developer Engineer | BENGALURU, KARNATAKA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353038) |
+| 2026-12-10 | Oracle | Application Software Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353111) |
+| 2026-12-10 | Oracle | Principal Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351999) |
+| 2026-12-10 | Oracle | Senior Manager, Site Reliability Engineering | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352089) |
+| 2026-12-10 | Oracle | Support Engineer 2 | India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352214) |
+| 2026-12-10 | Cisco | Software Engineer / C/C++, Linux, Embedded Software / 4-8 years | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033805) |
+| 2026-12-10 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031704) |
+| 2026-12-10 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031716) |
+| 2026-12-10 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2027381) |
+| 2026-12-10 | Cisco | ASIC Physical Design Engineer - 7 to 10 years - Pune | Pune, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2017804) |
+| 2026-12-10 | Cisco | Software Engineer / Java/Golang/Python / 2 to 4 years / Bangalore | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2031710) |
+| 2026-12-10 | Cisco | Software Engineer / Java/Golang/Python / 2 to 4 years / Bangalore | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2031709) |
+| 2026-12-10 | Cisco | Software Engineer / Java/Golang/Python / 2 to 4 years / Bangalore | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2031712) |
+| 2026-12-10 | Amazon | System Development Engineer, AFT Support | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support) |
+| 2026-12-10 | Amazon | Senior Business Intelligence Engineer, AB Data Analytics and Insights | Hyderabad, Telangana, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10624822/senior-business-intelligence-engineer-ab-data-analytics-and-insights) |
+| 2026-12-10 | Amazon | Front End Engineer II | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10595616/front-end-engineer-ii) |
+| 2026-12-10 | Apple | Machine Learning Engineer – Apple Ads | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR) |
