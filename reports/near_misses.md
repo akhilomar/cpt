@@ -374,3 +374,31 @@
 | 2026-12-10 | Amazon | Data Engineer, Amazon Ads Sales Analytics (DIGI) | Bengaluru, Karnataka, India | exclude+synonym | 100 | [link](https://www.amazon.jobs/en/jobs/10625354/data-engineer-amazon-ads-sales-analytics-digi) |
 | 2026-12-10 | Amazon | Data center Engineering Operations Manager, Data center engineering operation | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10625625/data-center-engineering-operations-manager-data-center-engineering-operation) |
 | 2026-12-10 | Amazon | Senior Civil/Structural Substation Design Engineer, Design Engineering | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10518467/senior-civil-structural-substation-design-engineer-design-engineering) |
+| 2026-12-11 | Adobe | Software Quality Engineer 2 | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R173962) |
+| 2026-12-11 | Adobe | Software Development Engineer 3 | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R173938) |
+| 2026-12-11 | PepsiCo | Lead Engineer – 1 -Python & UI Developer | Hyderabad, India | fuzzy | 82 | [link](https://pepsico.jibeapply.com/jobs/467916) |
+| 2026-12-11 | Chevron | Instrumentation and Electrical Facility Engineer | Bengaluru, Karnātaka, India | fuzzy | 76 | [link](https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/104460083296) |
+| 2026-12-11 | JPMorgan Chase | Lead Software Engineer Java AWS Kafka | Bengaluru, Karnataka, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814286) |
+| 2026-12-11 | JPMorgan Chase | Lead Software Engineer - Java Fullstack, ReactJS | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814289) |
+| 2026-12-11 | Databricks | Evergreen - AI Engineer, AI FDE | Mumbai, India; Karnataka, India | fuzzy | 76 | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) |
+| 2026-12-11 | Databricks | Evergreen - AI Engineer, AI FDE | Bengaluru, India; Karnataka, India | fuzzy | 76 | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) |
+| 2026-12-11 | Oracle | Senior Data Systems Software Engineer | India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348582) |
+| 2026-12-11 | Oracle | Principal Support Engineer | India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353522) |
+| 2026-12-11 | Oracle | Principal Data Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353406) |
+| 2026-12-11 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353452) |
+| 2026-12-11 | Oracle | Senior Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353109) |
+| 2026-12-11 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352222) |
+| 2026-12-11 | Cisco | Senior Escalation Engineering (ThousandEyes) | Mexico City, Ciudad de Mexico, Mexico; Bangalore, India; Pune, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2025421) |
+| 2026-12-11 | Cisco | CAD Physical Design Technical Leader // PD Flow/Methodology // CAD Engineering // Exp - 11+ years | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033658) |
+| 2026-12-11 | Cisco | Solutions Engineer (Service Provider Routing & Optical) | Mumbai, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2032840) |
+| 2026-12-11 | Cisco | Cloud Engineer | Bangalore, India | fuzzy | 100 | [link](https://careers.cisco.com/global/en/job/2030951) |
+| 2026-12-11 | Cisco | Site Reliability Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033623) |
+| 2026-12-11 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2030983) |
+| 2026-12-11 | Cisco | Consulting Engineer - SD-WAN | Bangalore, India; Gurgaon, India; Pune, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2020891) |
+| 2026-12-11 | Cisco | Software Engineer :: C/C++, Python scripting, L2/L3 Networking (9-12 Years) | Bangalore, India; Ahmedabad, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2030789) |
+| 2026-12-11 | Amazon | Reliability and Maintenance Engineering Manager | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626662/reliability-and-maintenance-engineering-manager) |
+| 2026-12-11 | Amazon | Facility Operations Center Engineer, FOC | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626010/facility-operations-center-engineer-foc) |
+| 2026-12-11 | Amazon | Software Development Engineer II, EU INTech PGX | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx) |
+| 2026-12-11 | Amazon | Software Development Engineer II, EU INTech PGX | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx) |
+| 2026-12-11 | Amazon | Software Development Engineer in Test II, Amazon Prime Core Services | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services) |
+| 2026-12-11 | Amazon | Support Engineer IV, SPTO Tools, Systems and Automation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10622928/support-engineer-iv-spto-tools-systems-and-automation) |
