@@ -402,3 +402,34 @@
 | 2026-12-11 | Amazon | Software Development Engineer II, EU INTech PGX | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx) |
 | 2026-12-11 | Amazon | Software Development Engineer in Test II, Amazon Prime Core Services | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services) |
 | 2026-12-11 | Amazon | Support Engineer IV, SPTO Tools, Systems and Automation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10622928/support-engineer-iv-spto-tools-systems-and-automation) |
+| 2026-12-12 | Adobe | Information Systems Engineer 3 | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R174160) |
+| 2026-12-12 | Chevron | Sr. Cost Engineer | Bengaluru, Karnātaka, India | fuzzy | 77 | [link](https://careers.chevron.com/job/bengaluru/sr-cost-engineer/38138/103239777424) |
+| 2026-12-12 | Databricks | Forward Deployed Engineer (FDE) | Remote - India; Karnataka, India | fuzzy | 76 | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002) |
+| 2026-12-12 | Databricks | Senior Forward Deployed Engineer (Sr FDE) | Remote - India; Karnataka, India | fuzzy | 76 | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8876680002) |
+| 2026-12-12 | Oracle | Senior Platform Software Engineer | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337237) |
+| 2026-12-12 | Oracle | Platform Software Engineer (Java & Cloud/DevOps) | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346271) |
+| 2026-12-12 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353003) |
+| 2026-12-12 | Oracle | Principal Application Software Engineer | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353640) |
+| 2026-12-12 | Oracle | Senior Application Software Engineer | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353642) |
+| 2026-12-12 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353654) |
+| 2026-12-12 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353655) |
+| 2026-12-12 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353657) |
+| 2026-12-12 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353658) |
+| 2026-12-12 | Oracle | Senior Application Solution Developer | BENGALURU, KARNATAKA, India; India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353569) |
+| 2026-12-12 | Oracle | Assoicate Support Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353443) |
+| 2026-12-12 | Oracle | Core Infrastructure Engineer 2 | BENGALURU, KARNATAKA, India; India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352967) |
+| 2026-12-12 | Expedia Group | Distinguished Engineer, Marketing Technology | Bangalore, Bangalore, India | fuzzy | 76 | [link](http://careers.expediagroup.com/job/distinguished-engineer-marketing-technology/bangalore-bangalore/R-111975-1/) |
+| 2026-12-12 | Cisco | Silicon Engineering Technical Lead | Milpitas, California, United States of America; Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2027457) |
+| 2026-12-12 | Cisco | Software Engineer - C/C++ | Bangalore, India; Ahmedabad, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2030795) |
+| 2026-12-12 | Cisco | ASIC DV Engineer / System-Verilog, UVM. RTL APB, AHB, AXI | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2032959) |
+| 2026-12-12 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2032194) |
+| 2026-12-12 | Cisco | Consulting Engineer - Security | Bangalore, India; Gurgaon, India; Pune, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2020945) |
+| 2026-12-12 | Cisco | ASIC Engineer // 2028822 ASIC Engineer // Design Verification, UVM, Testbench // Exp- 8+ years | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2028817) |
+| 2026-12-12 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2032669) |
+| 2026-12-12 | Amazon | Senior Software Development Engineer, Alexa Shopping | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626978/senior-software-development-engineer-alexa-shopping) |
+| 2026-12-12 | Amazon | Senior SDE- Kernel Engineer, SSG | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627158/senior-sde-kernel-engineer-ssg) |
+| 2026-12-12 | Amazon | Software Development Engineer II, Amazon Quick Data | Chennai, Tamil Nadu, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10627395/software-development-engineer-ii-amazon-quick-data) |
+| 2026-12-12 | Amazon | Software Development Engineer, Amazon Time & Pay Innovation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation) |
+| 2026-12-12 | Amazon | Software Development Engineer, RBS Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech) |
+| 2026-12-12 | Amazon | Regional Environmental Engineer, DCC Communities | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/3169564/regional-environmental-engineer-dcc-communities) |
+| 2026-12-12 | Apple | Lead UI Engineer | Bengaluru | fuzzy | 84 | [link](https://jobs.apple.com/en-in/details/200698679-0321/lead-ui-engineer?team=SFTWR) |
