@@ -433,3 +433,9 @@
 | 2026-12-12 | Amazon | Software Development Engineer, RBS Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech) |
 | 2026-12-12 | Amazon | Regional Environmental Engineer, DCC Communities | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/3169564/regional-environmental-engineer-dcc-communities) |
 | 2026-12-12 | Apple | Lead UI Engineer | Bengaluru | fuzzy | 84 | [link](https://jobs.apple.com/en-in/details/200698679-0321/lead-ui-engineer?team=SFTWR) |
+| 2026-12-12 | JPMorgan Chase | Sr Lead Software Engineer- Back-end Engineer - Chase UK | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210715495) |
+| 2026-12-12 | JPMorgan Chase | Lead Software Engineer - Java, Observability, AI | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210747641) |
+| 2026-12-12 | JPMorgan Chase | Lead Software Engineer- Architect (Java) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811556) |
+| 2026-12-12 | JPMorgan Chase | Software Engineer III - Java | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811898) |
+| 2026-12-12 | Cisco | ASIC Design verification Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034217) |
+| 2026-12-12 | Amazon | System Development Engineer, Salesforce & AWS Developer, Amazon Shipping | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://www.amazon.jobs/en/jobs/10627482/system-development-engineer-salesforce-aws-developer-amazon-shipping) |

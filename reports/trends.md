@@ -10,22 +10,22 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 |---|---|---|
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
-| 2026-12-07 | 1096 | 318 |
+| 2026-12-07 | 1114 | 324 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Unilever | 339 | 0 | 338 | 5 |
-| Amazon | 295 | 66 | 1960 | 3 |
-| Oracle | 183 | 91 | 496 | 2 |
-| JPMorgan Chase | 177 | 93 | 222 | 4 |
-| Cisco | 89 | 75 | 370 | 1.0 |
-| Chevron | 79 | 16 | 114 | 7 |
-| Expedia Group | 71 | 5 | 163 | 2.0 |
+| Unilever | 340 | 0 | 330 | 5 |
+| Amazon | 297 | 67 | 1951 | 3 |
+| JPMorgan Chase | 185 | 97 | 224 | 4.5 |
+| Oracle | 184 | 91 | 489 | 2 |
+| Cisco | 90 | 76 | 369 | 1 |
+| Chevron | 79 | 16 | 113 | 7 |
+| Expedia Group | 74 | 5 | 163 | 3 |
 | Intuit | 69 | 3 | 609 | 1.5 |
 | PepsiCo | 68 | 8 | 199 | 5 |
-| American Express | 64 | 13 | 57 | 3 |
+| American Express | 65 | 13 | 59 | 3.5 |
 | Mastercard | 54 | 28 | 107 | 6 |
 | Adobe | 41 | 8 | 60 | 3.0 |
 | PhonePe | 31 | 6 | 180 | 1.5 |
@@ -39,8 +39,8 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Stripe | 8 | 1 | 670 | - |
 | Bain | 7 | 3 | 104 | - |
 | Myntra | 7 | 1 | 57 | 1 |
+| Atlassian | 5 | 1 | 173 | 8 |
 | Meesho | 5 | 1 | 62 | - |
-| Atlassian | 4 | 1 | 172 | 8 |
 | Snowflake | 4 | 1 | 348 | - |
 | Airbnb | 3 | 0 | 138 | 3.0 |
 | Angel One | 3 | 1 | 5 | - |
@@ -55,11 +55,11 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 442 |
-| hyderabad | 133 |
-| gurugram | 75 |
+| bengaluru | 448 |
+| hyderabad | 134 |
+| gurugram | 76 |
 | india (city not given) | 65 |
-| mumbai | 46 |
+| mumbai | 51 |
 | pune | 21 |
 | chennai | 8 |
 | delhi | 6 |

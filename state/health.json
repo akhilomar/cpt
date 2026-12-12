@@ -28,7 +28,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 1960,
+    "last_job_count": 1951,
     "last_success": "2026-12-12"
   },
   "American Express": {
@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 57,
+    "last_job_count": 59,
     "last_success": "2026-12-12"
   },
   "Angel One": {
@@ -60,7 +60,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 201,
+    "last_job_count": 202,
     "last_success": "2026-12-12"
   },
   "BCG": {
@@ -98,7 +98,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 125,
+    "last_job_count": 124,
     "last_success": "2026-12-12"
   },
   "Cisco": {
@@ -106,7 +106,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 370,
+    "last_job_count": 369,
     "last_success": "2026-12-12"
   },
   "Databricks": {
@@ -138,7 +138,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 174,
+    "last_job_count": 175,
     "last_success": "2026-12-12"
   },
   "Goldman Sachs": {
@@ -159,11 +159,11 @@
   },
   "JPMorgan Chase": {
     "alerted": null,
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
-    "last_error": "invalid JSON https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
-    "last_job_count": 222,
-    "last_success": "2026-12-11"
+    "last_error": null,
+    "last_job_count": 224,
+    "last_success": "2026-12-12"
   },
   "MSCI": {
     "alerted": null,
@@ -202,7 +202,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 496,
+    "last_job_count": 489,
     "last_success": "2026-12-12"
   },
   "PayU": {
@@ -262,7 +262,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 410,
+    "last_job_count": 411,
     "last_success": "2026-12-12"
   },
   "Stripe": {
@@ -270,7 +270,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 733,
+    "last_job_count": 734,
     "last_success": "2026-12-12"
   },
   "Synechron": {
@@ -292,7 +292,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-12",
     "last_error": null,
-    "last_job_count": 346,
+    "last_job_count": 338,
     "last_success": "2026-12-12"
   },
   "VMware (Broadcom)": {
