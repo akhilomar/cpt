@@ -446,3 +446,5 @@
 | 2026-12-13 | Cisco | Software Engineer | Chennai, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2029906) |
 | 2026-12-13 | Amazon | Software Development Engineer, Time & Pay Innovation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation) |
 | 2026-12-13 | Amazon | Software Development Engineer, Time & Pay Innovation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation) |
+| 2026-12-13 | Amazon | Sr Software Engineer, Amazon Now | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627524/sr-software-engineer-amazon-now) |
+| 2026-12-13 | Amazon | Software Development Engineer II, Timehub Experience | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience) |

@@ -10635,6 +10635,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10588355/reliability-maintenance-engineer-rme"
       },
       "amazon:10588429": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -11441,6 +11442,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10594320/channel-team-lead-amzl-amzl"
       },
       "amazon:10594348": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14102,6 +14104,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10608493/sr-product-manager-tech-buyer-abuse"
       },
       "amazon:10608525": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16294,6 +16297,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10616268/manager-i-operations-noc-vigil"
       },
       "amazon:10616269": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16301,6 +16305,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10616269/manager-i-operations-noc-vigil"
       },
       "amazon:10616271": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -19240,6 +19245,14 @@
         "title": "Software Development Engineer, Time & Pay Innovation",
         "url": "https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation"
       },
+      "amazon:10627464": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-13T22:47+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Software Development Engineer II, Timehub Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience"
+      },
       "amazon:10627482": {
         "decision": "near_miss",
         "first_seen": "2026-12-12T16:49+00:00",
@@ -19247,6 +19260,22 @@
         "rule": "fuzzy",
         "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping",
         "url": "https://www.amazon.jobs/en/jobs/10627482/system-development-engineer-salesforce-aws-developer-amazon-shipping"
+      },
+      "amazon:10627519": {
+        "decision": "reject",
+        "first_seen": "2026-12-13T22:47+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "ICQA Research Analyst, ICQA",
+        "url": "https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa"
+      },
+      "amazon:10627524": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-13T22:47+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Sr Software Engineer, Amazon Now",
+        "url": "https://www.amazon.jobs/en/jobs/10627524/sr-software-engineer-amazon-now"
       },
       "amazon:3104755": {
         "decision": "baseline",
@@ -19725,6 +19754,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015390"
       },
       "oraclecloud:26015439": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Gurugram, HR, India",
@@ -19790,6 +19820,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016041"
       },
       "oraclecloud:26016044": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-05T14:14+00:00",
         "rule": "none",
@@ -19797,6 +19828,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016044"
       },
       "oraclecloud:26016064": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -19877,6 +19909,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016455"
       },
       "oraclecloud:26016514": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Gurugram, HR, India",
@@ -19901,6 +19934,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016584"
       },
       "oraclecloud:26016600": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "Gurugram, HR, India",
@@ -19989,6 +20023,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016675"
       },
       "oraclecloud:26016676": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20297,7 +20332,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017158"
       },
       "oraclecloud:26017162": {
-        "closed": "2026-12-11",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20448,6 +20482,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017297"
       },
       "oraclecloud:26017299": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20510,7 +20545,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017339"
       },
       "oraclecloud:26017342": {
-        "closed": "2026-12-10",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20566,7 +20600,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017417"
       },
       "oraclecloud:26017421": {
-        "closed": "2026-12-11",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20622,7 +20655,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017436"
       },
       "oraclecloud:26017437": {
-        "closed": "2026-12-12",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -22942,6 +22974,7 @@
         "url": "https://careers-americas.icims.com/jobs/26989/senior-solutions-engineer-%7c-dx/job"
       },
       "atlassian:27022": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -37954,6 +37987,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-112348"
       },
       "phenom:R-112358": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -48246,6 +48280,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805139"
       },
       "oraclecloud:210805374": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -48306,6 +48341,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806206"
       },
       "oraclecloud:210806214": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -48473,6 +48509,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807361"
       },
       "oraclecloud:210807410": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "fuzzy",
@@ -49457,6 +49494,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811885"
       },
       "oraclecloud:210811898": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-12T16:49+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -49473,6 +49511,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811901"
       },
       "oraclecloud:210811905": {
+        "closed": "2026-12-13",
         "decision": "accept",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -49656,6 +49695,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812490"
       },
       "oraclecloud:210812500": {
+        "closed": "2026-12-13",
         "decision": "accept",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -49926,6 +49966,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175"
       },
       "oraclecloud:210813181": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -50797,6 +50838,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-287851"
       },
       "phenom:R-287852": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Pune, India, 411006",
@@ -51170,6 +51212,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-292034"
       },
       "phenom:R-292040": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -51787,6 +51830,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-296154"
       },
       "phenom:R-296332": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "Gurgaon, India, 122002",
@@ -52374,6 +52418,7 @@
         "url": "https://jobs.myntra.com/jobs/2228075394"
       },
       "spire2grow:2347170516": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
         "location": "Bangalore, Karnataka, India",
@@ -53027,6 +53072,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340312"
       },
       "oraclecloud:340330": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -53205,6 +53251,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344194"
       },
       "oraclecloud:344213": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -54198,6 +54245,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348498"
       },
       "oraclecloud:348582": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "India",
@@ -54725,6 +54773,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350091"
       },
       "oraclecloud:350100": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -55010,6 +55059,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350941"
       },
       "oraclecloud:350976": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -55872,6 +55922,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351786"
       },
       "oraclecloud:351792": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -57485,6 +57536,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353130"
       },
       "oraclecloud:353133": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -57633,6 +57685,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353443"
       },
       "oraclecloud:353445": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -57674,6 +57727,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353518"
       },
       "oraclecloud:353522": {
+        "closed": "2026-12-13",
         "decision": "near_miss",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "India",
@@ -57682,6 +57736,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353522"
       },
       "oraclecloud:353523": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-13T06:50+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -57712,6 +57767,14 @@
         "rule": "fuzzy",
         "title": "Senior Application Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353642"
+      },
+      "oraclecloud:353645": {
+        "decision": "reject",
+        "first_seen": "2026-12-13T22:47+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Contracts Administrator 2-Fin",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353645"
       },
       "oraclecloud:353654": {
         "decision": "near_miss",
@@ -59138,6 +59201,7 @@
         "url": "https://pepsico.jibeapply.com/jobs/452929"
       },
       "jibe:454677": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Hyderabad, India",
@@ -60500,6 +60564,7 @@
         "url": "https://pepsico.jibeapply.com/jobs/483560"
       },
       "jibe:483590": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -64127,6 +64192,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8382771?gh_jid=8382771"
       },
       "greenhouse:8382786": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "India; India - Remote",
@@ -70530,6 +70596,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8203649"
       },
       "greenhouse:8203653": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Bengaluru; India Locations",
@@ -71681,6 +71748,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8284962"
       },
       "greenhouse:8284965": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -74887,6 +74955,7 @@
         "url": "https://careers.unilever.com/en/job/belen/practicante-bodega-materia-prima/34155/103399597968"
       },
       "sitemap:https://careers.unilever.com/en/job/bengaluru/assistant-area-sales-and-customer-manager/34155/104126442880": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "exclude",
@@ -74949,6 +75018,7 @@
         "url": "https://careers.unilever.com/en/job/bengaluru/it-services-procurement-manager/34155/103761464512"
       },
       "sitemap:https://careers.unilever.com/en/job/bengaluru/payroll-specialist/34155/99338063488": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "none",
@@ -75579,6 +75649,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-ph-finance-operations-treasury-assistant-manager/34155/102940534816"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-area-major-accounts-manager-greater-manila-area/34155/103986174960": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -75594,6 +75665,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-area-major-accounts-manager-mindanao/34155/103798719872"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-area-major-accounts-manager-north-and-central-luzon/34155/103986174912": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -75601,6 +75673,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-area-major-accounts-manager-north-and-central-luzon/34155/103986174912"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-area-major-accounts-manager-south-tagalog-and-south-luzon/34155/103986174848": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -75632,6 +75705,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-channel-distributor-assistant-manager-island/34155/104371906912"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-channel-distributor-executive-carage/34155/103986174928": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -75647,6 +75721,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-channel-distributor-executive-drug-ecomm-dt/34155/103863513952"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-channel-distributor-executive-leyte-samar/34155/103986174800": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -75654,6 +75729,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-channel-distributor-executive-leyte-samar/34155/103986174800"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-channel-distributor-manager-cdo/34155/103986174880": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -75796,6 +75872,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-major-account-executive-south-luzon/34155/103871668160"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-major-account-executive-south-luzon/34155/103981386048": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-11-30T08:00+00:00",
         "rule": "none",
@@ -76036,6 +76113,7 @@
         "url": "https://careers.unilever.com/en/job/colombo/commercial-finance-manager-foods-sri-lanka/34155/103813381504"
       },
       "sitemap:https://careers.unilever.com/en/job/colombo/finance-controller-foods-sri-lanka/34155/103810350032": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -76582,6 +76660,7 @@
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/foods-vietnam-dt-and-rtm-lead/34155/102414377280"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/foods-vietnam-hr-generalist/34155/103960511776": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-02T08:14+00:00",
         "rule": "none",
@@ -77307,6 +77386,7 @@
         "url": "https://careers.unilever.com/en/job/jonesboro/machine-operator/34155/101379502736"
       },
       "sitemap:https://careers.unilever.com/en/job/karachi/key-account-manager-super-marts/34155/103855295984": {
+        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -77571,6 +77651,7 @@
         "url": "https://careers.unilever.com/en/job/lahore/area-manager-gujranwala-ufs/34155/104300106144"
       },
       "sitemap:https://careers.unilever.com/en/job/lahore/senior-key-account-manager-al-fatah/34155/103559677984": {
+        "closed": "2026-12-13",
         "decision": "reject",
         "first_seen": "2026-12-12T16:49+00:00",
         "location": "",

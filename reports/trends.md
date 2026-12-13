@@ -10,41 +10,41 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 |---|---|---|
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
-| 2026-12-07 | 1127 | 331 |
+| 2026-12-07 | 1131 | 333 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Unilever | 340 | 0 | 327 | 4.5 |
-| Amazon | 300 | 69 | 1953 | 3.0 |
-| JPMorgan Chase | 185 | 97 | 224 | 4.5 |
-| Oracle | 185 | 91 | 486 | 2 |
+| Unilever | 340 | 0 | 314 | 6 |
+| Amazon | 303 | 71 | 1951 | 3.0 |
+| Oracle | 186 | 91 | 477 | 2.0 |
+| JPMorgan Chase | 185 | 97 | 217 | 5.0 |
 | Cisco | 95 | 81 | 374 | 1 |
 | Chevron | 79 | 16 | 110 | 7.5 |
 | Expedia Group | 76 | 5 | 165 | 3 |
 | Intuit | 71 | 3 | 611 | 1.5 |
-| PepsiCo | 68 | 8 | 199 | 5 |
-| American Express | 65 | 13 | 58 | 3.5 |
-| Mastercard | 54 | 28 | 105 | 6 |
+| PepsiCo | 68 | 8 | 197 | 5.5 |
+| American Express | 65 | 13 | 55 | 3.5 |
+| Mastercard | 54 | 28 | 102 | 6 |
 | Adobe | 41 | 8 | 59 | 3 |
 | PhonePe | 31 | 6 | 180 | 1.5 |
 | Goldman Sachs | 27 | 4 | 140 | 5 |
 | BCG | 26 | 4 | 122 | 6 |
-| Eli Lilly | 20 | 10 | 25 | 5.5 |
+| Eli Lilly | 20 | 10 | 24 | 5.5 |
 | Razorpay | 16 | 0 | 19 | 1.0 |
 | Apple | 14 | 8 | 196 | - |
 | PayU | 12 | 3 | 147 | 1.5 |
 | Databricks | 8 | 7 | 757 | - |
-| Stripe | 8 | 1 | 668 | - |
+| Stripe | 8 | 1 | 666 | 1 |
 | Bain | 7 | 3 | 104 | - |
-| Myntra | 7 | 1 | 56 | 1 |
-| Atlassian | 5 | 1 | 173 | 8 |
+| Myntra | 7 | 1 | 55 | 1 |
+| Atlassian | 5 | 1 | 172 | 8 |
 | Meesho | 5 | 1 | 62 | - |
 | Snowflake | 4 | 1 | 348 | - |
 | Airbnb | 3 | 0 | 138 | 3.0 |
 | Angel One | 3 | 1 | 5 | - |
-| Rubrik | 3 | 1 | 213 | - |
+| Rubrik | 3 | 1 | 212 | 1 |
 | CRED | 2 | 0 | 6 | 2.5 |
 | 6sense | 1 | 0 | 33 | - |
 | Druva | 1 | 1 | 16 | - |
@@ -55,8 +55,8 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 453 |
-| hyderabad | 136 |
+| bengaluru | 456 |
+| hyderabad | 137 |
 | gurugram | 76 |
 | india (city not given) | 65 |
 | mumbai | 51 |
