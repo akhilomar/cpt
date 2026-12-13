@@ -439,3 +439,10 @@
 | 2026-12-12 | JPMorgan Chase | Software Engineer III - Java | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811898) |
 | 2026-12-12 | Cisco | ASIC Design verification Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034217) |
 | 2026-12-12 | Amazon | System Development Engineer, Salesforce & AWS Developer, Amazon Shipping | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://www.amazon.jobs/en/jobs/10627482/system-development-engineer-salesforce-aws-developer-amazon-shipping) |
+| 2026-12-13 | Cisco | Test Engineer | Chennai, India | fuzzy | 77 | [link](https://careers.cisco.com/global/en/job/2028796) |
+| 2026-12-13 | Cisco | Cloud Engineer | Bangalore, India | fuzzy | 100 | [link](https://careers.cisco.com/global/en/job/2029894) |
+| 2026-12-13 | Cisco | Software Engineer - 5 to 8 years - Wi-Fi - C/C++ or Python | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2030309) |
+| 2026-12-13 | Cisco | Engineering Product Manager | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2027712) |
+| 2026-12-13 | Cisco | Software Engineer | Chennai, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2029906) |
+| 2026-12-13 | Amazon | Software Development Engineer, Time & Pay Innovation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation) |
+| 2026-12-13 | Amazon | Software Development Engineer, Time & Pay Innovation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation) |
