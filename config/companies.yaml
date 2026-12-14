@@ -28,6 +28,12 @@ companies:
     selectors: {url_pattern: /job/}   # job pages carry JSON-LD with title, location, date
     front_end: https://careers.chevron.com/search-jobs
 
+  - name: Barclays
+    provider: sitemap   # real hiring system: workday https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays (429)
+    careers_url: https://search.jobs.barclays
+    selectors: {url_pattern: /job/}   # sitemap lists every job (501 of 501, 2026-12-14); pages carry JSON-LD
+    front_end: https://search.jobs.barclays/search-jobs
+
   - name: Mastercard
     provider: phenom   # real hiring system: workday https://mastercard.wd1.myworkdayjobs.com/CorporateCareers (429)
     careers_url: https://careers.mastercard.com
@@ -142,7 +148,6 @@ companies:
   # (2026-12-06) and from GitHub's runners (3 runs, 2026-12-06/07), even at one request every 2 s.
   # Use each site's own job alert instead. Re-enable one (enabled: true) to try again.
   - {name: Shell, careers_url: https://shell.wd3.myworkdayjobs.com/ShellCareers, enabled: false}
-  - {name: Barclays, careers_url: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays, enabled: false}
   - {name: Synechron, careers_url: https://synechron.wd1.myworkdayjobs.com/SynechronCareers, enabled: false}
   - {name: Samsung Research, careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers, enabled: false}
   - {name: bp, careers_url: https://bpinternational.wd3.myworkdayjobs.com/bpCareers, enabled: false}
