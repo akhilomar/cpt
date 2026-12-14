@@ -20,6 +20,8 @@ def main(argv=None) -> int:
     run.add_argument("--company")
     sub.add_parser("notify-test", help="send one test push to NTFY_TOPIC")
     sub.add_parser("trends", help="write reports/trends.md from state/seen.json")
+    mail = sub.add_parser("mail", help="push matching jobs from Gmail job-alert emails")
+    mail.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(errors="replace")  # Windows consoles cannot print every job title
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s", stream=sys.stdout)
@@ -46,6 +48,9 @@ def main(argv=None) -> int:
             from .trends import write
             write()
             return 0
+        if args.cmd == "mail":
+            from .mail import run as mail_run
+            return mail_run(dry_run=args.dry_run)
         if args.cmd == "notify-test":
             from .notify import notify_test
             return 0 if notify_test() else 1

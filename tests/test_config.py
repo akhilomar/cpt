@@ -80,3 +80,20 @@ def test_provider_required_for_official_career_sites(tmp_path):
 
 def test_search_country_loaded():
     assert load_roles("config/roles.yaml").search_country == "India"
+
+
+def test_profile_limits_companies_and_replaces_roles(tmp_path):
+    companies = write(tmp_path, "companies: [{name: A, provider: workday, careers_url: https://a.wd1.myworkdayjobs.com/x},"
+                                " {name: B, provider: workday, careers_url: https://b.wd1.myworkdayjobs.com/x}]")
+    roles = write(tmp_path, open("config/roles.yaml", encoding="utf-8").read(), name="roles.yaml")
+    write(tmp_path, "companies: [a]\nroles: [data analyst]\n", name="profile.yaml")
+    assert [c.enabled for c in load_companies(companies, providers=ALL)] == [True, False]
+    r = load_roles(roles)
+    assert r.synonyms == ["data analyst"] and "data analyst" not in r.exclude and "intern" in r.exclude
+
+
+def test_profile_unknown_company_fails(tmp_path):
+    companies = write(tmp_path, "companies: [{name: A, enabled: false}]")
+    write(tmp_path, "companies: [Nope]\n", name="profile.yaml")
+    with pytest.raises(ConfigError, match="nope"):
+        load_companies(companies, providers=ALL)

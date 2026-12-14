@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from pathlib import Path
 
 import yaml
 
@@ -53,8 +54,22 @@ def _int(path, key, value, lo, hi):
     return value
 
 
+def load_profile(config_path) -> dict:
+    """config/profile.yaml, made by the setup page (web/): optional 'companies' and 'roles' lists."""
+    path = Path(config_path).with_name("profile.yaml")
+    if not path.exists():
+        return {}
+    raw = _load(path)
+    return {k: _strings(path, k, raw[k]) for k in ("companies", "roles") if raw.get(k)}
+
+
 def load_roles(path="config/roles.yaml") -> Roles:
     raw = _load(path)
+    if roles := load_profile(path).get("roles"):  # the user's roles replace the synonyms
+        raw["synonyms"] = roles
+        # an exclude phrase inside a chosen role ("data analyst") would reject that role
+        raw["exclude"] = [e for e in raw.get("exclude", [])
+                          if not any(f" {e.lower()} " in f" {r.lower()} " for r in roles)]
     missing = [k for k in (*LIST_KEYS, "abbreviations", "fuzzy", "generic_min_keywords",
                            "exclude_override_min_keywords") if k not in raw]
     if missing:
@@ -129,6 +144,13 @@ def load_companies(path="config/companies.yaml", providers=None) -> list[Company
                 raise ConfigError(f"{where}: sitemap needs 'selectors.url_pattern'")
         out.append(Company(name=name, provider=provider, careers_url=e.get("careers_url"),
                            front_end=e.get("front_end"), enabled=enabled, selectors=selectors))
+    if wanted := load_profile(path).get("companies"):  # watch only the user's companies
+        unknown = {w.casefold() for w in wanted} - {c.name.casefold() for c in out}
+        if unknown:
+            raise ConfigError(f"profile.yaml: unknown companies {', '.join(sorted(unknown))}")
+        keep = {w.casefold() for w in wanted}
+        for c in out:
+            c.enabled = c.enabled and c.name.casefold() in keep
     return out
 
 

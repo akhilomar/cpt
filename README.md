@@ -6,6 +6,12 @@ before they reach LinkedIn. Design: [docs/designs/career-page-watcher.md](docs/d
 
 ## Setup
 
+The easy way: open the setup page (`web/`, published by the `setup-page` workflow to
+`https://<user>.github.io/cpt/`; or run `npm install && npm run dev` in `web/`). It walks through the
+ntfy app, picking companies and roles, and forking this repo. Your choices land in
+`config/profile.yaml` (`companies:` to watch only those, `roles:` to replace the synonyms in
+`roles.yaml`). Delete that file to watch everything again. The manual way:
+
 1. Pick an ntfy topic of at least 20 random characters. Anyone who knows it can read your pushes.
 2. Install the ntfy app on your phone and subscribe to that topic on `ntfy.sh`.
 3. In the repo: Settings > Secrets and variables > Actions > New secret `NTFY_TOPIC`.
@@ -33,6 +39,14 @@ Workday, Jibe). Official career sites need it (`phenom`, `sitemap`, `jsonld`, `p
 Not sure which provider? Actions > watch > Run workflow, command `check-company`, arg = the
 careers page URL. The log shows the hiring system it found, the entry to paste, the job count and
 the first titles. Raw responses are attached to the run as an artifact.
+
+## Job-alert emails (companies the watcher can't fetch)
+
+For sites that block the watcher (the disabled Workday companies), subscribe to their job alerts
+with your Gmail. Use a Gmail filter to put those emails under the label `job-alerts`. Then add
+the secrets `GMAIL_USER` and `GMAIL_APP_PASSWORD` (a Google app password, not your real
+password). Each run, `python -m watcher mail` reads the unread emails under that label, pushes
+the job titles that match your roles, and marks the email read. Without the secrets, it skips.
 
 ## Tuning matches
 
