@@ -25,6 +25,9 @@ export default function Setup({ companies, defaultRoles }) {
     + (picked.size < companies.length ? `companies: ${list([...picked])}\n` : "")
     + `roles: ${list([...roles])}\n`;
   const ready = topicOk && picked.size > 0 && roles.size > 0 && user.trim();
+  const link = (href, text) => ready
+    ? <a className="btn primary" href={href} target="_blank" rel="noreferrer">{text}</a>
+    : <span className="btn" aria-disabled="true" style={{ opacity: 0.5, cursor: "not-allowed" }}>{text}</span>;
   const mine = `https://github.com/${user.trim()}/${REPO_NAME}`;
 
   async function sendTest() {
@@ -111,37 +114,43 @@ export default function Setup({ companies, defaultRoles }) {
 
       <section>
         <h2>4. Turn it on in GitHub</h2>
-        <p className="hint">You need a free GitHub account. Each link opens the right GitHub page; do them in order.</p>
+        <p className="hint">
+          The watcher runs on GitHub for free, in your own copy of this project. You need a free{" "}
+          <a href="https://github.com/signup" target="_blank" rel="noreferrer">GitHub account</a>. Sign in, type your
+          username below, then press the 5 buttons in order. Each one opens the right GitHub page in a new tab.
+        </p>
         <input type="text" placeholder="Your GitHub username" value={user} onChange={(e) => setUser(e.target.value)} />
-        {!ready && <p className="err">Finish steps 1 to 3 and enter your username to get your links.</p>}
-        {ready && (
-          <ol>
-            <li>
-              <a className="btn primary" href={`https://github.com/${REPO}/fork`} target="_blank" rel="noreferrer">Copy the project</a>{" "}
-              then press <b>Create fork</b>.
-            </li>
-            <li>
-              <a className="btn primary" href={`${mine}/settings/secrets/actions/new`} target="_blank" rel="noreferrer">Save your channel</a>{" "}
-              Name: <code>NTFY_TOPIC</code> <button onClick={() => navigator.clipboard.writeText("NTFY_TOPIC")}>Copy</button>{" "}
-              Secret: <code>{topic}</code> <button onClick={() => navigator.clipboard.writeText(topic)}>Copy</button>,
-              then <b>Add secret</b>. Kept secret by GitHub, never in the code.
-            </li>
-            <li>
-              <a className="btn primary" href={`${mine}/new/main?filename=config/profile.yaml&value=${encodeURIComponent(profile)}`}
-                target="_blank" rel="noreferrer">Save your choices</a>{" "}
-              The file is filled in for you; press <b>Commit changes</b>.
-            </li>
-            <li>
-              <a className="btn primary" href={`${mine}/actions`} target="_blank" rel="noreferrer">Switch on the schedule</a>{" "}
-              press <b>I understand my workflows, go ahead and enable them</b>.
-            </li>
-            <li>
-              <a className="btn primary" href={`${mine}/actions/workflows/watch.yml`} target="_blank" rel="noreferrer">Run it once</a>{" "}
-              press <b>Run workflow</b>. The first check of a company only learns its current jobs, so pushes start
-              with jobs posted after that.
-            </li>
-          </ol>
-        )}
+        {!ready && <p className="err">Finish steps 1 to 3 and enter your username to switch on the buttons.</p>}
+        <ol>
+          <li>
+            <b>Make your own copy.</b> {link(`https://github.com/${REPO}/fork`, "Copy the project")}{" "}
+            On the page that opens, press <b>Create fork</b>. This creates github.com/{user.trim() || "you"}/{REPO_NAME}.
+          </li>
+          <li>
+            <b>Tell it where to send alerts.</b> {link(`${mine}/settings/secrets/actions/new`, "Save your channel")}{" "}
+            Fill in Name: <code>NTFY_TOPIC</code> <button onClick={() => navigator.clipboard.writeText("NTFY_TOPIC")}>Copy</button>{" "}
+            and Secret: <code>{topic || "your channel"}</code>{" "}
+            <button onClick={() => navigator.clipboard.writeText(topic)} disabled={!topic}>Copy</button>,
+            then press <b>Add secret</b>. GitHub keeps it hidden; it is never in the code.
+          </li>
+          <li>
+            <b>Save your companies and roles.</b>{" "}
+            {link(`${mine}/new/main?filename=config/profile.yaml&value=${encodeURIComponent(profile)}`, "Save your choices")}{" "}
+            A file is already filled in from steps 2 and 3. Scroll down and press <b>Commit changes</b> (twice, if GitHub asks again).
+          </li>
+          <li>
+            <b>Allow it to run by itself.</b> {link(`${mine}/actions`, "Switch on the schedule")}{" "}
+            GitHub pauses automatic runs in copies. Press <b>I understand my workflows, go ahead and enable them</b>.
+          </li>
+          <li>
+            <b>Test it.</b> {link(`${mine}/actions/workflows/watch.yml`, "Run it once")}{" "}
+            Press <b>Run workflow</b>, then the green <b>Run workflow</b> button. After that it checks every 30 minutes.
+            The first check of a company only learns its current jobs, so alerts start with jobs posted after that.
+          </li>
+        </ol>
+        <p className="hint">
+          Done. Leave the ntfy app installed and subscribed to your channel; nothing else needs to stay open.
+        </p>
       </section>
     </main>
   );
