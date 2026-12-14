@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-13 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-14 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -11,83 +11,84 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
+| 2026-12-14 | 105 | 44 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Unilever | 340 | 0 | 314 | 6 |
-| Amazon | 303 | 71 | 1951 | 3.0 |
-| Oracle | 186 | 91 | 477 | 2.0 |
-| JPMorgan Chase | 185 | 97 | 217 | 5.0 |
-| Cisco | 95 | 81 | 374 | 1 |
-| Chevron | 79 | 16 | 110 | 7.5 |
-| Expedia Group | 76 | 5 | 165 | 3 |
+| Unilever | 345 | 0 | 303 | 6 |
+| Amazon | 329 | 82 | 1953 | 3.0 |
+| Oracle | 192 | 96 | 474 | 2 |
+| JPMorgan Chase | 191 | 102 | 215 | 5.0 |
+| Cisco | 107 | 92 | 382 | 1 |
+| Chevron | 83 | 18 | 117 | 7.0 |
+| PepsiCo | 78 | 9 | 205 | 5.5 |
+| Expedia Group | 76 | 5 | 159 | 3.0 |
+| American Express | 75 | 16 | 65 | 4 |
 | Intuit | 71 | 3 | 611 | 1.5 |
-| PepsiCo | 68 | 8 | 197 | 5.5 |
-| American Express | 65 | 13 | 55 | 3.5 |
-| Mastercard | 54 | 28 | 102 | 6 |
-| Adobe | 41 | 8 | 59 | 3 |
-| PhonePe | 31 | 6 | 180 | 1.5 |
-| Goldman Sachs | 27 | 4 | 140 | 5 |
-| BCG | 26 | 4 | 122 | 6 |
-| Eli Lilly | 20 | 10 | 24 | 5.5 |
-| Razorpay | 16 | 0 | 19 | 1.0 |
-| Apple | 14 | 8 | 196 | - |
-| PayU | 12 | 3 | 147 | 1.5 |
-| Databricks | 8 | 7 | 757 | - |
-| Stripe | 8 | 1 | 666 | 1 |
+| Mastercard | 55 | 28 | 101 | 6 |
+| Adobe | 42 | 8 | 60 | 3 |
+| Goldman Sachs | 34 | 4 | 144 | 5.0 |
+| PhonePe | 34 | 7 | 182 | 2 |
+| BCG | 28 | 5 | 122 | 7.5 |
+| Eli Lilly | 20 | 10 | 25 | 5.5 |
+| Razorpay | 17 | 1 | 20 | 1.0 |
+| Apple | 16 | 8 | 195 | 7 |
+| PayU | 15 | 5 | 147 | 1.5 |
+| Stripe | 9 | 1 | 666 | 4.0 |
+| Databricks | 8 | 7 | 753 | - |
 | Bain | 7 | 3 | 104 | - |
-| Myntra | 7 | 1 | 55 | 1 |
-| Atlassian | 5 | 1 | 172 | 8 |
-| Meesho | 5 | 1 | 62 | - |
-| Snowflake | 4 | 1 | 348 | - |
-| Airbnb | 3 | 0 | 138 | 3.0 |
+| Myntra | 7 | 1 | 54 | 1 |
+| Atlassian | 6 | 2 | 175 | 8 |
+| Meesho | 6 | 1 | 63 | - |
+| CRED | 4 | 0 | 8 | 2.5 |
+| Snowflake | 4 | 1 | 345 | - |
+| Airbnb | 3 | 0 | 135 | 4 |
 | Angel One | 3 | 1 | 5 | - |
-| Rubrik | 3 | 1 | 212 | 1 |
-| CRED | 2 | 0 | 6 | 2.5 |
+| Rubrik | 3 | 1 | 209 | 1 |
+| Druva | 2 | 1 | 17 | - |
 | 6sense | 1 | 0 | 33 | - |
-| Druva | 1 | 1 | 16 | - |
-| MSCI | 1 | 0 | 22 | - |
+| MSCI | 1 | 0 | 21 | - |
 | Thoughtworks | 1 | 1 | 23 | 4 |
 
 ## Cities, new jobs in 90 days
 
 | city | jobs |
 |---|---|
-| bengaluru | 456 |
-| hyderabad | 137 |
-| gurugram | 76 |
-| india (city not given) | 65 |
-| mumbai | 51 |
-| pune | 21 |
-| chennai | 10 |
+| bengaluru | 511 |
+| hyderabad | 155 |
+| gurugram | 87 |
+| india (city not given) | 70 |
+| mumbai | 52 |
+| pune | 25 |
+| chennai | 11 |
 | delhi | 6 |
-| noida | 2 |
+| noida | 4 |
+| kolkata | 2 |
 | remote india | 2 |
-| kolkata | 1 |
 
 ## Data-role titles, 90 days
 
 | title | times |
 |---|---|
-| Software Engineer | 19 |
-| Senior Platform Software Engineer | 19 |
+| Software Engineer | 20 |
+| Senior Platform Software Engineer | 20 |
 | Senior Core Infrastructure Engineer | 11 |
-| Senior Application Software Engineer | 7 |
+| Senior Application Software Engineer | 8 |
+| Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
 | Senior Software Engineer | 6 |
 | Lead Software Engineer | 5 |
 | Cloud Engineer | 4 |
 | Principal Application Software Engineer | 4 |
+| Infrastructure Engineer II | 3 |
+| Data Engineer | 3 |
 | Software Engineer / Java/Golang/Python / 2 to 4 years / Bangalore | 3 |
+| ASIC Engineering Technical Leader | 3 |
 | Senior Solutions Engineer | 3 |
+| Core Infrastructure Engineer 2 | 3 |
 | Senior Data Systems Software Engineer | 3 |
 | Application Software Engineer 2 | 3 |
 | Senior Technical Support Engineer | 2 |
 | Software Development Engineer 3 | 2 |
 | Software Development Engineer II | 2 |
-| Software Development Engineer | 2 |
-| Software Development Engineer II, EU INTech PGX | 2 |
-| Software Development Engineer, Time & Pay Innovation | 2 |
-| Senior Software Engineer I | 2 |
-| Associate-Tech Ops Engineering | 2 |
