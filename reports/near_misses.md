@@ -545,3 +545,44 @@
 | 2026-12-15 | Apple | ML System Software Engineer | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699728-0321/ml-system-software-engineer?team=OPMFG) |
 | 2026-12-15 | Apple | Java Full Stack Developer - AiDP | Hyderabad | fuzzy | 82 | [link](https://jobs.apple.com/en-in/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR) |
 | 2026-12-15 | Apple | AI Engineer (Platform Engineering) | Hyderabad | fuzzy | 92 | [link](https://jobs.apple.com/en-in/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR) |
+| 2026-12-15 | Barclays | Developer – EDP Analytics Portal | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/developer-edp-analytics-portal/13015/99760886064) |
+| 2026-12-15 | Barclays | Capital Engineer | Pune, India | fuzzy | 83 | [link](https://search.jobs.barclays/job/pune/capital-engineer/13015/98800931648) |
+| 2026-12-15 | Barclays | Avaloq Developer | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/avaloq-developer/13015/96347365584) |
+| 2026-12-15 | Barclays | Software Engineer | Bengaluru, India | fuzzy | 80 | [link](https://search.jobs.barclays/job/bengaluru/software-engineer/13015/93422731024) |
+| 2026-12-15 | Barclays | AVP - Java + AWS Engineer | Pune, India | fuzzy | 83 | [link](https://search.jobs.barclays/job/pune/avp-java-aws-engineer/13015/92613165696) |
+| 2026-12-15 | Barclays | Software Engineer | Bengaluru, India | fuzzy | 80 | [link](https://search.jobs.barclays/job/bengaluru/software-engineer/13015/91400069008) |
+| 2026-12-15 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104643984480) |
+| 2026-12-15 | Barclays | Software Engineer - JAVA | Chennai, India; Pune, Maharashtra, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/chennai/software-engineer-java/13015/104631701120) |
+| 2026-12-15 | Barclays | DevOps Engineer | Chennai, India; Pune, Maharashtra, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/chennai/devops-engineer/13015/104631700832) |
+| 2026-12-15 | Barclays | DevOps Engineer | Chennai, India; Pune, Maharashtra, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/chennai/devops-engineer/13015/104631700688) |
+| 2026-12-15 | Barclays | Engineering Tech Lead | Pune, India | fuzzy | 77 | [link](https://search.jobs.barclays/job/pune/engineering-tech-lead/13015/104348342528) |
+| 2026-12-15 | Barclays | Engineering Tech Lead | Pune, India | fuzzy | 77 | [link](https://search.jobs.barclays/job/pune/engineering-tech-lead/13015/104335172864) |
+| 2026-12-15 | Barclays | Release Train Engineer | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/release-train-engineer/13015/104041842400) |
+| 2026-12-15 | Barclays | Software Development Engineer in Test (SDET) | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-development-engineer-in-test-sdet/13015/103999983088) |
+| 2026-12-15 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103508348896) |
+| 2026-12-15 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103473668832) |
+| 2026-12-15 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103473668768) |
+| 2026-12-15 | Mastercard | Senior Software Engineer-2 | Vadodara, India, 390023 | fuzzy | 80 | [link](https://careers.mastercard.com/us/en/job/R-292981) |
+| 2026-12-15 | Mastercard | Software Engineer (Database Developer) | Pune, India, 411006 | fuzzy | 82 | [link](https://careers.mastercard.com/us/en/job/R-294983) |
+| 2026-12-15 | Mastercard | Wintel Senior Engineer | Pune, India, 411006 | fuzzy | 76 | [link](https://careers.mastercard.com/us/en/job/R-296406) |
+| 2026-12-15 | Unilever | process engineer |  | location-unknown | 76 | [link](https://careers.unilever.com/en/job/etobicoke-west-mall/process-engineer/34155/104638522848) |
+| 2026-12-15 | JPMorgan Chase | Lead Software Engineer - Java, Kafka, AWS, AI | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792004) |
+| 2026-12-15 | JPMorgan Chase | Infrastructure Engineer III- Storage & Automation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807833) |
+| 2026-12-15 | JPMorgan Chase | Infrastructure Engineer III- Network Connectivity Services - Implementation Engineer | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816589) |
+| 2026-12-15 | JPMorgan Chase | Infrastructure Engineer III | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816918) |
+| 2026-12-15 | Bain | Staff Software Engineer (f/m/d) | Mexico City, Americas / APAC / EMEA; New Delhi, Americas / APAC / EMEA; Warsaw, Americas / APAC / EMEA | fuzzy | 76 | [link](https://www.bain.com/careers/find-a-role/position/?jobid=109067) |
+| 2026-12-15 | Razorpay | Lead Software Development Engineer | Bengaluru; Payments | fuzzy | 76 | [link](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005) |
+| 2026-12-15 | Oracle | Platform Software Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353305) |
+| 2026-12-15 | Oracle | Senior Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353961) |
+| 2026-12-15 | Oracle | Senior Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353964) |
+| 2026-12-15 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354002) |
+| 2026-12-15 | Oracle | Senior Application Software Engineer | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353800) |
+| 2026-12-15 | Oracle | Manager, Core Infrastructure Engineering | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353059) |
+| 2026-12-15 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2025669) |
+| 2026-12-15 | Cisco | Security Engineer | Bangalore, India; Hyderabad, Telangāna, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2028059) |
+| 2026-12-15 | Cisco | Cloud Engineer | Bangalore, India; Hyderabad, Telangāna, India | fuzzy | 100 | [link](https://careers.cisco.com/global/en/job/2034686) |
+| 2026-12-15 | Amazon | Software Development Engineer III, ProfitSphere | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626056/software-development-engineer-iii-profitsphere) |
+| 2026-12-15 | Amazon | Software Development Engineer II, Amazon Business | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10624848/software-development-engineer-ii-amazon-business) |
+| 2026-12-15 | Amazon | Reliability & Maintenance Engineer, RME | Jaipur, Rajasthan, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10629369/reliability-maintenance-engineer-rme) |
+| 2026-12-15 | Amazon | Software Development Engineer, Prime Video - Linear Experience | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience) |
+| 2026-12-15 | Apple | Manufacturing Quality Engineer - Battery | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200698993-0321/manufacturing-quality-engineer-battery?team=OPMFG) |
