@@ -655,3 +655,19 @@
 | 2026-12-16 | Amazon | Support Engineer IV, AIT Tools – AI & Automation, SPTO Tools, Systems and Automation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10620764/support-engineer-iv-ait-tools-ai-automation-spto-tools-systems-and-automation) |
 | 2026-12-16 | Amazon | Software Dev Engineer II, UTR Tech | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630743/software-dev-engineer-ii-utr-tech) |
 | 2026-12-16 | Apple | Advanced Manufacturing Engineer - Product Operations | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200700076-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG) |
+| 2026-12-16 | Oracle | Core Infrastructure Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353999) |
+| 2026-12-16 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354009) |
+| 2026-12-16 | Oracle | Principal Core Infrastructure Engineer | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353790) |
+| 2026-12-16 | Oracle | Senior Systems Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353618) |
+| 2026-12-16 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353545) |
+| 2026-12-16 | Oracle | Support Engineer 1 | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353435) |
+| 2026-12-16 | Intuit | Staff Software Engineer, AI Incubation | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://jobs.intuit.com/job/bengaluru/staff-software-engineer-ai-incubation/27595/104688456528) |
+| 2026-12-16 | American Express | Senior Manager -Tech Ops Engineering | Bengaluru, KA, India | fuzzy | 76 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017861) |
+| 2026-12-16 | Amazon | Machine Learning Engineer II, Field AI Inference | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference) |
+| 2026-12-16 | Amazon | Lab Engineer I, Device OS | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631008/lab-engineer-i-device-os) |
+| 2026-12-16 | Amazon | Business Intel Engineer, FBA EU | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10616250/business-intel-engineer-fba-eu) |
+| 2026-12-16 | Amazon | Support Engineer, EU SSO tech  Engineering | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10616254/support-engineer-eu-sso-tech-engineering) |
+| 2026-12-16 | Amazon | Software Development Engineer, Advertising Trust, Advertising Trust Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) |
+| 2026-12-16 | Amazon | Business Intel Engineer, GRAM-T Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631371/business-intel-engineer-gram-t-tech) |
+| 2026-12-16 | Apple | Frontend Engineer, BPR | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR) |
+| 2026-12-16 | Apple | Java Application Support Engineer | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699830-1052/java-application-support-engineer?team=SFTWR) |
