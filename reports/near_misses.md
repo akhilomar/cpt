@@ -609,3 +609,27 @@
 | 2026-12-16 | Amazon | Support Engineer, Ad Tech Ops, Prime Video Advertising | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10618718/support-engineer-ad-tech-ops-prime-video-advertising) |
 | 2026-12-16 | Apple | AI/ML Engineer | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699236-1052/ai-ml-engineer?team=SFTWR) |
 | 2026-12-16 | Apple | Security Engineer, G&A Solutions Engineering | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699494-1052/security-engineer-g-a-solutions-engineering?team=SFTWR) |
+| 2026-12-16 | JPMorgan Chase | Solutions Analyst III - Automation Test Engineer | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802864) |
+| 2026-12-16 | JPMorgan Chase | Site Reliability Engineer II | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808645) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer II - C#, .NET Core | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813199) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer III - Java , AWS,  Automation Testing | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814716) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer III - JavaFullStack, React, AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816210) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer III - JavaFullStack, React, AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816474) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer II - AWS | Mumbai, Maharashtra, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817290) |
+| 2026-12-16 | Goldman Sachs | GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/190966) |
+| 2026-12-16 | Goldman Sachs | GBM - Public Dept-Bengaluru-Analyst-Quantitative Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/190413) |
+| 2026-12-16 | Snowflake | Senior Cloud Infrastructure Engineer | IN-Pune | fuzzy | 85 | [link](https://jobs.ashbyhq.com/snowflake/4458a3a8-1ccf-49a4-8887-cebd537151ec) |
+| 2026-12-16 | Snowflake | Cloud DevOps Engineer | IN-Pune | fuzzy | 85 | [link](https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67) |
+| 2026-12-16 | Oracle | Senior Core Infrastructure Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343151) |
+| 2026-12-16 | Oracle | Senior Platform Software Engineer (C/C++ Language) | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353983) |
+| 2026-12-16 | Oracle | Principal Data Systems Engineer | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354042) |
+| 2026-12-16 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2032995) |
+| 2026-12-16 | Cisco | Software Engineer / Python, Go and Java / cloud platforms  :: (7-10 Years) | Bangalore, India | fuzzy | 85 | [link](https://careers.cisco.com/global/en/job/2029845) |
+| 2026-12-16 | Cisco | Consulting Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2028534) |
+| 2026-12-16 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031093) |
+| 2026-12-16 | PhonePe | Engineering Manager, Backend - PhonePe Business Solutions | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008710) |
+| 2026-12-16 | Amazon | Software Development Engineer III, FireTV | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv) |
+| 2026-12-16 | Amazon | Senior Manager, Projects, Global Engineering Services International | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630555/senior-manager-projects-global-engineering-services-international) |
+| 2026-12-16 | Amazon | Senior Program Manager, NEO, Network Engineering and Optimization | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630670/senior-program-manager-neo-network-engineering-and-optimization) |
+| 2026-12-16 | Amazon | Machine Learning Engineer II, Enki | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki) |
+| 2026-12-16 | Amazon | Software Development Engineer, Amazon Fulfilment Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech) |
