@@ -11,44 +11,44 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 666 | 192 |
+| 2026-12-14 | 762 | 217 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 468 | 107 | 1992 | 3.0 |
-| Unilever | 421 | 1 | 303 | 7.0 |
-| JPMorgan Chase | 251 | 131 | 242 | 5.0 |
-| Oracle | 226 | 123 | 466 | 3.0 |
-| Cisco | 124 | 105 | 370 | 1.0 |
-| Expedia Group | 108 | 5 | 179 | 4 |
-| Chevron | 103 | 21 | 119 | 7.5 |
-| Intuit | 97 | 6 | 601 | 3.0 |
-| American Express | 94 | 20 | 68 | 7.0 |
-| PepsiCo | 90 | 9 | 201 | 6.0 |
-| Mastercard | 59 | 31 | 87 | 6 |
-| Barclays | 56 | 20 | 486 | 1 |
-| Adobe | 46 | 8 | 60 | 3 |
-| Goldman Sachs | 44 | 7 | 152 | 8 |
-| PhonePe | 39 | 8 | 180 | 4 |
-| BCG | 34 | 5 | 122 | 9 |
-| Apple | 24 | 15 | 200 | 7 |
-| Razorpay | 24 | 3 | 23 | 1 |
-| Eli Lilly | 20 | 10 | 23 | 5 |
-| PayU | 15 | 5 | 145 | 1.5 |
-| Myntra | 13 | 1 | 59 | 1 |
-| Atlassian | 10 | 3 | 162 | 4.5 |
-| Databricks | 10 | 8 | 713 | - |
-| Stripe | 10 | 1 | 647 | 4.0 |
+| Amazon | 480 | 112 | 1983 | 3 |
+| Unilever | 440 | 1 | 321 | 7.0 |
+| JPMorgan Chase | 260 | 135 | 250 | 5 |
+| Oracle | 229 | 124 | 465 | 3 |
+| Cisco | 126 | 106 | 366 | 1 |
+| Expedia Group | 108 | 5 | 179 | 3 |
+| Chevron | 106 | 21 | 121 | 7 |
+| American Express | 100 | 20 | 75 | 7 |
+| Intuit | 99 | 6 | 599 | 2 |
+| PepsiCo | 93 | 9 | 198 | 6 |
+| Barclays | 84 | 29 | 507 | 1 |
+| Mastercard | 59 | 31 | 85 | 6.0 |
+| Adobe | 47 | 9 | 57 | 3.0 |
+| Goldman Sachs | 46 | 9 | 153 | 8 |
+| PhonePe | 40 | 9 | 181 | 4 |
+| BCG | 34 | 5 | 117 | 9 |
+| Apple | 25 | 16 | 201 | 7 |
+| Razorpay | 24 | 3 | 21 | 1 |
+| Eli Lilly | 20 | 10 | 22 | 5 |
+| PayU | 19 | 5 | 149 | 1.5 |
+| Myntra | 13 | 1 | 58 | 1 |
+| Atlassian | 10 | 3 | 160 | 4.5 |
+| Databricks | 10 | 8 | 709 | - |
+| Stripe | 10 | 1 | 646 | 4.0 |
 | Bain | 9 | 4 | 104 | - |
 | Meesho | 8 | 1 | 64 | - |
-| Snowflake | 6 | 3 | 334 | - |
+| Snowflake | 6 | 3 | 335 | - |
 | Airbnb | 5 | 0 | 126 | 4 |
 | CRED | 5 | 0 | 9 | 2.5 |
 | Rubrik | 5 | 2 | 204 | 1 |
 | Angel One | 3 | 1 | 5 | - |
-| Druva | 3 | 1 | 18 | - |
+| Druva | 3 | 1 | 16 | 1.0 |
 | 6sense | 2 | 1 | 32 | - |
 | MSCI | 1 | 0 | 19 | - |
 | Thoughtworks | 1 | 1 | 20 | 4 |
@@ -57,13 +57,13 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 686 |
-| hyderabad | 236 |
-| gurugram | 111 |
-| india (city not given) | 87 |
-| mumbai | 81 |
-| pune | 49 |
-| chennai | 30 |
+| bengaluru | 703 |
+| hyderabad | 247 |
+| gurugram | 117 |
+| india (city not given) | 92 |
+| mumbai | 85 |
+| pune | 56 |
+| chennai | 33 |
 | delhi | 8 |
 | noida | 5 |
 | kolkata | 3 |
@@ -73,22 +73,22 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | title | times |
 |---|---|
-| Software Engineer | 26 |
+| Software Engineer | 27 |
 | Senior Platform Software Engineer | 22 |
 | Senior Core Infrastructure Engineer | 12 |
 | Senior Application Software Engineer | 12 |
 | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
+| Software Engineer - AI | 7 |
+| Data Engineer | 6 |
 | Senior Software Engineer | 6 |
 | Cloud Engineer | 5 |
 | Lead Software Engineer | 5 |
-| Software Engineer - AI | 4 |
+| Principal Application Software Engineer | 5 |
 | Senior Site Reliability Engineer | 4 |
 | Core Infrastructure Engineer 2 | 4 |
-| Principal Application Software Engineer | 4 |
 | Software Developer 3 | 4 |
 | Software Development Engineer II | 3 |
 | Infrastructure Engineer II | 3 |
-| Data Engineer | 3 |
 | Software Engineer / Java/Golang/Python / 2 to 4 years / Bangalore | 3 |
 | ASIC Engineering Technical Leader | 3 |
 | Senior Solutions Engineer | 3 |

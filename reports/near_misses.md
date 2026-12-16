@@ -633,3 +633,25 @@
 | 2026-12-16 | Amazon | Senior Program Manager, NEO, Network Engineering and Optimization | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630670/senior-program-manager-neo-network-engineering-and-optimization) |
 | 2026-12-16 | Amazon | Machine Learning Engineer II, Enki | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki) |
 | 2026-12-16 | Amazon | Software Development Engineer, Amazon Fulfilment Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech) |
+| 2026-12-16 | Adobe | Full Stack Engineer | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R174197) |
+| 2026-12-16 | Barclays | Software Engineer - AVP | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-avp/13015/99028209296) |
+| 2026-12-16 | Barclays | Gen AI Engineer | Bengaluru, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/bengaluru/gen-ai-engineer/13015/96289709680) |
+| 2026-12-16 | Barclays | Product Engineer – Tenant | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/product-engineer-tenant/13015/96159990880) |
+| 2026-12-16 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104673984896) |
+| 2026-12-16 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104673984224) |
+| 2026-12-16 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104673984192) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer III - Fullstack Business Banking | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802831) |
+| 2026-12-16 | JPMorgan Chase | Lead Infrastructure Engineer- VMware VCF SDN (NSX) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810837) |
+| 2026-12-16 | JPMorgan Chase | Lead Software Engineer- Java/Python and Agentic AI | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812558) |
+| 2026-12-16 | JPMorgan Chase | Software Engineer III - Java, Spring Framework, AWS, Python, Kafka | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815927) |
+| 2026-12-16 | Goldman Sachs | GBM - Public Dept-Bengaluru-Analyst-Software Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/191100) |
+| 2026-12-16 | Goldman Sachs | The Core Engineering - Associate-Software Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/179357) |
+| 2026-12-16 | Oracle | Principal Application Software Engineer | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354122) |
+| 2026-12-16 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2030976) |
+| 2026-12-16 | PhonePe | Software Engineer, Backend (3-5 years) | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008763) |
+| 2026-12-16 | Amazon | Software Development Engineer II, Timehub Pay Extract | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract) |
+| 2026-12-16 | Amazon | Application Engineer II | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii) |
+| 2026-12-16 | Amazon | Software Dev Engg 2, DynamoDB | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10628486/software-dev-engg-2-dynamodb) |
+| 2026-12-16 | Amazon | Support Engineer IV, AIT Tools – AI & Automation, SPTO Tools, Systems and Automation | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10620764/support-engineer-iv-ait-tools-ai-automation-spto-tools-systems-and-automation) |
+| 2026-12-16 | Amazon | Software Dev Engineer II, UTR Tech | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630743/software-dev-engineer-ii-utr-tech) |
+| 2026-12-16 | Apple | Advanced Manufacturing Engineer - Product Operations | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200700076-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG) |
