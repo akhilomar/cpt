@@ -265,3 +265,17 @@ def test_spire2grow_pages_until_total():
         "spire2grow:0", "https://jobs.myntra.com/jobs/0", "Bangalore, Karnataka, India", "Kafka")
     with pytest.raises(FetchError, match="workspace"):
         spire2grow.fetch(company("spire2grow", "https://jobs.myntra.com"), http, ROLES)
+
+
+def test_eightfold_pages_until_count():
+    from watcher.providers import eightfold
+    api = "https://careers.micron.com/api/pcsx/search"
+    row = lambda i: {"id": i, "name": " Sr Data Engineer ", "locations": ["Hyderabad, Telangana, India"],
+                     "postedTs": 1797206400, "positionUrl": f"/careers/job/{i}"}
+    http, calls = mock_http({("GET", api): [{"data": {"count": 2, "positions": [row(1)]}},
+                                            {"data": {"count": 2, "positions": [row(2)]}}]})
+    jobs = eightfold.fetch(company("eightfold", "https://careers.micron.com/careers"), http, ROLES)
+    assert "domain=micron.com" in calls[0][1] and "start=10" in calls[1][1]
+    assert [(j.id, j.title, j.url, j.posted_at.year) for j in jobs] == [
+        ("eightfold:1", "Sr Data Engineer", "https://careers.micron.com/careers/job/1", 2026),
+        ("eightfold:2", "Sr Data Engineer", "https://careers.micron.com/careers/job/2", 2026)]

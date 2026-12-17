@@ -111,5 +111,8 @@ class Http:
                     rp.allow_all = True  # RFC 9309: 4xx means no restrictions
                 else:
                     rp.disallow_all = True  # RFC 9309: 5xx or unreachable means disallow
+            # RFC 9309: the longest matching rule wins (Allow on a tie); robotparser takes the first in file order
+            for entry in rp.entries + [e for e in [rp.default_entry] if e]:
+                entry.rulelines.sort(key=lambda r: (len(r.path), r.allowance), reverse=True)
             self._robots[base] = rp
         return rp.can_fetch(AGENT, url)

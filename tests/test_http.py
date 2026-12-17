@@ -83,6 +83,7 @@ def test_same_host_spacing():
 
 @pytest.mark.parametrize("robots,allowed", [
     (httpx.Response(200, text="User-agent: *\nDisallow: /jobs"), False),
+    (httpx.Response(200, text="User-agent: *\nDisallow: /\nAllow: /jobs"), True),  # longest match wins (Micron)
     (httpx.Response(404), True),
     (httpx.Response(403), True),
     (httpx.Response(503), False),
