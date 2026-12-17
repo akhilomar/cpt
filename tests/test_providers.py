@@ -279,3 +279,7 @@ def test_eightfold_pages_until_count():
     assert [(j.id, j.title, j.url, j.posted_at.year) for j in jobs] == [
         ("eightfold:1", "Sr Data Engineer", "https://careers.micron.com/careers/job/1", 2026),
         ("eightfold:2", "Sr Data Engineer", "https://careers.micron.com/careers/job/2", 2026)]
+
+
+def test_workday_url_without_wd_number():
+    assert workday.parse_url("https://nxp.myworkdayjobs.com/careers") == ("https://nxp.myworkdayjobs.com", "nxp", "careers")

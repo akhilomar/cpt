@@ -163,6 +163,8 @@ companies:
   # Nasdaq 2026-12-08: answered after a 429 retry, but every job came back as only a requisition
   # number (no title, location or link). nasdaq.com/about/careers has no job list of its own.
   - {name: Nasdaq, careers_url: https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site, enabled: false}
+  # NXP 2026-12-17: a few pages loaded, then HTTP 429 on every retry. Use its Workday job alert instead.
+  - {name: NXP Semiconductors, careers_url: https://nxp.myworkdayjobs.com/careers, enabled: false}
 
 # Checked 2026-11-29, 2026-12-03 and 2026-12-06 and NOT added:
 #   Blocked by robots.txt : Google, Microsoft, Morgan Stanley (eightfold), PayPal (eightfold; careers.pypl.com
