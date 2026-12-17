@@ -701,3 +701,41 @@
 | 2026-12-17 | Micron | Senior/Staff Engineer, Metrology Process Development | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/45750331) |
 | 2026-12-17 | Micron | ENGINEER, PDPE | Hyderabad, Telangana, India | fuzzy | 77 | [link](https://careers.micron.com/careers/job/45784621) |
 | 2026-12-17 | Micron | PRINCIPAL ENGINEER, ASIC DESIGN | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/45720693) |
+| 2026-12-17 | Adobe | Software Development Engineer 3 | Noida, Uttar Pradesh, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R173681) |
+| 2026-12-17 | Adobe | Lead Forward Deployed Engineer | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R174234) |
+| 2026-12-17 | Adobe | Information Systems Engineer 2 | Bangalore, Karnātaka, India | fuzzy | 76 | [link](https://careers.adobe.com/us/en/job/R174235) |
+| 2026-12-17 | Chevron | Lead Cloud Engineer - PKI | Bengaluru, Karnātaka, India | fuzzy | 88 | [link](https://careers.chevron.com/job/bengaluru/lead-cloud-engineer-pki/38138/104589237616) |
+| 2026-12-17 | Barclays | Network Solution Engineer | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/network-solution-engineer/13015/98095115520) |
+| 2026-12-17 | Barclays | Vice President ML Ops Engineer | Noida, Uttar Pradesh, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/noida/vice-president-ml-ops-engineer/13015/90610471840) |
+| 2026-12-17 | Barclays | Software Development Engineer in Test (SDET) | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-development-engineer-in-test-sdet/13015/104715845280) |
+| 2026-12-17 | Barclays | Software Development Engineer in Test (SDET) | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-development-engineer-in-test-sdet/13015/104715845152) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715845136) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715845088) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715844528) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715844464) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715844432) |
+| 2026-12-17 | Barclays | Senior Capital Engineer - VP | Pune, India | fuzzy | 78 | [link](https://search.jobs.barclays/job/pune/senior-capital-engineer-vp/13015/104715844320) |
+| 2026-12-17 | Barclays | Java Full Stack Developer | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/java-full-stack-developer/13015/104715844016) |
+| 2026-12-17 | Barclays | Java Full Stack Developer | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/java-full-stack-developer/13015/104715844000) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104305592592) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104305592560) |
+| 2026-12-17 | Barclays | Software Engineer | Pune, India | fuzzy | 80 | [link](https://search.jobs.barclays/job/pune/software-engineer/13015/102858088800) |
+| 2026-12-17 | Barclays | Software Engineer - PBI Data Analytics | Pune, India | fuzzy | 100 | [link](https://search.jobs.barclays/job/pune/software-engineer-pbi-data-analytics/13015/101746735632) |
+| 2026-12-17 | Micron | Senior Engineer ,DPG LPDDR Verification | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46074511) |
+| 2026-12-17 | Micron | Staff / Principal Engineer, Agentic Solutions | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46092362) |
+| 2026-12-17 | 6sense | Full-Stack Engineer III | Bengaluru, Karnataka, India; Bangalore | fuzzy | 76 | [link](https://boards.greenhouse.io/6sense/jobs/8473291?gh_jid=8473291) |
+| 2026-12-17 | Oracle | Principal Core Infrastructure Engineer | India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338130) |
+| 2026-12-17 | Oracle | Support Engineer 1 | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343513) |
+| 2026-12-17 | Oracle | Support Engineer 2 | India; BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354429) |
+| 2026-12-17 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2026385) |
+| 2026-12-17 | Cisco | Electrical Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2026969) |
+| 2026-12-17 | Cisco | UI Engineer | Bangalore, India | fuzzy | 84 | [link](https://careers.cisco.com/global/en/job/2030282) |
+| 2026-12-17 | American Express | AI Engineer I | Bengaluru, KA, India | fuzzy | 84 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692) |
+| 2026-12-17 | Amazon | Data Center Engineering Operations Engineer, DCEO | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10631905/data-center-engineering-operations-engineer-dceo) |
+| 2026-12-17 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632047/support-engineer-amazon-pharmacy-operations) |
+| 2026-12-17 | Amazon | Sr. Software Dev Engineer, Ads AI Core Infra | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10621189/sr-software-dev-engineer-ads-ai-core-infra) |
+| 2026-12-17 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) |
+| 2026-12-17 | Amazon | Software Development Engineer II, Builder Foundations GRID | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10594154/software-development-engineer-ii-builder-foundations-grid) |
+| 2026-12-17 | Amazon | Business Intelligence Engineer, IES AST - Shopping and Marketing | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631785/business-intelligence-engineer-ies-ast-shopping-and-marketing) |
+| 2026-12-17 | Apple | Database Engineer : RRDBMS & NoSQL | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699260-1052/database-engineer-rrdbms-nosql?team=SFTWR) |
+| 2026-12-17 | Apple | Fullstack Engineer - Enterprise Business Apps | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR) |
