@@ -11,31 +11,31 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 930 | 260 |
+| 2026-12-14 | 938 | 264 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 522 | 126 | 1993 | 3.0 |
+| Amazon | 523 | 126 | 1993 | 3.0 |
 | Unilever | 459 | 1 | 314 | 6 |
 | JPMorgan Chase | 260 | 135 | 250 | 5 |
 | Oracle | 246 | 133 | 476 | 3.0 |
 | Cisco | 129 | 109 | 359 | 2 |
 | Expedia Group | 113 | 5 | 180 | 4.0 |
 | American Express | 111 | 21 | 79 | 7.0 |
-| Intuit | 110 | 7 | 589 | 2 |
+| Intuit | 110 | 7 | 590 | 2 |
 | Chevron | 109 | 22 | 115 | 8.5 |
 | Barclays | 106 | 36 | 494 | 1 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 64 | 31 | 89 | 6.0 |
 | Adobe | 52 | 9 | 58 | 3.0 |
-| Goldman Sachs | 46 | 9 | 150 | 8 |
+| Goldman Sachs | 46 | 9 | 151 | 8 |
 | PhonePe | 46 | 12 | 185 | 4 |
 | BCG | 34 | 5 | 117 | 9 |
 | Apple | 28 | 18 | 204 | 7 |
-| Razorpay | 25 | 3 | 24 | 2 |
-| Eli Lilly | 20 | 10 | 22 | 5 |
+| Razorpay | 26 | 3 | 25 | 2 |
+| Eli Lilly | 21 | 10 | 23 | 5 |
 | PayU | 19 | 5 | 148 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
 | Atlassian | 11 | 3 | 154 | 4.5 |
@@ -46,6 +46,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | CRED | 7 | 0 | 12 | 1 |
 | Snowflake | 6 | 3 | 327 | 1 |
 | Airbnb | 5 | 0 | 123 | 4 |
+| Micron | 5 | 4 | 335 | - |
 | Rubrik | 5 | 2 | 201 | 1 |
 | Druva | 4 | 2 | 16 | 1.0 |
 | Angel One | 3 | 1 | 5 | - |
@@ -53,18 +54,17 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | MSCI | 1 | 0 | 18 | - |
 | Thoughtworks | 1 | 1 | 19 | 4 |
 | Amadeus | 0 | 0 | 70 | - |
-| Micron | 0 | 0 | 334 | - |
 
 ## Cities, new jobs in 90 days
 
 | city | jobs |
 |---|---|
-| bengaluru | 764 |
-| hyderabad | 266 |
+| bengaluru | 766 |
+| hyderabad | 271 |
 | gurugram | 128 |
 | india (city not given) | 96 |
 | mumbai | 91 |
-| pune | 69 |
+| pune | 70 |
 | chennai | 34 |
 | delhi | 8 |
 | noida | 6 |

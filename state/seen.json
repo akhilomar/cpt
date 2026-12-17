@@ -11709,6 +11709,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10588430/applied-scientist-ii-amazon-business-external-integrations"
       },
       "amazon:10588477": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -22079,6 +22080,14 @@
         "rule": "fuzzy",
         "title": "Data Center Engineering Operations Engineer, BOM  DCEO",
         "url": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo"
+      },
+      "amazon:10631775": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Technical Program Manager III",
+        "url": "https://www.amazon.jobs/en/jobs/10631775/technical-program-manager-iii"
       },
       "amazon:3104755": {
         "closed": "2026-12-14",
@@ -48065,6 +48074,14 @@
         "title": "Territory Manager - CMH (Ludhiana/ Hyderabad/ Ernakulam)",
         "url": "https://careers.lilly.com/us/en/job/R-116833"
       },
+      "phenom:R-117362": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Pune, Mah\u0101r\u0101shtra, India",
+        "rule": "none",
+        "title": "Territory Manager - CardioMetabolic Health",
+        "url": "https://careers.lilly.com/us/en/job/R-117362"
+      },
       "phenom:R-96596": {
         "closed": "2026-12-06",
         "decision": "baseline",
@@ -50674,7 +50691,6 @@
         "url": "https://higher.gs.com/roles/124448"
       },
       "playwright:https://higher.gs.com/roles/124521": {
-        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-11-29T06:17+00:00",
         "rule": null,
@@ -53291,12 +53307,21 @@
         "url": "https://jobs.intuit.com/job/mountain-view/manager-2-intuit-accountant-suite-core-platform/27595/103402178080"
       },
       "sitemap:https://jobs.intuit.com/job/mountain-view/manager-2-software-engineer-ai-native-super-app-and-pluggable-architecture-workforce-payroll/27595/104693143376": {
+        "closed": "2026-12-17",
         "decision": "dropped",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Mountain View, California, United States",
         "rule": "location",
         "title": "Manager 2, Software Engineer - AI Native Super App and Pluggable Architecture - (Workforce Payroll)",
         "url": "https://jobs.intuit.com/job/mountain-view/manager-2-software-engineer-ai-native-super-app-and-pluggable-architecture-workforce-payroll/27595/104693143376"
+      },
+      "sitemap:https://jobs.intuit.com/job/mountain-view/manager-2-software-engineer-super-app-and-pluggable-architecture-workforce-payroll/27595/104693143376": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Mountain View, California, United States",
+        "rule": "location",
+        "title": "Manager 2, Software Engineer - AI Native Super App and Pluggable Architecture - (Workforce Payroll)",
+        "url": "https://jobs.intuit.com/job/mountain-view/manager-2-software-engineer-super-app-and-pluggable-architecture-workforce-payroll/27595/104693143376"
       },
       "sitemap:https://jobs.intuit.com/job/mountain-view/manager-2-software-engineering-super-app-and-pluggable-architecture-workforce-payroll/27595/104693143376": {
         "closed": "2026-12-17",
@@ -57355,7 +57380,6 @@
         "url": "https://jobs.intuit.com/job/texas/account-management-associate/27595/104440834432"
       },
       "sitemap:https://jobs.intuit.com/job/toronto/bilingual-tax-analysis-programmer-2-en-fr-canada-tax/27595/103580527200": {
-        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -65540,6 +65564,7 @@
         "url": "https://careers.micron.com/careers/job/45146883"
       },
       "eightfold:45148141": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -65843,6 +65868,14 @@
         "title": "Sr Engineer - IT Enterprise Applications, GTM",
         "url": "https://careers.micron.com/careers/job/45507347"
       },
+      "eightfold:45507351": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Staff Full-Stack AI Engineer",
+        "url": "https://careers.micron.com/careers/job/45507351"
+      },
       "eightfold:45510242": {
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
@@ -65980,6 +66013,7 @@
         "url": "https://careers.micron.com/careers/job/45616990"
       },
       "eightfold:45617072": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -66042,6 +66076,22 @@
         "rule": null,
         "title": "Senior Engineer - ASIC SOC DV",
         "url": "https://careers.micron.com/careers/job/45720498"
+      },
+      "eightfold:45720693": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "PRINCIPAL ENGINEER, ASIC DESIGN",
+        "url": "https://careers.micron.com/careers/job/45720693"
+      },
+      "eightfold:45750331": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Senior/Staff Engineer, Metrology Process Development",
+        "url": "https://careers.micron.com/careers/job/45750331"
       },
       "eightfold:45768811": {
         "decision": "baseline",
@@ -66243,6 +66293,22 @@
         "title": "Manager, Manufacturing",
         "url": "https://careers.micron.com/careers/job/45769298"
       },
+      "eightfold:45784621": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "ENGINEER, PDPE",
+        "url": "https://careers.micron.com/careers/job/45784621"
+      },
+      "eightfold:45785100": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Senior GRC Analyst",
+        "url": "https://careers.micron.com/careers/job/45785100"
+      },
       "eightfold:45804426": {
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
@@ -66276,6 +66342,7 @@
         "url": "https://careers.micron.com/careers/job/45837277"
       },
       "eightfold:45856855": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -66324,6 +66391,7 @@
         "url": "https://careers.micron.com/careers/job/45887623"
       },
       "eightfold:45887629": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78331,6 +78399,14 @@
         "rule": "none",
         "title": "Analyst, Risk Management",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764692005"
+      },
+      "greenhouse:4765352005": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T10:29+00:00",
+        "location": "Bengaluru; Payments",
+        "rule": "none",
+        "title": "Executive, Finance",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005"
       }
     }
   },
@@ -87587,7 +87663,6 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8284962"
       },
       "greenhouse:8284965": {
-        "closed": "2026-12-13",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -88784,6 +88859,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8354572"
       },
       "greenhouse:8354574": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,

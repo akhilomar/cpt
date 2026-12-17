@@ -697,3 +697,7 @@
 | 2026-12-17 | Amazon | Controls System Engineer, APAC Controls Deployment and Service Team | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631664/controls-system-engineer-apac-controls-deployment-and-service-team) |
 | 2026-12-17 | Amazon | Data Center Engineering Operations Engineer, BOM  DCEO | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo) |
 | 2026-12-17 | Amazon | Reliability & Maintenance Engineer, RME | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631752/reliability-maintenance-engineer-rme) |
+| 2026-12-17 | Micron | Staff Full-Stack AI Engineer | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/45507351) |
+| 2026-12-17 | Micron | Senior/Staff Engineer, Metrology Process Development | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/45750331) |
+| 2026-12-17 | Micron | ENGINEER, PDPE | Hyderabad, Telangana, India | fuzzy | 77 | [link](https://careers.micron.com/careers/job/45784621) |
+| 2026-12-17 | Micron | PRINCIPAL ENGINEER, ASIC DESIGN | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/45720693) |
