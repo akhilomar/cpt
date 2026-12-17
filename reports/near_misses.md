@@ -739,3 +739,18 @@
 | 2026-12-17 | Amazon | Business Intelligence Engineer, IES AST - Shopping and Marketing | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631785/business-intelligence-engineer-ies-ast-shopping-and-marketing) |
 | 2026-12-17 | Apple | Database Engineer : RRDBMS & NoSQL | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699260-1052/database-engineer-rrdbms-nosql?team=SFTWR) |
 | 2026-12-17 | Apple | Fullstack Engineer - Enterprise Business Apps | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR) |
+| 2026-12-17 | Oracle | Support Engineer 2 | India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354428) |
+| 2026-12-17 | Oracle | Support Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354415) |
+| 2026-12-17 | Oracle | Core Infrastructure Engineer 2 | BENGALURU, KARNATAKA, India; India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354458) |
+| 2026-12-17 | Oracle | Lead Principal Platform Software Engineer | India; BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354177) |
+| 2026-12-17 | Oracle | Principal Platform Software Engineer | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354178) |
+| 2026-12-17 | Oracle | Senior Advanced Services Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353937) |
+| 2026-12-17 | American Express | VP, Engineering I – Financial Planning & Analysis | Gurugram, HR, India | fuzzy | 76 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018018) |
+| 2026-12-17 | Amazon | Software Dev Engineer, Hub Tech | Gurugram, Haryana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632142/software-dev-engineer-hub-tech) |
+| 2026-12-17 | Amazon | Quality Assurance Engineer, Echo Performance Team | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632566/quality-assurance-engineer-echo-performance-team) |
+| 2026-12-17 | Amazon | Support Engineer IV, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632097/support-engineer-iv-amazon-pharmacy-operations) |
+| 2026-12-17 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632099/support-engineer-amazon-pharmacy-operations) |
+| 2026-12-17 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632100/support-engineer-amazon-pharmacy-operations) |
+| 2026-12-17 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632098/support-engineer-amazon-pharmacy-operations) |
+| 2026-12-17 | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632562/software-development-engineer-ii-alexa-excellence) |
+| 2026-12-17 | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632528/software-development-engineer-ii-alexa-excellence) |

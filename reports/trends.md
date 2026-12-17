@@ -11,26 +11,26 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1039 | 303 |
+| 2026-12-14 | 1074 | 318 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 537 | 132 | 1994 | 3 |
-| Unilever | 483 | 1 | 342 | 6.0 |
+| Amazon | 548 | 140 | 2001 | 3 |
+| Unilever | 492 | 1 | 337 | 6 |
 | JPMorgan Chase | 260 | 135 | 250 | 5 |
-| Oracle | 253 | 136 | 473 | 2.5 |
+| Oracle | 259 | 142 | 475 | 3 |
 | Barclays | 133 | 52 | 493 | 1 |
-| Cisco | 132 | 112 | 354 | 2 |
-| American Express | 116 | 22 | 85 | 7.0 |
+| Cisco | 132 | 112 | 352 | 1.5 |
+| American Express | 118 | 23 | 73 | 7.0 |
+| Chevron | 115 | 23 | 121 | 8.0 |
 | Expedia Group | 115 | 6 | 178 | 4 |
-| Chevron | 111 | 23 | 119 | 8.5 |
-| Intuit | 110 | 7 | 589 | 2 |
+| Intuit | 112 | 7 | 589 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
-| Mastercard | 67 | 31 | 89 | 6 |
-| Adobe | 56 | 12 | 59 | 3 |
-| Goldman Sachs | 47 | 9 | 132 | 13 |
+| Mastercard | 67 | 31 | 83 | 6 |
+| Adobe | 56 | 12 | 56 | 3.0 |
+| Goldman Sachs | 47 | 9 | 152 | 8 |
 | PhonePe | 46 | 12 | 185 | 4 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Apple | 31 | 20 | 207 | 7 |
@@ -39,33 +39,33 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | PayU | 19 | 5 | 148 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
-| Databricks | 10 | 8 | 694 | - |
+| Databricks | 10 | 8 | 693 | - |
 | Meesho | 10 | 1 | 63 | 7 |
-| Stripe | 10 | 1 | 638 | 4.0 |
+| Stripe | 10 | 1 | 637 | 4.0 |
 | Bain | 9 | 4 | 103 | 17 |
 | CRED | 7 | 0 | 12 | 1 |
-| Micron | 7 | 6 | 336 | - |
-| Snowflake | 6 | 3 | 327 | 1 |
+| Micron | 7 | 6 | 334 | - |
+| Rubrik | 6 | 2 | 194 | 1 |
+| Snowflake | 6 | 3 | 324 | 1 |
 | Airbnb | 5 | 0 | 122 | 4 |
-| Rubrik | 5 | 2 | 201 | 1 |
 | Druva | 4 | 2 | 16 | 1.0 |
-| 6sense | 3 | 2 | 29 | 2 |
+| 6sense | 3 | 2 | 28 | 2 |
 | Angel One | 3 | 1 | 5 | - |
 | MSCI | 1 | 0 | 18 | - |
 | Thoughtworks | 1 | 1 | 19 | 4 |
-| Amadeus | 0 | 0 | 69 | - |
+| Amadeus | 0 | 0 | 64 | - |
 
 ## Cities, new jobs in 90 days
 
 | city | jobs |
 |---|---|
-| bengaluru | 792 |
-| hyderabad | 281 |
-| gurugram | 135 |
-| india (city not given) | 96 |
+| bengaluru | 803 |
+| hyderabad | 282 |
+| gurugram | 138 |
+| india (city not given) | 98 |
 | mumbai | 92 |
 | pune | 88 |
-| chennai | 34 |
+| chennai | 37 |
 | noida | 8 |
 | delhi | 8 |
 | remote india | 4 |
@@ -83,15 +83,15 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
 | Data Engineer | 6 |
 | Senior Software Engineer | 6 |
+| Support Engineer 2 | 6 |
+| Core Infrastructure Engineer 2 | 6 |
 | Cloud Engineer | 5 |
 | Lead Software Engineer | 5 |
 | Senior Site Reliability Engineer | 5 |
-| Core Infrastructure Engineer 2 | 5 |
 | Principal Application Software Engineer | 5 |
+| Support Engineer, Amazon Pharmacy Operations | 4 |
 | Principal Core Infrastructure Engineer | 4 |
 | Support Engineer 1 | 4 |
-| Support Engineer 2 | 4 |
 | Software Developer 3 | 4 |
 | Software Development Engineer 3 | 3 |
 | Software Development Engineer II | 3 |
-| Reliability & Maintenance Engineer, RME | 3 |
