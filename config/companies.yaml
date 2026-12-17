@@ -34,6 +34,10 @@ companies:
     selectors: {url_pattern: /job/}   # sitemap lists every job (501 of 501, 2026-12-14); pages carry JSON-LD
     front_end: https://search.jobs.barclays/search-jobs
 
+  - name: Amadeus
+    provider: workday   # jobs.amadeus.com is behind Imperva bot protection; this board answered 200 (2026-12-17)
+    careers_url: https://amadeus.wd502.myworkdayjobs.com/jobs
+
   - name: Mastercard
     provider: phenom   # real hiring system: workday https://mastercard.wd1.myworkdayjobs.com/CorporateCareers (429)
     careers_url: https://careers.mastercard.com
