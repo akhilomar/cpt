@@ -12516,6 +12516,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10596616/sr-product-manager-tech-alexa-ai-developer-tech"
       },
       "amazon:10596719": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17802,6 +17803,14 @@
         "rule": "none",
         "title": "Program Manager-I, Japan Transportation Systems",
         "url": "https://www.amazon.jobs/en/jobs/10618816/program-manager-i-japan-transportation-systems"
+      },
+      "amazon:10618823": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Business Intellig Engineer, FBA EU",
+        "url": "https://www.amazon.jobs/en/jobs/10618823/business-intellig-engineer-fba-eu"
       },
       "amazon:10618824": {
         "decision": "baseline",
@@ -23225,7 +23234,6 @@
         "url": "https://jobs.apple.com/en-in/details/200625014-0321/operations-npi-test-engineer?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200632107-0321/product-design-engineer-iphone?team=HRDWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23381,7 +23389,6 @@
         "url": "https://jobs.apple.com/en-in/details/200654297-0321/product-design-engineer-dfm-sip-pcba-npi?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200656049-1052/site-reliability-engineer-ai-data-platforms?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23487,7 +23494,6 @@
         "url": "https://jobs.apple.com/en-in/details/200665787-1052/engineering-project-manager?team=CORSV"
       },
       "playwright:https://jobs.apple.com/en-in/details/200666735-1052/senior-engineering-manager-rad-ops-business-process-reengineering?team=OPMFG": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23537,7 +23543,6 @@
         "url": "https://jobs.apple.com/en-in/details/200670839-0321/database-infrastructure-and-reliability-engineer-apple-services-engineering?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200671071-3541/manufacturing-optimization-engineer?team=OPMFG": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23552,7 +23557,6 @@
         "url": "https://jobs.apple.com/en-in/details/200671360-1052/analytics-engineer-supply-chain-business-process-re-engineering?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200672329-1052/engineering-manager-digital-asset-management?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23560,7 +23564,6 @@
         "url": "https://jobs.apple.com/en-in/details/200672329-1052/engineering-manager-digital-asset-management?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200673603-1052/senior-quality-engineering-manager?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23568,7 +23571,6 @@
         "url": "https://jobs.apple.com/en-in/details/200673603-1052/senior-quality-engineering-manager?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200673779-0321/senior-software-engineering-manager-manufacturing-intelligence-agentic-systems-physical-ai?team=OPMFG": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23576,7 +23578,6 @@
         "url": "https://jobs.apple.com/en-in/details/200673779-0321/senior-software-engineering-manager-manufacturing-intelligence-agentic-systems-physical-ai?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200674501-3541/new-product-operations-program-manager-manufacturing-design?team=OPMFG": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23584,7 +23585,6 @@
         "url": "https://jobs.apple.com/en-in/details/200674501-3541/new-product-operations-program-manager-manufacturing-design?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200674511-0321/software-engineer-data-ai?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23592,7 +23592,6 @@
         "url": "https://jobs.apple.com/en-in/details/200674511-0321/software-engineer-data-ai?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200674511-1052/software-engineer-data-ai?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23600,7 +23599,6 @@
         "url": "https://jobs.apple.com/en-in/details/200674511-1052/software-engineer-data-ai?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200675610-0321/operations-npi-test-engineer?team=OPMFG": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23608,7 +23606,6 @@
         "url": "https://jobs.apple.com/en-in/details/200675610-0321/operations-npi-test-engineer?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200675701-0321/materials-program-manager?team=OPMFG": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23616,7 +23613,6 @@
         "url": "https://jobs.apple.com/en-in/details/200675701-0321/materials-program-manager?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200676516-1052/integration-engineering-software-engineer?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23624,7 +23620,6 @@
         "url": "https://jobs.apple.com/en-in/details/200676516-1052/integration-engineering-software-engineer?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200676934-1052/senior-sdet-engineer?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23632,7 +23627,6 @@
         "url": "https://jobs.apple.com/en-in/details/200676934-1052/senior-sdet-engineer?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200677828-1052/infrastructure-automation-engineer-ads?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23654,7 +23648,6 @@
         "url": "https://jobs.apple.com/en-in/details/200677836-1052/software-engineer-java-spring-boot-and-microservices?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200677847-0321/senior-software-engineer-java-spring-boot-and-microservices-customer-systems?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23662,7 +23655,6 @@
         "url": "https://jobs.apple.com/en-in/details/200677847-0321/senior-software-engineer-java-spring-boot-and-microservices-customer-systems?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200677847-1052/senior-software-engineer-java-spring-boot-and-microservices-customer-systems?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23677,7 +23669,6 @@
         "url": "https://jobs.apple.com/en-in/details/200677874-0321/supply-demand-management-planner?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200677894-1052/data-engineer-ads?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23685,7 +23676,6 @@
         "url": "https://jobs.apple.com/en-in/details/200677894-1052/data-engineer-ads?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200677909-1052/snowflake-data-engineer-ads?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23693,7 +23683,6 @@
         "url": "https://jobs.apple.com/en-in/details/200677909-1052/snowflake-data-engineer-ads?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200678050-1052/database-engineer-ads?team=SFTWR": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26391,6 +26380,7 @@
         "url": "https://careers-australia-atlassian.icims.com/jobs/29946/senior-manager%2c-sales-operations%2c-apac/job"
       },
       "atlassian:29979": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26750,7 +26740,6 @@
         "url": "https://careers-apac-atlassian.icims.com/jobs/32124/manager%2c-customer-success/job"
       },
       "atlassian:32190": {
-        "closed": "2026-12-16",
         "decision": "dropped",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Paris - France -   Paris,   France; Remote - Remote; London - United Kingdom -   London,  EC1V United Kingdom",
@@ -28554,6 +28543,7 @@
         "url": "https://www.bain.com/careers/find-a-role/position/?jobid=111173"
       },
       "playwright:https://www.bain.com/careers/find-a-role/position/?jobid=111258": {
+        "closed": "2026-12-17",
         "decision": "near_miss",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "fuzzy",
@@ -28828,6 +28818,14 @@
     "baseline_done": true,
     "fingerprint": "sitemap|https://search.jobs.barclays",
     "jobs": {
+      "sitemap:https://search.jobs.barclays/job/amsterdam/financial-institutions-cash-sales-manager-amsterdam/13015/104686570448": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "financial institutions cash sales manager amsterdam",
+        "url": "https://search.jobs.barclays/job/amsterdam/financial-institutions-cash-sales-manager-amsterdam/13015/104686570448"
+      },
       "sitemap:https://search.jobs.barclays/job/belfast/uk-corporate-banking-degree-apprenticeship-programme-2027-belfast/13015/101255665328": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -28998,6 +28996,14 @@
         "title": "payments screening product manager",
         "url": "https://search.jobs.barclays/job/bournemouth/payments-screening-product-manager/13015/104305595776"
       },
+      "sitemap:https://search.jobs.barclays/job/bournemouth/technical-product-owner/13015/100812844016": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "technical product owner",
+        "url": "https://search.jobs.barclays/job/bournemouth/technical-product-owner/13015/100812844016"
+      },
       "sitemap:https://search.jobs.barclays/job/bristol/senior-wealth-planner-wealth-management/13015/103793626720": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -29039,6 +29045,7 @@
         "url": "https://search.jobs.barclays/job/cambridge/wealth-planner-wealth-management/13015/103793627008"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104335174688": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29047,6 +29054,7 @@
         "url": "https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104335174688"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104348344128": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29055,6 +29063,7 @@
         "url": "https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104348344128"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104348344176": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29063,6 +29072,7 @@
         "url": "https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104348344176"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104348344208": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29088,6 +29098,7 @@
         "url": "https://search.jobs.barclays/job/chennai/analyst-treasury-governance-and-control/13015/104377346192"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-treasury-pc/13015/104420702576": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29121,6 +29132,7 @@
         "url": "https://search.jobs.barclays/job/chennai/avp-bbplc-cfo-bp/13015/104389677824"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/avp-pc-and-fc-casablanca-fgaap/13015/104335174544": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29178,6 +29190,7 @@
         "url": "https://search.jobs.barclays/job/chennai/java-developer/13015/104590473728"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/liquidity-risk-reporting-analyst/13015/104335174816": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29186,6 +29199,7 @@
         "url": "https://search.jobs.barclays/job/chennai/liquidity-risk-reporting-analyst/13015/104335174816"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/liquidity-risk-reporting-assistant-vice-president/13015/101304497808": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29200,6 +29214,14 @@
         "rule": null,
         "title": "markets finance technology lead director",
         "url": "https://search.jobs.barclays/job/chennai/markets-finance-technology-lead-director/13015/103473669088"
+      },
+      "sitemap:https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597088": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "pc prime equities analyst",
+        "url": "https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597088"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597440": {
         "decision": "reject",
@@ -29217,6 +29239,14 @@
         "rule": null,
         "title": "product owner avp",
         "url": "https://search.jobs.barclays/job/chennai/product-owner-avp/13015/104465752592"
+      },
+      "sitemap:https://search.jobs.barclays/job/chennai/product-owner-vp/13015/104686564048": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "product owner vp",
+        "url": "https://search.jobs.barclays/job/chennai/product-owner-vp/13015/104686564048"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/senior-business-analyst/13015/104465755888": {
         "closed": "2026-12-15",
@@ -29313,6 +29343,7 @@
         "url": "https://search.jobs.barclays/job/chennai/vp-planning-and-finance-transformation/13015/104377345952"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/vp-stress-testing/13015/104335174352": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29378,6 +29409,7 @@
         "url": "https://search.jobs.barclays/job/douglas/customer-service-advisor/13015/70596419040"
       },
       "sitemap:https://search.jobs.barclays/job/douglas/senior-customer-service-advisor/13015/82941230688": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29554,6 +29586,14 @@
         "rule": null,
         "title": "2027 compliance analyst higher apprenticeship programme glasgow",
         "url": "https://search.jobs.barclays/job/glasgow/2027-compliance-analyst-higher-apprenticeship-programme-glasgow/13015/100411086160"
+      },
+      "sitemap:https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-graduate-programme-glasgow/13015/104686572656": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "2027 customer and digital data science graduate programme glasgow",
+        "url": "https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-graduate-programme-glasgow/13015/104686572656"
       },
       "sitemap:https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-summer-internship-programme-glasgow/13015/104361596960": {
         "decision": "baseline",
@@ -29771,6 +29811,14 @@
         "title": "transaction monitoring quality assurance team leader corporate private bank and wealth avp",
         "url": "https://search.jobs.barclays/job/glasgow/transaction-monitoring-quality-assurance-team-leader-corporate-private-bank-and-wealth-avp/13015/104434275200"
       },
+      "sitemap:https://search.jobs.barclays/job/glasgow/xdp-architect/13015/100491317440": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "xdp architect",
+        "url": "https://search.jobs.barclays/job/glasgow/xdp-architect/13015/100491317440"
+      },
       "sitemap:https://search.jobs.barclays/job/glasgow/xdp-data-architect/13015/100491317904": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -29860,7 +29908,16 @@
         "title": "wealth planner wealth management",
         "url": "https://search.jobs.barclays/job/greater-manchester/wealth-planner-wealth-management/13015/91713320496"
       },
+      "sitemap:https://search.jobs.barclays/job/gurugram/analyst-impairment-reporting/13015/104686568944": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "analyst impairment reporting",
+        "url": "https://search.jobs.barclays/job/gurugram/analyst-impairment-reporting/13015/104686568944"
+      },
       "sitemap:https://search.jobs.barclays/job/gurugram/avp-change-demand-manager/13015/104465758576": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29877,6 +29934,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/avp-salesforce-coe/13015/104335169888"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/data-scientist/13015/98815634656": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -29918,6 +29976,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/fcs-senior-analyst/13015/104673993968"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/marketing-manager/13015/104074468480": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -29933,7 +29992,16 @@
         "title": "personal banker",
         "url": "https://search.jobs.barclays/job/gurugram/personal-banker/13015/99719476368"
       },
+      "sitemap:https://search.jobs.barclays/job/gurugram/product-owner-vp/13015/104686564704": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "product owner vp",
+        "url": "https://search.jobs.barclays/job/gurugram/product-owner-vp/13015/104686564704"
+      },
       "sitemap:https://search.jobs.barclays/job/gurugram/vp-liquidity-methodology-implementation/13015/101304497616": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -30177,6 +30245,14 @@
         "title": "avp data security senior analyst",
         "url": "https://search.jobs.barclays/job/knutsford/avp-data-security-senior-analyst/13015/104602367552"
       },
+      "sitemap:https://search.jobs.barclays/job/knutsford/biso-group-control/13015/98706365040": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "biso group control",
+        "url": "https://search.jobs.barclays/job/knutsford/biso-group-control/13015/98706365040"
+      },
       "sitemap:https://search.jobs.barclays/job/knutsford/caching-sre-lead/13015/102251849904": {
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
@@ -30208,6 +30284,14 @@
         "rule": null,
         "title": "cryptography operations engineer",
         "url": "https://search.jobs.barclays/job/knutsford/cryptography-operations-engineer/13015/98232546544"
+      },
+      "sitemap:https://search.jobs.barclays/job/knutsford/devops-engineer/13015/100812843664": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Knutsford, United Kingdom",
+        "rule": "location",
+        "title": "DevOps Engineer",
+        "url": "https://search.jobs.barclays/job/knutsford/devops-engineer/13015/100812843664"
       },
       "sitemap:https://search.jobs.barclays/job/knutsford/end-user-device-product-owner/13015/102166834688": {
         "decision": "baseline",
@@ -30418,6 +30502,7 @@
         "url": "https://search.jobs.barclays/job/london/client-data-and-engineering-group-summer-internship-programme-2027-london/13015/102040060528"
       },
       "sitemap:https://search.jobs.barclays/job/london/credit-risk-strategy-analyst/13015/104465759616": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -30693,6 +30778,14 @@
         "title": "quantitative finance associate off cycle internship programme 2027 london",
         "url": "https://search.jobs.barclays/job/london/quantitative-finance-associate-off-cycle-internship-programme-2027-london/13015/100174976080"
       },
+      "sitemap:https://search.jobs.barclays/job/london/risk-decisioning-engineering-lead-barclaycard-payments-bpl/13015/103869023424": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "London, United Kingdom; Northampton, England, United Kingdom",
+        "rule": "location",
+        "title": "Risk Decisioning Engineering Lead - Barclaycard Payments - BPL",
+        "url": "https://search.jobs.barclays/job/london/risk-decisioning-engineering-lead-barclaycard-payments-bpl/13015/103869023424"
+      },
       "sitemap:https://search.jobs.barclays/job/london/sales-trading-and-structuring-off-cycle-internship-programme-2027-london/13015/100397233712": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -30748,6 +30841,14 @@
         "rule": null,
         "title": "senior security engineer ciam xdp",
         "url": "https://search.jobs.barclays/job/london/senior-security-engineer-ciam-xdp/13015/102027105248"
+      },
+      "sitemap:https://search.jobs.barclays/job/london/senior-technical-business-analyst-in-structured-products-technology/13015/102556760944": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior technical business analyst in structured products technology",
+        "url": "https://search.jobs.barclays/job/london/senior-technical-business-analyst-in-structured-products-technology/13015/102556760944"
       },
       "sitemap:https://search.jobs.barclays/job/london/senior-wealth-planner-wealth-management/13015/90918025136": {
         "decision": "baseline",
@@ -30888,6 +30989,7 @@
         "url": "https://search.jobs.barclays/job/mumbai/analyst-financial-control/13015/102844619344"
       },
       "sitemap:https://search.jobs.barclays/job/mumbai/analyst-travel-expenses-and-coupa/13015/103693283904": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -30904,6 +31006,7 @@
         "url": "https://search.jobs.barclays/job/mumbai/assistant-vice-president-corporate-banking-business-oversight-compliance-barclays-bank-india/13015/100442636208"
       },
       "sitemap:https://search.jobs.barclays/job/mumbai/avp-tax/13015/102166836016": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -30918,6 +31021,14 @@
         "rule": null,
         "title": "ba4 equity research",
         "url": "https://search.jobs.barclays/job/mumbai/ba4-equity-research/13015/94524504832"
+      },
+      "sitemap:https://search.jobs.barclays/job/mumbai/counterparty-credit-risk-manager-vp/13015/104686570704": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "counterparty credit risk manager vp",
+        "url": "https://search.jobs.barclays/job/mumbai/counterparty-credit-risk-manager-vp/13015/104686570704"
       },
       "sitemap:https://search.jobs.barclays/job/mumbai/director/13015/67977039056": {
         "decision": "baseline",
@@ -31000,7 +31111,6 @@
         "url": "https://search.jobs.barclays/job/new-delhi/director/13015/67977038256"
       },
       "sitemap:https://search.jobs.barclays/job/new-york/associate-project-finance/13015/104319021520": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -31163,7 +31273,6 @@
         "url": "https://search.jobs.barclays/job/new-york/internal-audit-avp-treasury-and-financial-risk/13015/98066360784"
       },
       "sitemap:https://search.jobs.barclays/job/new-york/investment-banking-leveraged-finance-healthcare-vp/13015/104403140704": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -31269,6 +31378,7 @@
         "url": "https://search.jobs.barclays/job/new-york/senior-developer-qis-technology/13015/99805099120"
       },
       "sitemap:https://search.jobs.barclays/job/new-york/senior-developer-qis-technology/13015/99805099424": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -31366,6 +31476,14 @@
         "title": "vp transaction banking product manager",
         "url": "https://search.jobs.barclays/job/new-york/vp-transaction-banking-product-manager/13015/100128634624"
       },
+      "sitemap:https://search.jobs.barclays/job/noida/avp-process-excellence-and-systems-change/13015/97821682144": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "avp process excellence and systems change",
+        "url": "https://search.jobs.barclays/job/noida/avp-process-excellence-and-systems-change/13015/97821682144"
+      },
       "sitemap:https://search.jobs.barclays/job/noida/control-business-partner/13015/104465754640": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -31393,6 +31511,7 @@
         "url": "https://search.jobs.barclays/job/noida/kyc-onboarding-analyst/13015/104643988960"
       },
       "sitemap:https://search.jobs.barclays/job/noida/liquidity-risk-reporting-assistant-vice-president/13015/104335174864": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -31611,6 +31730,14 @@
         "title": "automation software engineering",
         "url": "https://search.jobs.barclays/job/prague/automation-software-engineering/13015/103521810464"
       },
+      "sitemap:https://search.jobs.barclays/job/prague/avp-site-reliability-engineer/13015/103521810464": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Prague, Czechia",
+        "rule": "location",
+        "title": "AVP - Site Reliability Engineer",
+        "url": "https://search.jobs.barclays/job/prague/avp-site-reliability-engineer/13015/103521810464"
+      },
       "sitemap:https://search.jobs.barclays/job/prague/credit-quantitative-developer/13015/96259800640": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -31676,6 +31803,7 @@
         "url": "https://search.jobs.barclays/job/prague/quantitative-developer/13015/104103156048"
       },
       "sitemap:https://search.jobs.barclays/job/prague/release-train-engineer/13015/104348333728": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -31764,7 +31892,6 @@
         "url": "https://search.jobs.barclays/job/pune/analyst-macro-product-control/13015/104305597344"
       },
       "sitemap:https://search.jobs.barclays/job/pune/analyst/13015/104348344320": {
-        "closed": "2026-12-16",
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "",
@@ -31967,6 +32094,7 @@
         "url": "https://search.jobs.barclays/job/pune/data-developer/13015/104420701280"
       },
       "sitemap:https://search.jobs.barclays/job/pune/data-developer/13015/104420701296": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32212,6 +32340,7 @@
         "url": "https://search.jobs.barclays/job/pune/full-stack-java-designer-developer/13015/92548525312"
       },
       "sitemap:https://search.jobs.barclays/job/pune/fullstack-developer/13015/99675202736": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32252,6 +32381,7 @@
         "url": "https://search.jobs.barclays/job/pune/head-of-engineering-commercial-issuing-onboarding/13015/104657874800"
       },
       "sitemap:https://search.jobs.barclays/job/pune/ifc-service-engineer/13015/99119336960": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32277,6 +32407,7 @@
         "url": "https://search.jobs.barclays/job/pune/journey-optimization-analyst/13015/84123187088"
       },
       "sitemap:https://search.jobs.barclays/job/pune/kyc-senior-analyst/13015/104132089200": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32285,6 +32416,7 @@
         "url": "https://search.jobs.barclays/job/pune/kyc-senior-analyst/13015/104132089200"
       },
       "sitemap:https://search.jobs.barclays/job/pune/large-holdings-business-analyst/13015/89549617632": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32407,6 +32539,7 @@
         "url": "https://search.jobs.barclays/job/pune/pc-equities-analyst/13015/103213601600"
       },
       "sitemap:https://search.jobs.barclays/job/pune/personal-banker/13015/99719476320": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32446,6 +32579,14 @@
         "rule": "fuzzy",
         "title": "Product Engineer \u2013 Tenant",
         "url": "https://search.jobs.barclays/job/pune/product-engineer-tenant/13015/96159990880"
+      },
+      "sitemap:https://search.jobs.barclays/job/pune/product-owner-avp/13015/104686564112": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "product owner avp",
+        "url": "https://search.jobs.barclays/job/pune/product-owner-avp/13015/104686564112"
       },
       "sitemap:https://search.jobs.barclays/job/pune/programme-test-manager/13015/97414398240": {
         "decision": "baseline",
@@ -32663,6 +32804,30 @@
         "title": "software engineer ai",
         "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103987289248"
       },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103999982064": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer - AI",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103999982064"
+      },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104013323568": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer - AI",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104013323568"
+      },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104013323712": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer - AI",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104013323712"
+      },
       "sitemap:https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104434276240": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -32712,6 +32877,22 @@
         "title": "Software Engineer - AI",
         "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104673984896"
       },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686565968": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer - AI",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686565968"
+      },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686566128": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer - AI",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686566128"
+      },
       "sitemap:https://search.jobs.barclays/job/pune/software-engineer-android/13015/99203717008": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -32736,6 +32917,22 @@
         "rule": "fuzzy",
         "title": "Software Engineer - AVP",
         "url": "https://search.jobs.barclays/job/pune/software-engineer-avp/13015/99028209296"
+      },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-mainframe-avp/13015/104686573968": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer \u2013 Mainframe AVP",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-mainframe-avp/13015/104686573968"
+      },
+      "sitemap:https://search.jobs.barclays/job/pune/software-engineer-mainframe-ba4/13015/104686573952": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Pune, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer \u2013 Mainframe BA4",
+        "url": "https://search.jobs.barclays/job/pune/software-engineer-mainframe-ba4/13015/104686573952"
       },
       "sitemap:https://search.jobs.barclays/job/pune/software-engineer-vp/13015/98038730256": {
         "decision": "baseline",
@@ -32827,7 +33024,6 @@
         "url": "https://search.jobs.barclays/job/pune/test-automation-engineer/13015/102501201584"
       },
       "sitemap:https://search.jobs.barclays/job/pune/toolchain-enablement-manager/13015/103680415904": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32844,6 +33040,7 @@
         "url": "https://search.jobs.barclays/job/pune/utif-senior-full-stack-developer/13015/103521809840"
       },
       "sitemap:https://search.jobs.barclays/job/pune/vice-president-product-control/13015/104434281168": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -33023,6 +33220,7 @@
         "url": "https://search.jobs.barclays/job/singapore/international-partners-team-avp/13015/100066887024"
       },
       "sitemap:https://search.jobs.barclays/job/singapore/investment-banking-business-selection-officer/13015/103736853296": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -33127,6 +33325,14 @@
         "title": "wealth planner wealth management",
         "url": "https://search.jobs.barclays/job/southampton/wealth-planner-wealth-management/13015/103793627408"
       },
+      "sitemap:https://search.jobs.barclays/job/st-peter-port/relationship-director-fiduciaries/13015/104686569152": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "relationship director fiduciaries",
+        "url": "https://search.jobs.barclays/job/st-peter-port/relationship-director-fiduciaries/13015/104686569152"
+      },
       "sitemap:https://search.jobs.barclays/job/stafford/personal-banker/13015/92309666080": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -33185,6 +33391,7 @@
         "url": "https://search.jobs.barclays/job/tokyo/ba4-global-markets/13015/103552282272"
       },
       "sitemap:https://search.jobs.barclays/job/tokyo/director-investment-banking-legal/13015/104119413968": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -33256,6 +33463,14 @@
         "title": "investment bank mining associate",
         "url": "https://search.jobs.barclays/job/toronto/investment-bank-mining-associate/13015/104319021728"
       },
+      "sitemap:https://search.jobs.barclays/job/united-kingdom/senior-red-team-operator/13015/98377000944": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior red team operator",
+        "url": "https://search.jobs.barclays/job/united-kingdom/senior-red-team-operator/13015/98377000944"
+      },
       "sitemap:https://search.jobs.barclays/job/whippany/client-service-avp-team-lead/13015/104319018720": {
         "closed": "2026-12-16",
         "decision": "baseline",
@@ -33307,6 +33522,7 @@
         "url": "https://search.jobs.barclays/job/whippany/engineering-lead-vp-data-scientist-and-ai/13015/104493159040"
       },
       "sitemap:https://search.jobs.barclays/job/whippany/engineering-manager-vp/13015/103535695344": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -33315,6 +33531,7 @@
         "url": "https://search.jobs.barclays/job/whippany/engineering-manager-vp/13015/103535695344"
       },
       "sitemap:https://search.jobs.barclays/job/whippany/financial-crime-investigations-avp/13015/104434287888": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35441,6 +35658,14 @@
         "rule": "none",
         "title": "field specialist a",
         "url": "https://careers.chevron.com/job/pecos/field-specialist-a/38138/104308469392"
+      },
+      "sitemap:https://careers.chevron.com/job/perth/senior-manager-hse-environment-australia/38138/104698800064": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior manager hse environment australia",
+        "url": "https://careers.chevron.com/job/perth/senior-manager-hse-environment-australia/38138/104698800064"
       },
       "sitemap:https://careers.chevron.com/job/port-arthur/lead-instrumentation-electrical-and-power-technician-2/38138/104473890944": {
         "decision": "reject",
@@ -46807,6 +47032,14 @@
         "title": "air senior commercial finance manager",
         "url": "http://careers.expediagroup.com/job/air-senior-commercial-finance-manager/london-london-city-of/R-111574/"
       },
+      "sitemap:http://careers.expediagroup.com/job/application-security-engineering-iii/seattle-wa/R-112140/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Seattle, WA, United States",
+        "rule": "location",
+        "title": "Application Security Engineering III",
+        "url": "http://careers.expediagroup.com/job/application-security-engineering-iii/seattle-wa/R-112140/"
+      },
       "sitemap:http://careers.expediagroup.com/job/applied-science-intern-phd-2027-austin-san-jose-seattle/austin-tx/R-110382/": {
         "closed": "2026-12-16",
         "decision": "baseline",
@@ -47042,6 +47275,22 @@
         "rule": null,
         "title": "business operations specialist",
         "url": "http://careers.expediagroup.com/job/business-operations-specialist/seattle-wa/R-109470-1/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/business-resilience-manager/london-london-city-of/R-111990/": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "business resilience manager",
+        "url": "http://careers.expediagroup.com/job/business-resilience-manager/london-london-city-of/R-111990/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/business-resilience-manager/prague-prague/R-111990-1/": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "business resilience manager",
+        "url": "http://careers.expediagroup.com/job/business-resilience-manager/prague-prague/R-111990-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/car-commercial-finance-manager/london-london-city-of/R-111701/": {
         "closed": "2026-12-11",
@@ -47294,7 +47543,6 @@
         "url": "http://careers.expediagroup.com/job/director-crm-lifecycle-marketing/seattle-wa/R-111942/"
       },
       "sitemap:http://careers.expediagroup.com/job/director-data-science-analytics/madrid-madrid/R-111271/": {
-        "closed": "2026-12-12",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -47323,6 +47571,7 @@
         "url": "http://careers.expediagroup.com/job/director-indirect-tax-operations-amp-controversy/seattle-wa/R-110923/"
       },
       "sitemap:http://careers.expediagroup.com/job/director-loyalty-strategy-amp-operations/new-york-ny/R-110968/": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -47330,6 +47579,7 @@
         "url": "http://careers.expediagroup.com/job/director-loyalty-strategy-amp-operations/new-york-ny/R-110968/"
       },
       "sitemap:http://careers.expediagroup.com/job/director-loyalty-strategy-amp-operations/seattle-wa/R-110968-1/": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -47769,6 +48019,14 @@
         "rule": "location",
         "title": "Mobile Engineer II - iOS",
         "url": "http://careers.expediagroup.com/job/mobile-engineer-ii-ios/seattle-wa/R-111883/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/mobile-engineer-ii/austin-tx/R-111960/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "Austin, TX, United States",
+        "rule": "location",
+        "title": "Mobile Engineer II",
+        "url": "http://careers.expediagroup.com/job/mobile-engineer-ii/austin-tx/R-111960/"
       },
       "sitemap:http://careers.expediagroup.com/job/mobile-engineering-intern-2027-london/london-london-city-of/R-110545/": {
         "closed": "2026-12-09",
@@ -48311,6 +48569,7 @@
         "url": "http://careers.expediagroup.com/job/senior-copy-editor/london-london-city-of/R-111307/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-customer-performance-analyst/london-london-city-of/R-111655/": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -48319,6 +48578,7 @@
         "url": "http://careers.expediagroup.com/job/senior-customer-performance-analyst/london-london-city-of/R-111655/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-customer-performance-analyst/seattle-wa/R-111655-1/": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -48352,6 +48612,14 @@
         "title": "senior digital program manager",
         "url": "http://careers.expediagroup.com/job/senior-digital-program-manager/seattle-wa/R-111887/"
       },
+      "sitemap:http://careers.expediagroup.com/job/senior-director-talent-strategy-partner/seattle-wa/R-105627/": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior director talent strategy partner",
+        "url": "http://careers.expediagroup.com/job/senior-director-talent-strategy-partner/seattle-wa/R-105627/"
+      },
       "sitemap:http://careers.expediagroup.com/job/senior-engineering-manager-fintech-b2b-engineering/london-london-city-of/R-111740/": {
         "decision": "dropped",
         "first_seen": "2026-12-10T16:46+00:00",
@@ -48359,6 +48627,14 @@
         "rule": "location",
         "title": "Senior Engineering Manager, Fintech B2B Engineering",
         "url": "http://careers.expediagroup.com/job/senior-engineering-manager-fintech-b2b-engineering/london-london-city-of/R-111740/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-executive-assistant/san-jose-ca/R-112126/": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior executive assistant",
+        "url": "http://careers.expediagroup.com/job/senior-executive-assistant/san-jose-ca/R-112126/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-finance-analyst-cruise/vancouver-british-columbia/R-111113/": {
         "closed": "2026-12-12",
@@ -48391,6 +48667,14 @@
         "rule": null,
         "title": "senior manager applied science",
         "url": "http://careers.expediagroup.com/job/senior-manager-applied-science/london-london-city-of/R-110429/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-manager-applied-science/seattle-wa/R-112125/": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior manager applied science",
+        "url": "http://careers.expediagroup.com/job/senior-manager-applied-science/seattle-wa/R-112125/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-manager-b2b-fp-amp-a/london-london-city-of/R-111327/": {
         "closed": "2026-12-06",
@@ -48675,7 +48959,6 @@
         "url": "http://careers.expediagroup.com/job/senior-product-strategy-manager/seattle-wa/R-111452/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-program-manager-product-delivery/seattle-wa/R-111733/": {
-        "closed": "2026-12-16",
         "decision": "reject",
         "first_seen": "2026-12-12T16:49+00:00",
         "location": "",
@@ -49038,6 +49321,7 @@
         "url": "http://careers.expediagroup.com/job/sr-financial-operations-analyst/springfield-mo/R-111347/"
       },
       "sitemap:http://careers.expediagroup.com/job/sr-manager-tpm/austin-tx/R-111461-1/": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -49046,6 +49330,7 @@
         "url": "http://careers.expediagroup.com/job/sr-manager-tpm/austin-tx/R-111461-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/sr-manager-tpm/chicago-il/R-111461/": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -55822,13 +56107,23 @@
         "url": "https://jobs.intuit.com/job/tallahassee/staff-seo-marketing-manager/27595/104608918880"
       },
       "sitemap:https://jobs.intuit.com/job/texas-city/payroll-tax-operations-and-services-lead-selecttime/27595/100189199856": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
         "title": "payroll tax operations and services lead selecttime",
         "url": "https://jobs.intuit.com/job/texas-city/payroll-tax-operations-and-services-lead-selecttime/27595/100189199856"
       },
+      "sitemap:https://jobs.intuit.com/job/texas-city/payroll-tax-operations-and-services-lead-selecttime/27595/104699109360": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "payroll tax operations and services lead selecttime",
+        "url": "https://jobs.intuit.com/job/texas-city/payroll-tax-operations-and-services-lead-selecttime/27595/104699109360"
+      },
       "sitemap:https://jobs.intuit.com/job/texas-city/payroll-tax-operations-and-services-senior-specialist-selecttime/27595/100345878240": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -67895,6 +68190,14 @@
         "title": "Senior Data Systems Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353311"
       },
+      "oraclecloud:353351": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "India",
+        "rule": "fuzzy",
+        "title": "Senior Manager, Core Infrastructure Engineering",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353351"
+      },
       "oraclecloud:353353": {
         "decision": "near_miss",
         "first_seen": "2026-12-16T03:55+00:00",
@@ -68062,6 +68365,14 @@
         "title": "Senior Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353545"
       },
+      "oraclecloud:353567": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353567"
+      },
       "oraclecloud:353569": {
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
@@ -68182,6 +68493,14 @@
         "rule": "none",
         "title": "Senior Product Manager",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682"
+      },
+      "oraclecloud:353734": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Senior Product Manager",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353734"
       },
       "oraclecloud:353759": {
         "decision": "near_miss",
@@ -76904,6 +77223,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/4ac3c96c-c842-4b53-aadf-10179e2cb1ba"
       },
       "ashby:4acd9663-eeba-41d1-8bd9-6ee6a94e1bf4": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -77106,6 +77426,14 @@
         "rule": null,
         "title": "Senior Solution Engineer",
         "url": "https://jobs.ashbyhq.com/snowflake/598e3053-884a-44b7-88fb-1505838e4097"
+      },
+      "ashby:598fc9c7-9d2d-4b94-8557-80b3cdfd76d3": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "US-CA-Menlo Park; US-WA-Bellevue; CA-Ontario-Toronto",
+        "rule": "location",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3"
       },
       "ashby:5a4332ce-2131-4d7b-b251-956d382fd3da": {
         "decision": "baseline",
@@ -77667,6 +77995,14 @@
         "title": "Senior Software Engineer - Elastic Global Services",
         "url": "https://jobs.ashbyhq.com/snowflake/829e9786-6661-4134-b7cd-aef3bed75c1c"
       },
+      "ashby:834e9f50-cefa-4266-9e86-31da4e52faaa": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "US-CA-Menlo Park",
+        "rule": "location",
+        "title": "Security Technology Field Technician/Installer",
+        "url": "https://jobs.ashbyhq.com/snowflake/834e9f50-cefa-4266-9e86-31da4e52faaa"
+      },
       "ashby:83614d9d-daa6-4a1e-b18e-b02ef6c5a84c": {
         "closed": "2026-12-10",
         "decision": "baseline",
@@ -78176,6 +78512,14 @@
         "rule": null,
         "title": "Senior Solution Engineer",
         "url": "https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82"
+      },
+      "ashby:a6dffda1-3cb0-44da-99c0-f0f8e44b46ed": {
+        "decision": "dropped",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "AU-Sydney; AU-Melbourne",
+        "rule": "location",
+        "title": "Manager, Frontier Engineering",
+        "url": "https://jobs.ashbyhq.com/snowflake/a6dffda1-3cb0-44da-99c0-f0f8e44b46ed"
       },
       "ashby:a7283f1f-152d-4702-ab7e-3377866818d8": {
         "decision": "baseline",
@@ -86995,6 +87339,7 @@
         "url": "https://careers.unilever.com/en/job/buxtehude/mitarbeiter-in-werkslager-d-w-m/34155/99975727904"
       },
       "sitemap:https://careers.unilever.com/en/job/buxtehude/schichtschlosser-in-d-w-m/34155/100976378544": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -87854,6 +88199,7 @@
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/cooking-aids-wm-catman-executive/34155/104317822224"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/coordinacion-de-innovacion-operativa/34155/104191527904": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -87869,7 +88215,6 @@
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/financial-control-analyst/34155/104146027536"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/foods-mexico-finance-business-partner/34155/104308356736": {
-        "closed": "2026-12-09",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -87893,6 +88238,14 @@
         "rule": "none",
         "title": "supply chain business partner foods solutions",
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/supply-chain-business-partner-foods-solutions/34155/104392425776"
+      },
+      "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/supply-chain-finance-analyst/34155/104698731584": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "supply chain finance analyst",
+        "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/supply-chain-finance-analyst/34155/104698731584"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/tax-executive-specialist/34155/103828951584": {
         "closed": "2026-12-14",
@@ -88739,6 +89092,14 @@
         "title": "quality manager cu chi plant",
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/quality-manager-cu-chi-plant/34155/98686095488"
       },
+      "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/scf-assistant-industrial-finance/34155/104704862432": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "scf assistant industrial finance",
+        "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/scf-assistant-industrial-finance/34155/104704862432"
+      },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/senior-managing-supervisor-professional-channel/34155/104371906384": {
         "decision": "reject",
         "first_seen": "2026-12-09T11:08+00:00",
@@ -88834,6 +89195,14 @@
         "rule": "none",
         "title": "associate director tax reporting",
         "url": "https://careers.unilever.com/en/job/hoboken/associate-director-tax-reporting/34155/103468069824"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hoboken/associate-hrbp/34155/104698731568": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "associate hrbp",
+        "url": "https://careers.unilever.com/en/job/hoboken/associate-hrbp/34155/104698731568"
       },
       "sitemap:https://careers.unilever.com/en/job/hoboken/audit-manager-na/34155/104134699520": {
         "decision": "reject",
@@ -89208,6 +89577,7 @@
         "url": "https://careers.unilever.com/en/job/indaiatuba/tecnico-de-laboratorio-fabrica-de-indaiatuba-sp/34155/104662791840"
       },
       "sitemap:https://careers.unilever.com/en/job/indaiatuba/tecnico-de-laboratorio/34155/104092418768": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "none",
@@ -89752,6 +90122,14 @@
         "title": "assistant key account manager dt central",
         "url": "https://careers.unilever.com/en/job/kuala-lumpur/assistant-key-account-manager-dt-central/34155/103454755568"
       },
+      "sitemap:https://careers.unilever.com/en/job/kuala-lumpur/dt-lead-pen-malaysia/34155/104704862256": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "dt lead pen malaysia",
+        "url": "https://careers.unilever.com/en/job/kuala-lumpur/dt-lead-pen-malaysia/34155/104704862256"
+      },
       "sitemap:https://careers.unilever.com/en/job/kuala-lumpur/financial-accountant/34155/103524473824": {
         "closed": "2026-12-06",
         "decision": "baseline",
@@ -90046,11 +90424,20 @@
         "url": "https://careers.unilever.com/en/job/mannheim/mitabeiter-in-warehouse-controlling-and-kommissionierung-d-w-m/34155/104573386352"
       },
       "sitemap:https://careers.unilever.com/en/job/mannheim/mitarbeiter-in-qualitat-d-w-m/34155/103534357472": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "none",
         "title": "mitarbeiter in qualitat d w m",
         "url": "https://careers.unilever.com/en/job/mannheim/mitarbeiter-in-qualitat-d-w-m/34155/103534357472"
+      },
+      "sitemap:https://careers.unilever.com/en/job/mannheim/quality-and-innovation-manager-d-f-m/34155/104698723392": {
+        "decision": "reject",
+        "first_seen": "2026-12-17T03:12+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "quality and innovation manager d f m",
+        "url": "https://careers.unilever.com/en/job/mannheim/quality-and-innovation-manager-d-f-m/34155/104698723392"
       },
       "sitemap:https://careers.unilever.com/en/job/minneapolis/associate-director-beauty-and-wellbeing-target/34155/103534357424": {
         "decision": "baseline",
@@ -90101,6 +90488,7 @@
         "url": "https://careers.unilever.com/en/job/munro/analista-de-visibilidad-trade-marketing/34155/104084188832"
       },
       "sitemap:https://careers.unilever.com/en/job/munro/call-off-material-planner/34155/104146028448": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -90273,7 +90661,6 @@
         "url": "https://careers.unilever.com/en/job/north-rocks/legal-counsel-australia/34155/103515595664"
       },
       "sitemap:https://careers.unilever.com/en/job/north-rocks/media-and-digital-lead/34155/103515595984": {
-        "closed": "2026-12-10",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -90373,6 +90760,7 @@
         "url": "https://careers.unilever.com/en/job/piaui/executivo-de-negocios-criciuma-sc/34155/104002628576"
       },
       "sitemap:https://careers.unilever.com/en/job/piaui/executivo-de-negocios-curitiba-pr/34155/103828952032": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -90404,6 +90792,7 @@
         "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising-porto-alegre-exclusiva-pessoas-com-deficiencia/34155/104638522832"
       },
       "sitemap:https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/100075515184": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "",
@@ -90438,6 +90827,7 @@
         "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/103244407600"
       },
       "sitemap:https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/103739577904": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -90852,6 +91242,7 @@
         "url": "https://careers.unilever.com/en/job/rio-de-janeiro/promotor-de-merchandising/34155/103116881616"
       },
       "sitemap:https://careers.unilever.com/en/job/rio-de-janeiro/promotor-de-merchandising/34155/104681194448": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -90860,6 +91251,7 @@
         "url": "https://careers.unilever.com/en/job/rio-de-janeiro/promotor-de-merchandising/34155/104681194448"
       },
       "sitemap:https://careers.unilever.com/en/job/rio-de-janeiro/promotor-de-merchandising/34155/104689449360": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "",
@@ -91445,6 +91837,7 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/business-services-procurement-assistant-manager-brazil-argentina/34155/104092418720"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/consultor-de-vendas-pleno/34155/102483203968": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -91461,7 +91854,6 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/coordenador-de-controladoria-comercial/34155/104102013536"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/coordenador-fiscal/34155/100629722368": {
-        "closed": "2026-12-16",
         "decision": "reject",
         "first_seen": "2026-12-09T00:03+00:00",
         "location": "",
@@ -91470,6 +91862,7 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/coordenador-fiscal/34155/100629722368"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/especialista-de-tax-indiretos-e-contencioso/34155/104002628272": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -91623,6 +92016,7 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/promotor-de-merchandising/34155/104638522864"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/promotor-de-merchandising/34155/104689449920": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "",
@@ -91631,6 +92025,7 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/promotor-de-merchandising/34155/104689449920"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/promotor-de-merchandising/34155/104689450080": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "",
@@ -91655,6 +92050,7 @@
         "url": "https://careers.unilever.com/en/job/schaffhausen/insurance-and-risk-manager/34155/104689449648"
       },
       "sitemap:https://careers.unilever.com/en/job/simoes-filho/consultor-de-vendas-pleno-grande-salvador/34155/103162068528": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -91703,6 +92099,7 @@
         "url": "https://careers.unilever.com/en/job/solna/nordic-foods-commercial-finance-lead/34155/103679258608"
       },
       "sitemap:https://careers.unilever.com/en/job/solna/nordic-foods-controlling-and-tax-lead/34155/104134699504": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "none",
@@ -91765,6 +92162,7 @@
         "url": "https://careers.unilever.com/en/job/taipei/communications-and-corporate-affairs-manager-taiwan-and-hong-kong/34155/102896049792"
       },
       "sitemap:https://careers.unilever.com/en/job/taipei/management-accountant-cd-operations-taiwan/34155/104146028432": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "none",
@@ -91868,6 +92266,7 @@
         "url": "https://careers.unilever.com/en/job/thayngen/anlagenfuhrer-d-w-m-lebensmittelproduktion/34155/104464599248"
       },
       "sitemap:https://careers.unilever.com/en/job/thayngen/projektingenieur-automation-d-w-m/34155/103515595792": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -92101,6 +92500,7 @@
         "url": "https://careers.unilever.com/en/job/vinhedo/auxiliar-de-movimentacao-de-materiais/34155/104646663712"
       },
       "sitemap:https://careers.unilever.com/en/job/vinhedo/auxiliar-de-movimentacoes-de-materiais/34155/104681194512": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -92117,6 +92517,7 @@
         "url": "https://careers.unilever.com/en/job/vinhedo/banco-de-talentos-auxiliar-de-movimentacao-de-materiais-fabrica-vinhedo-sp/34155/97435468736"
       },
       "sitemap:https://careers.unilever.com/en/job/vinhedo/banco-de-talentos-exclusivo-para-talentos-com-deficiencia-fabrica-vinhedo/34155/99405734848": {
+        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -92147,6 +92548,7 @@
         "url": "https://careers.unilever.com/en/job/vinhedo/coordenador-de-projetos/34155/104002628832"
       },
       "sitemap:https://careers.unilever.com/en/job/vinhedo/coordenador-de-tecnologia-e-inovacao-processos/34155/104436904288": {
+        "closed": "2026-12-17",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",

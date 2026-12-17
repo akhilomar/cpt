@@ -671,3 +671,13 @@
 | 2026-12-16 | Amazon | Business Intel Engineer, GRAM-T Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631371/business-intel-engineer-gram-t-tech) |
 | 2026-12-16 | Apple | Frontend Engineer, BPR | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR) |
 | 2026-12-16 | Apple | Java Application Support Engineer | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200699830-1052/java-application-support-engineer?team=SFTWR) |
+| 2026-12-17 | Barclays | Software Engineer – Mainframe AVP | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-mainframe-avp/13015/104686573968) |
+| 2026-12-17 | Barclays | Software Engineer – Mainframe BA4 | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-mainframe-ba4/13015/104686573952) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686566128) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686565968) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104013323712) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104013323568) |
+| 2026-12-17 | Barclays | Software Engineer - AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103999982064) |
+| 2026-12-17 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353567) |
+| 2026-12-17 | Oracle | Senior Manager, Core Infrastructure Engineering | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353351) |
+| 2026-12-17 | Amazon | Business Intellig Engineer, FBA EU | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10618823/business-intellig-engineer-fba-eu) |
