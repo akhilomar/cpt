@@ -681,3 +681,19 @@
 | 2026-12-17 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353567) |
 | 2026-12-17 | Oracle | Senior Manager, Core Infrastructure Engineering | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353351) |
 | 2026-12-17 | Amazon | Business Intellig Engineer, FBA EU | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10618823/business-intellig-engineer-fba-eu) |
+| 2026-12-17 | PepsiCo | SC Eng Sr Supervisor | Gurugram, India | fuzzy | 76 | [link](https://pepsico.jibeapply.com/jobs/490221) |
+| 2026-12-17 | Chevron | Cost Engineer | Bengaluru, Karnātaka, India | fuzzy | 77 | [link](https://careers.chevron.com/job/bengaluru/cost-engineer/38138/98831637872) |
+| 2026-12-17 | Druva | Senior Staff Software Engineer, Distributed Systems | Pune, Maharashtra, India | fuzzy | 76 | [link](https://www.druva.com/why-druva/explore/careers/jobs/8207141002/?gh_jid=8207141002) |
+| 2026-12-17 | Oracle | Senior Site Reliability Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354197) |
+| 2026-12-17 | Cisco | Software Development Test Engineer - 8 to 12yrs - L2/L3 Networking/SDWAN, Automation, Python | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2030453) |
+| 2026-12-17 | Cisco | Software Engineer- IS-IS, BGP, SR and MPLS- CCIE- 8 + Years | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033001) |
+| 2026-12-17 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031516) |
+| 2026-12-17 | PhonePe | Software Engineer, Backend  (5-7 years) | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008884) |
+| 2026-12-17 | PhonePe | Software Engineer, Backend (7 to 10 years) | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008878) |
+| 2026-12-17 | PhonePe | Software Engineer, Backend (5 to 7 years) | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008872) |
+| 2026-12-17 | Amazon | Data Center Engineering Operations engineer, BOM Infraops | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops) |
+| 2026-12-17 | Amazon | Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops) |
+| 2026-12-17 | Amazon | DCEO Engineer, DCEO, BOM InfraOps | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops) |
+| 2026-12-17 | Amazon | Controls System Engineer, APAC Controls Deployment and Service Team | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631664/controls-system-engineer-apac-controls-deployment-and-service-team) |
+| 2026-12-17 | Amazon | Data Center Engineering Operations Engineer, BOM  DCEO | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo) |
+| 2026-12-17 | Amazon | Reliability & Maintenance Engineer, RME | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10631752/reliability-maintenance-engineer-rme) |
