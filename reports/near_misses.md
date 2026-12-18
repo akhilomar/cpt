@@ -754,3 +754,9 @@
 | 2026-12-17 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632098/support-engineer-amazon-pharmacy-operations) |
 | 2026-12-17 | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632562/software-development-engineer-ii-alexa-excellence) |
 | 2026-12-17 | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632528/software-development-engineer-ii-alexa-excellence) |
+| 2026-12-18 | Barclays | Full Stack Developer | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/full-stack-developer/13015/93906886976) |
+| 2026-12-18 | Barclays | Engineering Excellence Lead | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/engineering-excellence-lead/13015/101647073472) |
+| 2026-12-18 | Oracle | Senior Security Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350417) |
+| 2026-12-18 | Cisco | DevOps Infrastructure Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033530) |
+| 2026-12-18 | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence) |
+| 2026-12-18 | Amazon | Software Development Engineer II, Workplace Productivity | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-workplace-productivity) |

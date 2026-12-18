@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-17 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-18 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -11,27 +11,27 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1074 | 318 |
+| 2026-12-14 | 1121 | 324 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 548 | 140 | 2001 | 3 |
-| Unilever | 492 | 1 | 337 | 6 |
+| Amazon | 554 | 142 | 2007 | 3 |
+| Unilever | 498 | 1 | 328 | 6 |
 | JPMorgan Chase | 260 | 135 | 250 | 5 |
-| Oracle | 259 | 142 | 475 | 3 |
-| Barclays | 133 | 52 | 493 | 1 |
-| Cisco | 132 | 112 | 352 | 1.5 |
+| Oracle | 260 | 143 | 474 | 3 |
+| Barclays | 161 | 54 | 497 | 2.0 |
+| Cisco | 133 | 113 | 353 | 1.5 |
 | American Express | 118 | 23 | 73 | 7.0 |
-| Chevron | 115 | 23 | 121 | 8.0 |
+| Chevron | 116 | 23 | 122 | 8.0 |
+| Intuit | 116 | 7 | 589 | 2.0 |
 | Expedia Group | 115 | 6 | 178 | 4 |
-| Intuit | 112 | 7 | 589 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 67 | 31 | 83 | 6 |
 | Adobe | 56 | 12 | 56 | 3.0 |
 | Goldman Sachs | 47 | 9 | 152 | 8 |
-| PhonePe | 46 | 12 | 185 | 4 |
+| PhonePe | 46 | 12 | 184 | 4 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Apple | 31 | 20 | 207 | 7 |
 | Razorpay | 26 | 3 | 25 | 2 |
@@ -39,33 +39,33 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | PayU | 19 | 5 | 148 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
-| Databricks | 10 | 8 | 693 | - |
+| Databricks | 10 | 8 | 688 | - |
 | Meesho | 10 | 1 | 63 | 7 |
-| Stripe | 10 | 1 | 637 | 4.0 |
-| Bain | 9 | 4 | 103 | 17 |
+| Stripe | 10 | 1 | 635 | 4.0 |
+| Bain | 9 | 4 | 102 | 17 |
 | CRED | 7 | 0 | 12 | 1 |
-| Micron | 7 | 6 | 334 | - |
+| Micron | 7 | 6 | 339 | - |
 | Rubrik | 6 | 2 | 194 | 1 |
 | Snowflake | 6 | 3 | 324 | 1 |
-| Airbnb | 5 | 0 | 122 | 4 |
+| Airbnb | 5 | 0 | 118 | 4 |
 | Druva | 4 | 2 | 16 | 1.0 |
 | 6sense | 3 | 2 | 28 | 2 |
 | Angel One | 3 | 1 | 5 | - |
 | MSCI | 1 | 0 | 18 | - |
 | Thoughtworks | 1 | 1 | 19 | 4 |
-| Amadeus | 0 | 0 | 64 | - |
+| Amadeus | 0 | 0 | 61 | - |
 
 ## Cities, new jobs in 90 days
 
 | city | jobs |
 |---|---|
-| bengaluru | 803 |
-| hyderabad | 282 |
+| bengaluru | 805 |
+| hyderabad | 286 |
 | gurugram | 138 |
 | india (city not given) | 98 |
 | mumbai | 92 |
-| pune | 88 |
-| chennai | 37 |
+| pune | 91 |
+| chennai | 38 |
 | noida | 8 |
 | delhi | 8 |
 | remote india | 4 |
