@@ -760,3 +760,18 @@
 | 2026-12-18 | Cisco | DevOps Infrastructure Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033530) |
 | 2026-12-18 | Amazon | Software Development Engineer II, Alexa Excellence | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence) |
 | 2026-12-18 | Amazon | Software Development Engineer II, Workplace Productivity | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-workplace-productivity) |
+| 2026-12-18 | Druva | Senior Staff Software Engineer | Hyderabad, Andhra Pradesh, India; Hyderabad, India | fuzzy | 80 | [link](https://www.druva.com/why-druva/explore/careers/jobs/8720275002/?gh_jid=8720275002) |
+| 2026-12-18 | Oracle | Principal Systems Software Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345434) |
+| 2026-12-18 | Oracle | Lead Principal Systems Software Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345435) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354524) |
+| 2026-12-18 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354709) |
+| 2026-12-18 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354710) |
+| 2026-12-18 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354712) |
+| 2026-12-18 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354711) |
+| 2026-12-18 | Oracle | Senior Application Solution Developer | HYDERABAD, TELANGANA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354048) |
+| 2026-12-18 | Oracle | Senior Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353099) |
+| 2026-12-18 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031051) |
+| 2026-12-18 | Cisco | Electrical Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2026970) |
+| 2026-12-18 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031054) |
+| 2026-12-18 | Amazon | Software Development Engineer II, Tax Services | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632951/software-development-engineer-ii-tax-services) |
+| 2026-12-18 | Amazon | Software Development Engineer, SW-Device OS | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10578193/software-development-engineer-sw-device-os) |

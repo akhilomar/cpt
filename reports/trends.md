@@ -11,27 +11,27 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1121 | 324 |
+| 2026-12-14 | 1172 | 341 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 554 | 142 | 2007 | 3 |
-| Unilever | 498 | 1 | 328 | 6 |
+| Amazon | 572 | 144 | 2019 | 3.0 |
+| Unilever | 498 | 1 | 317 | 6.0 |
+| Oracle | 273 | 152 | 474 | 3.0 |
 | JPMorgan Chase | 260 | 135 | 250 | 5 |
-| Oracle | 260 | 143 | 474 | 3 |
 | Barclays | 161 | 54 | 497 | 2.0 |
-| Cisco | 133 | 113 | 353 | 1.5 |
-| American Express | 118 | 23 | 73 | 7.0 |
-| Chevron | 116 | 23 | 122 | 8.0 |
-| Intuit | 116 | 7 | 589 | 2.0 |
-| Expedia Group | 115 | 6 | 178 | 4 |
+| Cisco | 136 | 116 | 354 | 1.5 |
+| Expedia Group | 123 | 6 | 173 | 4.0 |
+| American Express | 122 | 24 | 76 | 7 |
+| Chevron | 116 | 23 | 118 | 9 |
+| Intuit | 116 | 7 | 587 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 67 | 31 | 83 | 6 |
-| Adobe | 56 | 12 | 56 | 3.0 |
+| Adobe | 56 | 12 | 55 | 3 |
 | Goldman Sachs | 47 | 9 | 152 | 8 |
-| PhonePe | 46 | 12 | 184 | 4 |
+| PhonePe | 47 | 12 | 185 | 4 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Apple | 31 | 20 | 207 | 7 |
 | Razorpay | 26 | 3 | 25 | 2 |
@@ -39,18 +39,18 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | PayU | 19 | 5 | 148 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
-| Databricks | 10 | 8 | 688 | - |
-| Meesho | 10 | 1 | 63 | 7 |
+| Meesho | 11 | 1 | 64 | 7 |
+| Databricks | 10 | 8 | 679 | - |
 | Stripe | 10 | 1 | 635 | 4.0 |
 | Bain | 9 | 4 | 102 | 17 |
-| CRED | 7 | 0 | 12 | 1 |
-| Micron | 7 | 6 | 339 | - |
-| Rubrik | 6 | 2 | 194 | 1 |
-| Snowflake | 6 | 3 | 324 | 1 |
+| CRED | 8 | 0 | 13 | 1 |
+| Micron | 7 | 6 | 332 | - |
+| Rubrik | 6 | 2 | 193 | 1 |
+| Snowflake | 6 | 3 | 323 | 1 |
 | Airbnb | 5 | 0 | 118 | 4 |
-| Druva | 4 | 2 | 16 | 1.0 |
+| Druva | 5 | 3 | 17 | 1.0 |
+| Angel One | 4 | 2 | 6 | - |
 | 6sense | 3 | 2 | 28 | 2 |
-| Angel One | 3 | 1 | 5 | - |
 | MSCI | 1 | 0 | 18 | - |
 | Thoughtworks | 1 | 1 | 19 | 4 |
 | Amadeus | 0 | 0 | 61 | - |
@@ -59,15 +59,15 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 805 |
-| hyderabad | 286 |
-| gurugram | 138 |
-| india (city not given) | 98 |
-| mumbai | 92 |
-| pune | 91 |
-| chennai | 38 |
+| bengaluru | 827 |
+| hyderabad | 294 |
+| gurugram | 143 |
+| india (city not given) | 100 |
+| mumbai | 95 |
+| pune | 92 |
+| chennai | 39 |
+| delhi | 9 |
 | noida | 8 |
-| delhi | 8 |
 | remote india | 4 |
 | kolkata | 3 |
 
@@ -75,11 +75,11 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | title | times |
 |---|---|
-| Software Engineer | 30 |
-| Senior Platform Software Engineer | 23 |
+| Software Engineer | 32 |
+| Senior Platform Software Engineer | 24 |
 | Software Engineer - AI | 19 |
 | Senior Core Infrastructure Engineer | 14 |
-| Senior Application Software Engineer | 12 |
+| Senior Application Software Engineer | 13 |
 | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
 | Data Engineer | 6 |
 | Senior Software Engineer | 6 |
@@ -93,5 +93,5 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Principal Core Infrastructure Engineer | 4 |
 | Support Engineer 1 | 4 |
 | Software Developer 3 | 4 |
+| Forward Deployed Engineer 2 | 4 |
 | Software Development Engineer 3 | 3 |
-| Software Development Engineer II | 3 |
