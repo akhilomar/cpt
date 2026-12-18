@@ -12,7 +12,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 55,
+    "last_job_count": 56,
     "last_success": "2026-12-18"
   },
   "Airbnb": {
@@ -20,15 +20,15 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 180,
+    "last_job_count": 185,
     "last_success": "2026-12-18"
   },
   "Amadeus": {
     "alerted": null,
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
-    "last_error": "HTTP 429 https://amadeus.wd502.myworkdayjobs.com/wday/cxs/amadeus/jobs/jobs",
-    "last_job_count": 62,
+    "last_error": null,
+    "last_job_count": 61,
     "last_success": "2026-12-18"
   },
   "Amazon": {
@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 2000,
+    "last_job_count": 2003,
     "last_success": "2026-12-18"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 81,
+    "last_job_count": 84,
     "last_success": "2026-12-18"
   },
   "Angel One": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 497,
+    "last_job_count": 512,
     "last_success": "2026-12-18"
   },
   "CRED": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 129,
+    "last_job_count": 130,
     "last_success": "2026-12-18"
   },
   "Cisco": {
@@ -116,7 +116,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 343,
+    "last_job_count": 339,
     "last_success": "2026-12-18"
   },
   "Databricks": {
@@ -124,7 +124,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 752,
+    "last_job_count": 749,
     "last_success": "2026-12-18"
   },
   "Druva": {
@@ -140,7 +140,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 27,
+    "last_job_count": 26,
     "last_success": "2026-12-18"
   },
   "Expedia Group": {
@@ -148,7 +148,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 194,
+    "last_job_count": 181,
     "last_success": "2026-12-18"
   },
   "Goldman Sachs": {
@@ -156,7 +156,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 155,
+    "last_job_count": 154,
     "last_success": "2026-12-18"
   },
   "Intuit": {
@@ -164,12 +164,12 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 616,
+    "last_job_count": 614,
     "last_success": "2026-12-18"
   },
   "JPMorgan Chase": {
     "alerted": "failing",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "last_attempt": "2026-12-18",
     "last_error": "invalid JSON https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
     "last_job_count": 250,
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "last_attempt": "2026-12-18",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -188,7 +188,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 86,
+    "last_job_count": 87,
     "last_success": "2026-12-18"
   },
   "Meesho": {
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 336,
+    "last_job_count": 333,
     "last_success": "2026-12-18"
   },
   "Myntra": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 466,
+    "last_job_count": 468,
     "last_success": "2026-12-18"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "last_attempt": "2026-12-18",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -260,7 +260,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 232,
+    "last_job_count": 234,
     "last_success": "2026-12-18"
   },
   "Samsung Research": {
@@ -288,7 +288,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 741,
+    "last_job_count": 742,
     "last_success": "2026-12-18"
   },
   "Synechron": {
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-18",
     "last_error": null,
-    "last_job_count": 329,
+    "last_job_count": 341,
     "last_success": "2026-12-18"
   },
   "VMware (Broadcom)": {

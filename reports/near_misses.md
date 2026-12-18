@@ -792,3 +792,19 @@
 | 2026-12-18 | Amazon | Senior Software Development Engineer, Prime Video Offers Expansion | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10628367/senior-software-development-engineer-prime-video-offers-expansion) |
 | 2026-12-18 | Amazon | Sr. Business Intelligence Engineer, MX Player (Prime Video) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632958/sr-business-intelligence-engineer-mx-player-prime-video) |
 | 2026-12-18 | Amazon | Front-End Engineer II, Transportation Financial System | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632953/front-end-engineer-ii-transportation-financial-system) |
+| 2026-12-18 | Barclays | Reporting Developer | Chennai, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/chennai/reporting-developer/13015/104770370272) |
+| 2026-12-18 | Barclays | Software Engineer - AI | Bengaluru, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/bengaluru/software-engineer-ai/13015/104305592592) |
+| 2026-12-18 | Amadeus | Software Development Engineer - Full Stack | Bangalore | fuzzy | 76 | [link](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Software-Development-Engineer---Full-Stack_R39284) |
+| 2026-12-18 | Amadeus | Software Development Engineer 3 | Bangalore | fuzzy | 76 | [link](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Software-Development-Engineer-3_R38201) |
+| 2026-12-18 | Oracle | Core Infrastructure Engineer 2 | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354715) |
+| 2026-12-18 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2032557) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633308/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633296/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633311/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633437/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633438/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Amazon Freight | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633439/software-dev-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Software Development Engineer, Alexa Endpoint Experiences | Pune, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences) |
+| 2026-12-18 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) |
+| 2026-12-18 | Amazon | Software Dev Engineer II, Hardware-Technology & Architecture | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626283/software-dev-engineer-ii-hardware-technology-architecture) |
+| 2026-12-18 | Amazon | Software Development Engineer, ESI | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi) |
