@@ -808,3 +808,14 @@
 | 2026-12-18 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) |
 | 2026-12-18 | Amazon | Software Dev Engineer II, Hardware-Technology & Architecture | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10626283/software-dev-engineer-ii-hardware-technology-architecture) |
 | 2026-12-18 | Amazon | Software Development Engineer, ESI | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354491) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354492) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354514) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354348) |
+| 2026-12-18 | Oracle | Senior Manager, Platform Software Engineering | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354346) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354357) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354354) |
+| 2026-12-18 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354347) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354351) |
+| 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354352) |
+| 2026-12-18 | Oracle | Senior Site Reliability Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353615) |
