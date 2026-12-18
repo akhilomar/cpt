@@ -775,3 +775,20 @@
 | 2026-12-18 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2031054) |
 | 2026-12-18 | Amazon | Software Development Engineer II, Tax Services | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632951/software-development-engineer-ii-tax-services) |
 | 2026-12-18 | Amazon | Software Development Engineer, SW-Device OS | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10578193/software-development-engineer-sw-device-os) |
+| 2026-12-18 | Barclays | AI Engineer | Pune, India | fuzzy | 84 | [link](https://search.jobs.barclays/job/pune/ai-engineer/13015/99028209328) |
+| 2026-12-18 | Barclays | Software Engineer AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103767320992) |
+| 2026-12-18 | Micron | SR.INFOSEC ENGINEER - IT CSOC, EIS | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46075374) |
+| 2026-12-18 | Micron | Engineer, IT EIS Observability | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46095068) |
+| 2026-12-18 | Oracle | Senior Security Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345470) |
+| 2026-12-18 | Oracle | Senior Security Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345473) |
+| 2026-12-18 | Oracle | Senior Security Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345477) |
+| 2026-12-18 | Oracle | Support Engineer 2 | India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/347343) |
+| 2026-12-18 | Oracle | Lead Principal Application Solution Developer | HYDERABAD, TELANGANA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353643) |
+| 2026-12-18 | PhonePe | Site Reliability Engineer (1-4years) | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008916) |
+| 2026-12-18 | American Express | Cybersecurity Engineer I | Bengaluru, KA, India | fuzzy | 76 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014545) |
+| 2026-12-18 | American Express | Senior Software Engineer I | Bengaluru, KA, India | fuzzy | 80 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018214) |
+| 2026-12-18 | Amazon | Data Centre Engineering Operations Engineer, Data Centre Engineering Operations (Level 4) | Mumbai, Maharashtra, India | fuzzy | 100 | [link](https://www.amazon.jobs/en/jobs/10631738/data-centre-engineering-operations-engineer-data-centre-engineering-operations-level-4) |
+| 2026-12-18 | Amazon | Machine Learning Engineer II, Amazon Freight | Gurugram, Haryana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight) |
+| 2026-12-18 | Amazon | Senior Software Development Engineer, Prime Video Offers Expansion | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10628367/senior-software-development-engineer-prime-video-offers-expansion) |
+| 2026-12-18 | Amazon | Sr. Business Intelligence Engineer, MX Player (Prime Video) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632958/sr-business-intelligence-engineer-mx-player-prime-video) |
+| 2026-12-18 | Amazon | Front-End Engineer II, Transportation Financial System | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632953/front-end-engineer-ii-transportation-financial-system) |
