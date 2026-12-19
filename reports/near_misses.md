@@ -819,3 +819,8 @@
 | 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354351) |
 | 2026-12-18 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354352) |
 | 2026-12-18 | Oracle | Senior Site Reliability Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353615) |
+| 2026-12-19 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354461) |
+| 2026-12-19 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354523) |
+| 2026-12-19 | Oracle | Senior Site Reliability Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353605) |
+| 2026-12-19 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353546) |
+| 2026-12-19 | Cisco | Senior Security Solutions Engineer – Splunk | New Delhi, Delhi, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033217) |

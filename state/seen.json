@@ -1942,7 +1942,6 @@
         "url": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303"
       },
       "greenhouse:8271903": {
-        "closed": "2026-12-12",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -2564,6 +2563,7 @@
         "url": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363"
       },
       "greenhouse:8367440": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-18T18:21+00:00",
         "location": "San Francisco, United States",
@@ -2572,6 +2572,7 @@
         "url": "https://careers.airbnb.com/positions/8367440?gh_jid=8367440"
       },
       "greenhouse:8367604": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-18T18:21+00:00",
         "location": "San Francisco, United States",
@@ -3360,6 +3361,7 @@
         "url": "https://careers.airbnb.com/positions/8495472?gh_jid=8495472"
       },
       "greenhouse:8495674": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "San Francisco, CA; San Francisco, United States",
@@ -3681,6 +3683,7 @@
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Irving-Texas/Functional-Architect_R35040"
       },
       "workday:R35419-1": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Pune",
@@ -4026,6 +4029,7 @@
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bogota/Data-Solutions-Implementation-Specialist_R38539"
       },
       "workday:R38609": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Valencia (FWK)",
@@ -37940,6 +37944,14 @@
         "title": "decision analyst",
         "url": "https://careers.chevron.com/job/caracas/decision-analyst/38138/104722429712"
       },
+      "sitemap:https://careers.chevron.com/job/caracas/hr-operations-intern/38138/104773093520": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "hr operations intern",
+        "url": "https://careers.chevron.com/job/caracas/hr-operations-intern/38138/104773093520"
+      },
       "sitemap:https://careers.chevron.com/job/carlsbad/field-specialist-a/38138/104092530016": {
         "closed": "2026-12-17",
         "decision": "reject",
@@ -38034,6 +38046,14 @@
         "title": "drill site representative",
         "url": "https://careers.chevron.com/job/greeley/drill-site-representative/38138/104722429824"
       },
+      "sitemap:https://careers.chevron.com/job/greeley/senior-drill-site-representative/38138/104773094240": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior drill site representative",
+        "url": "https://careers.chevron.com/job/greeley/senior-drill-site-representative/38138/104773094240"
+      },
       "sitemap:https://careers.chevron.com/job/guatemala-city/specialist-marketing-cca-lubes/38138/103476543664": {
         "closed": "2026-12-06",
         "decision": "baseline",
@@ -38121,7 +38141,6 @@
         "url": "https://careers.chevron.com/job/houston/bpf-portfolio-lead-corporate-organizations/38138/104596856448"
       },
       "sitemap:https://careers.chevron.com/job/houston/business-analyst-shale-and-tight/38138/102655987600": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -38135,6 +38154,14 @@
         "rule": null,
         "title": "business consultant cng and rng",
         "url": "https://careers.chevron.com/job/houston/business-consultant-cng-and-rng/38138/103433214512"
+      },
+      "sitemap:https://careers.chevron.com/job/houston/compliance-analyst-global-privacy-office/38138/104773094112": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "compliance analyst global privacy office",
+        "url": "https://careers.chevron.com/job/houston/compliance-analyst-global-privacy-office/38138/104773094112"
       },
       "sitemap:https://careers.chevron.com/job/houston/cs-and-l-pipeline-scheduler/38138/103731034000": {
         "closed": "2026-12-06",
@@ -38207,6 +38234,14 @@
         "rule": "none",
         "title": "global category manager rigs",
         "url": "https://careers.chevron.com/job/houston/global-category-manager-rigs/38138/104638383504"
+      },
+      "sitemap:https://careers.chevron.com/job/houston/gsat-natural-gas-trader-rng/38138/104773094256": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "gsat natural gas trader rng",
+        "url": "https://careers.chevron.com/job/houston/gsat-natural-gas-trader-rng/38138/104773094256"
       },
       "sitemap:https://careers.chevron.com/job/houston/lead-data-solution-architect/38138/104722429776": {
         "decision": "reject",
@@ -38309,6 +38344,14 @@
         "rule": "none",
         "title": "senior scada specialist",
         "url": "https://careers.chevron.com/job/houston/senior-scada-specialist/38138/104638383152"
+      },
+      "sitemap:https://careers.chevron.com/job/houston/shipyard-superintendent/38138/104782408256": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "shipyard superintendent",
+        "url": "https://careers.chevron.com/job/houston/shipyard-superintendent/38138/104782408256"
       },
       "sitemap:https://careers.chevron.com/job/houston/tax-counsel-senior-tax-counsel/38138/102852183024": {
         "closed": "2026-12-08",
@@ -38436,6 +38479,7 @@
         "url": "https://careers.chevron.com/job/makati-city/cash-applications-analyst-dayshift/38138/104281762864"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/cash-applications-analyst-night-shift/38138/103055298112": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -38443,6 +38487,7 @@
         "url": "https://careers.chevron.com/job/makati-city/cash-applications-analyst-night-shift/38138/103055298112"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/cash-applications-analyst-night-shift/38138/103103580096": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -38450,6 +38495,7 @@
         "url": "https://careers.chevron.com/job/makati-city/cash-applications-analyst-night-shift/38138/103103580096"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/cash-applications-analyst-night-shift/38138/103103580112": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -38575,6 +38621,7 @@
         "url": "https://careers.chevron.com/job/makati-city/it-systems-analyst/38138/104291644608"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/payroll-accounting-analyst/38138/104108310848": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -38582,6 +38629,7 @@
         "url": "https://careers.chevron.com/job/makati-city/payroll-accounting-analyst/38138/104108310848"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/payroll-operations-analyst/38138/103845109584": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -38589,6 +38637,7 @@
         "url": "https://careers.chevron.com/job/makati-city/payroll-operations-analyst/38138/103845109584"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/payroll-operations-analyst/38138/104108310816": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -38619,6 +38668,7 @@
         "url": "https://careers.chevron.com/job/makati-city/project-manager/38138/103495758096"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/retail-accounting-analyst/38138/104018326576": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-01T10:10+00:00",
         "rule": "none",
@@ -38725,6 +38775,7 @@
         "url": "https://careers.chevron.com/job/makati-city/technical-lead-sap-integration/38138/100330373584"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/us-payroll-tax-analyst/38138/104108310784": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -38738,6 +38789,14 @@
         "rule": null,
         "title": "us tax analyst",
         "url": "https://careers.chevron.com/job/makati-city/us-tax-analyst/38138/103798775424"
+      },
+      "sitemap:https://careers.chevron.com/job/maracaibo/hse-process-safety-analyst/38138/104773093952": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "hse process safety analyst",
+        "url": "https://careers.chevron.com/job/maracaibo/hse-process-safety-analyst/38138/104773093952"
       },
       "sitemap:https://careers.chevron.com/job/maracaibo/hse-project-analyst/38138/104638384032": {
         "decision": "reject",
@@ -38818,6 +38877,14 @@
         "rule": "none",
         "title": "drill site representative",
         "url": "https://careers.chevron.com/job/midland/drill-site-representative/38138/104102066800"
+      },
+      "sitemap:https://careers.chevron.com/job/midland/drill-site-representative/38138/104773094224": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "drill site representative",
+        "url": "https://careers.chevron.com/job/midland/drill-site-representative/38138/104773094224"
       },
       "sitemap:https://careers.chevron.com/job/midland/land-analyst/38138/102915371792": {
         "closed": "2026-12-06",
@@ -39028,7 +39095,6 @@
         "url": "https://careers.chevron.com/job/san-ramon/ordinary-seaman/38138/93767313424"
       },
       "sitemap:https://careers.chevron.com/job/san-ramon/third-assistant-engineer/38138/102637410848": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -42731,6 +42797,14 @@
         "title": "Mechanical Engineer",
         "url": "https://careers.cisco.com/global/en/job/2033080"
       },
+      "phenom:2033217": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "New Delhi, Delhi, India",
+        "rule": "fuzzy",
+        "title": "Senior Security Solutions Engineer \u2013 Splunk",
+        "url": "https://careers.cisco.com/global/en/job/2033217"
+      },
       "phenom:2033370": {
         "decision": "near_miss",
         "first_seen": "2026-12-09T11:08+00:00",
@@ -46242,6 +46316,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8700402002"
       },
       "greenhouse:8701065002": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -47528,6 +47603,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8867686002"
       },
       "greenhouse:8869088002": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -49816,6 +49892,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982643002"
       },
       "greenhouse:8984329002": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "West Coast - United States; San Francisco, California",
@@ -54873,6 +54950,7 @@
         "url": "https://jobs.intuit.com/job/atlanta/senior-customer-experience-operations-professional-payroll-tax-operations/27595/104645833360"
       },
       "sitemap:https://jobs.intuit.com/job/atlanta/senior-manager-mid-market-business-development/27595/104312136896": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -54932,7 +55010,16 @@
         "title": "staff manager aml operations",
         "url": "https://jobs.intuit.com/job/atlanta/staff-manager-aml-operations/27595/99398508256"
       },
+      "sitemap:https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "account management senior associate hunter",
+        "url": "https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304"
+      },
       "sitemap:https://jobs.intuit.com/job/austin/account-management-senior-associate/27595/104729650304": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "",
@@ -59257,6 +59344,14 @@
         "title": "executive assistant business partner 2 eabp2 people and places",
         "url": "https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-2-eabp2-people-and-places/27595/104312136800"
       },
+      "sitemap:https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-finance/27595/104784874000": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "executive assistant business partner finance",
+        "url": "https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-finance/27595/104784874000"
+      },
       "sitemap:https://jobs.intuit.com/job/san-diego/fintech-revenue-lead-accountant/27595/102922577168": {
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
@@ -59970,6 +60065,14 @@
         "rule": null,
         "title": "staff workforce planning analyst",
         "url": "https://jobs.intuit.com/job/san-diego/staff-workforce-planning-analyst/27595/102055626720"
+      },
+      "sitemap:https://jobs.intuit.com/job/san-diego/strategic-staff-program-manager-customer-success-platform/27595/104784874016": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "strategic staff program manager customer success platform",
+        "url": "https://jobs.intuit.com/job/san-diego/strategic-staff-program-manager-customer-success-platform/27595/104784874016"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128": {
         "decision": "baseline",
@@ -75411,6 +75514,14 @@
         "title": "Senior Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353545"
       },
+      "oraclecloud:353546": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353546"
+      },
       "oraclecloud:353567": {
         "decision": "near_miss",
         "first_seen": "2026-12-17T03:12+00:00",
@@ -75426,6 +75537,14 @@
         "rule": "fuzzy",
         "title": "Senior Application Solution Developer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353569"
+      },
+      "oraclecloud:353605": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353605"
       },
       "oraclecloud:353611": {
         "decision": "near_miss",
@@ -75913,6 +76032,14 @@
         "title": "Core Infrastructure Engineer 2",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354458"
       },
+      "oraclecloud:354461": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "BENGALURU, KARNATAKA, India; India",
+        "rule": "fuzzy",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354461"
+      },
       "oraclecloud:354469": {
         "decision": "reject",
         "first_seen": "2026-12-18T18:21+00:00",
@@ -76017,6 +76144,14 @@
         "title": "Senior Principal Consultant",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354515"
       },
+      "oraclecloud:354523": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "BENGALURU, KARNATAKA, India; India",
+        "rule": "fuzzy",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354523"
+      },
       "oraclecloud:354524": {
         "decision": "near_miss",
         "first_seen": "2026-12-18T06:29+00:00",
@@ -76064,6 +76199,22 @@
         "rule": "fuzzy",
         "title": "Core Infrastructure Engineer 2",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354715"
+      },
+      "oraclecloud:354742": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Project Manager 3 - Ops",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354742"
+      },
+      "oraclecloud:354744": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Project Manager 3 - Ops",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354744"
       }
     }
   },
@@ -86029,6 +86180,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/9303d19f-cf79-4ec3-a071-23130e0f76d4"
       },
       "ashby:9321b73a-1bc9-41d2-96fb-d4ec1818f046": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -87130,6 +87282,14 @@
         "title": "Staff Research Scientist, AI Agents & LLMs",
         "url": "https://jobs.ashbyhq.com/snowflake/deaebf03-4681-417b-a870-648d0d6a2a94"
       },
+      "ashby:dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d": {
+        "decision": "dropped",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "US-NY-New York",
+        "rule": "location",
+        "title": "Workplace Coordinator",
+        "url": "https://jobs.ashbyhq.com/snowflake/dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d"
+      },
       "ashby:e093b7c6-3c7a-47ce-860c-7c65a6f56b8d": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -88079,6 +88239,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=7742552"
       },
       "greenhouse:7747640": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-09T00:03+00:00",
         "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada; US",
@@ -96373,6 +96534,22 @@
         "title": "foods mexico finance business partner",
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/foods-mexico-finance-business-partner/34155/104308356736"
       },
+      "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/head-of-c-and-ca-mexico/34155/104782330304": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "head of c and ca mexico",
+        "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/head-of-c-and-ca-mexico/34155/104782330304"
+      },
+      "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/maizena-mexico-brand-assistant/34155/104782330128": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "maizena mexico brand assistant",
+        "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/maizena-mexico-brand-assistant/34155/104782330128"
+      },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/mexico-corporate-affairs-specialist/34155/104146027264": {
         "closed": "2026-12-16",
         "decision": "reject",
@@ -96380,6 +96557,14 @@
         "rule": "none",
         "title": "mexico corporate affairs specialist",
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/mexico-corporate-affairs-specialist/34155/104146027264"
+      },
+      "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/senior-legal-counsel-mexico/34155/104782330720": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior legal counsel mexico",
+        "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/senior-legal-counsel-mexico/34155/104782330720"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/supply-chain-business-partner-foods-solutions/34155/104392425776": {
         "closed": "2026-12-16",
@@ -98104,6 +98289,14 @@
         "title": "mechanical maintenance technician",
         "url": "https://careers.unilever.com/en/job/jeddah/mechanical-maintenance-technician/34155/103952363040"
       },
+      "sitemap:https://careers.unilever.com/en/job/jefferson-city/associate-maintenance-manager-jefferson-city/34155/104454394320": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "associate maintenance manager jefferson city",
+        "url": "https://careers.unilever.com/en/job/jefferson-city/associate-maintenance-manager-jefferson-city/34155/104454394320"
+      },
       "sitemap:https://careers.unilever.com/en/job/jefferson-city/automation-and-controls-specialist-2nd-shift/34155/99415495936": {
         "closed": "2026-12-12",
         "decision": "baseline",
@@ -98161,6 +98354,7 @@
         "url": "https://careers.unilever.com/en/job/jefferson-city/logistics-operator-material-handler-12-hour-days-2-2-3-schedule/34155/92055990016"
       },
       "sitemap:https://careers.unilever.com/en/job/jefferson-city/maintenance-supervisor/34155/104454394320": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -98799,6 +98993,14 @@
         "title": "quality and innovation manager d f m",
         "url": "https://careers.unilever.com/en/job/mannheim/quality-and-innovation-manager-d-f-m/34155/104698723392"
       },
+      "sitemap:https://careers.unilever.com/en/job/medellin/key-account-tradicional-antioquia/34155/104782330400": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "key account tradicional antioquia",
+        "url": "https://careers.unilever.com/en/job/medellin/key-account-tradicional-antioquia/34155/104782330400"
+      },
       "sitemap:https://careers.unilever.com/en/job/mexico-city/business-chef-specialist/34155/104730536320": {
         "decision": "reject",
         "first_seen": "2026-12-17T21:09+00:00",
@@ -98821,6 +99023,14 @@
         "rule": null,
         "title": "associate director beauty and wellbeing target",
         "url": "https://careers.unilever.com/en/job/minneapolis/associate-director-beauty-and-wellbeing-target/34155/103534357424"
+      },
+      "sitemap:https://careers.unilever.com/en/job/monclova/supervisor-de-ventas-ic/34155/103524474064": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "supervisor de ventas ic",
+        "url": "https://careers.unilever.com/en/job/monclova/supervisor-de-ventas-ic/34155/103524474064"
       },
       "sitemap:https://careers.unilever.com/en/job/monterrey/customer-performance-coordinator/34155/104605112496": {
         "decision": "reject",
@@ -99535,6 +99745,14 @@
         "title": "performance and nrm business partner",
         "url": "https://careers.unilever.com/en/job/prague/performance-and-nrm-business-partner/34155/104681193536"
       },
+      "sitemap:https://careers.unilever.com/en/job/puerto-bogota/key-account-tradicional-cundinamarca/34155/104782330528": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "key account tradicional cundinamarca",
+        "url": "https://careers.unilever.com/en/job/puerto-bogota/key-account-tradicional-cundinamarca/34155/104782330528"
+      },
       "sitemap:https://careers.unilever.com/en/job/raeford/facilities-technician-1/34155/101716649088": {
         "closed": "2026-12-12",
         "decision": "baseline",
@@ -100231,6 +100449,14 @@
         "title": "stage 6 mois juriste droit des affaires droit economique",
         "url": "https://careers.unilever.com/en/job/rueil-malmaison/stage-6-mois-juriste-droit-des-affaires-droit-economique/34155/103731227760"
       },
+      "sitemap:https://careers.unilever.com/en/job/rueil-malmaison/tax-manager/34155/104782330672": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T01:39+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "tax manager",
+        "url": "https://careers.unilever.com/en/job/rueil-malmaison/tax-manager/34155/104782330672"
+      },
       "sitemap:https://careers.unilever.com/en/job/salinas-victoria/logistics-coordinator/34155/101081404144": {
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
@@ -100239,7 +100465,6 @@
         "url": "https://careers.unilever.com/en/job/salinas-victoria/logistics-coordinator/34155/101081404144"
       },
       "sitemap:https://careers.unilever.com/en/job/salinas-victoria/packaging-project-engineer/34155/103711965920": {
-        "closed": "2026-12-06",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
