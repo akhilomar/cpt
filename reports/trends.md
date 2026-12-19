@@ -11,21 +11,21 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1335 | 391 |
+| 2026-12-14 | 1393 | 412 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 602 | 160 | 2006 | 3.0 |
-| Unilever | 530 | 1 | 348 | 6 |
-| Oracle | 304 | 173 | 485 | 3.0 |
-| JPMorgan Chase | 260 | 135 | 250 | 5 |
-| Barclays | 180 | 58 | 499 | 1.5 |
+| Amazon | 602 | 160 | 2005 | 3 |
+| Unilever | 530 | 1 | 340 | 6.0 |
+| JPMorgan Chase | 308 | 154 | 271 | 5 |
+| Oracle | 305 | 174 | 483 | 3 |
+| Barclays | 185 | 58 | 487 | 2 |
 | Cisco | 138 | 118 | 340 | 1.0 |
-| American Express | 127 | 26 | 77 | 7.0 |
-| Chevron | 126 | 23 | 118 | 11.5 |
-| Expedia Group | 126 | 6 | 161 | 4 |
+| Expedia Group | 129 | 6 | 163 | 4 |
+| American Express | 128 | 27 | 74 | 7.0 |
+| Chevron | 126 | 23 | 116 | 11.0 |
 | Intuit | 121 | 7 | 587 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 70 | 31 | 87 | 6.0 |
@@ -41,7 +41,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Atlassian | 11 | 3 | 0 | 3 |
 | Meesho | 11 | 1 | 64 | 7 |
 | Stripe | 11 | 1 | 626 | 4 |
-| Databricks | 10 | 8 | 673 | - |
+| Databricks | 10 | 8 | 672 | - |
 | Micron | 10 | 8 | 337 | - |
 | Bain | 9 | 4 | 97 | 17 |
 | CRED | 8 | 0 | 13 | 1 |
@@ -50,8 +50,8 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Airbnb | 5 | 0 | 115 | 4 |
 | Druva | 5 | 3 | 17 | 1.0 |
 | Angel One | 4 | 2 | 6 | - |
-| 6sense | 3 | 2 | 26 | 2 |
-| Amadeus | 2 | 2 | 59 | - |
+| 6sense | 3 | 2 | 27 | - |
+| Amadeus | 2 | 2 | 58 | - |
 | Thoughtworks | 2 | 1 | 20 | 4 |
 | MSCI | 1 | 0 | 18 | - |
 
@@ -59,15 +59,15 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 877 |
-| hyderabad | 314 |
+| bengaluru | 901 |
+| hyderabad | 320 |
 | gurugram | 151 |
-| india (city not given) | 108 |
-| mumbai | 99 |
-| pune | 98 |
-| chennai | 40 |
+| mumbai | 114 |
+| india (city not given) | 110 |
+| pune | 99 |
+| chennai | 41 |
 | delhi | 10 |
-| noida | 8 |
+| noida | 9 |
 | remote india | 4 |
 | kolkata | 3 |
 
@@ -89,9 +89,9 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Senior Software Engineer | 6 |
 | Cloud Engineer | 5 |
 | Lead Software Engineer | 5 |
+| Principal Core Infrastructure Engineer | 5 |
 | Principal Application Software Engineer | 5 |
 | Principal Platform Software Engineer | 5 |
 | Software Development Engineer 3 | 4 |
 | Support Engineer, Amazon Pharmacy Operations | 4 |
-| Principal Core Infrastructure Engineer | 4 |
 | Support Engineer 1 | 4 |
