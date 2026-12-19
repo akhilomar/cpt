@@ -841,3 +841,4 @@
 | 2026-12-19 | JPMorgan Chase | Lead Infrastructure Engineer- Wireless | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815621) |
 | 2026-12-19 | Oracle | Principal Core Infrastructure Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354013) |
 | 2026-12-19 | American Express | Director, Software Engineering - Financial Crimes | Chennai, TN, India | fuzzy | 76 | [link](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017874) |
+| 2026-12-19 | Cisco | Engineering Product Manager / SEO / AEO | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2031135) |

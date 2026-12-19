@@ -4823,6 +4823,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10438468/project-manager-opseng"
       },
       "amazon:10438509": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -5368,6 +5369,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10466038/business-intelligence-manager-cross-border-science-and-analytics"
       },
       "amazon:10466046": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -5976,6 +5978,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10489252/risk-manager-ii-tsi-sci-res-q"
       },
       "amazon:10489638": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -7890,6 +7893,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10537213/applied-scientist-ii-amazon-shipping"
       },
       "amazon:10537250": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -8482,6 +8486,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10554400/team-lead"
       },
       "amazon:10554415": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -9980,7 +9985,6 @@
         "url": "https://www.amazon.jobs/en/jobs/10571493/transportation-representative-transportation-representative"
       },
       "amazon:10571496": {
-        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10333,6 +10337,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10573085/tech-recruiting-manager-global-strategic-sourcing"
       },
       "amazon:10573315": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10745,6 +10750,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10577005/business-intelligence-engineer-i-global-reporting-standards-grs"
       },
       "amazon:10577073": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10853,6 +10859,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10578294/process-lead-alexa-shopping-alexa-shopping"
       },
       "amazon:10578302": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -11088,6 +11095,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10580411/software-development-engineer-iii-associate-experience-amazon-customer-service"
       },
       "amazon:10580498": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14118,6 +14126,14 @@
         "title": "Sr. Product Manager - Technical, Amazon Business",
         "url": "https://www.amazon.jobs/en/jobs/10601873/sr-product-manager-technical-amazon-business"
       },
+      "amazon:10602055": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T14:02+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)",
+        "url": "https://www.amazon.jobs/en/jobs/10602055/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq"
+      },
       "amazon:10602065": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -14267,6 +14283,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10602292/sr-software-development-engineer-fai-asset-creation-tech"
       },
       "amazon:10602294": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14819,6 +14836,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10605163/software-development-manager-aws-dynamodb"
       },
       "amazon:10605169": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -15654,6 +15672,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10608740/immigration-consultant-namer-global-immigration"
       },
       "amazon:10608752": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16200,6 +16219,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10611146/data-center-manager-data-center-operations"
       },
       "amazon:10611147": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17409,6 +17429,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10615167/transportation-representative-transportation-representative"
       },
       "amazon:10615169": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17610,7 +17631,6 @@
         "url": "https://www.amazon.jobs/en/jobs/10615638/growth-manager-amazon-smart-commerce"
       },
       "amazon:10615642": {
-        "closed": "2026-12-12",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17759,6 +17779,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10615697/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc"
       },
       "amazon:10615698": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18110,6 +18131,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility"
       },
       "amazon:10616648": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18970,6 +18992,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10618912/ux-designer-amazon-customer-service"
       },
       "amazon:10618925": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-10T01:43+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -20083,6 +20106,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10622282/sr-program-manager"
       },
       "amazon:10622438": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-09T11:08+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -21535,6 +21559,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10627612/vendor-manager-awipl-awipl"
       },
       "amazon:10627614": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "Pune, Maharashtra, India",
@@ -23357,6 +23382,7 @@
         "url": "https://www.amazon.jobs/en/jobs/3187761/software-development-engineer"
       },
       "amazon:3189321": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23364,6 +23390,7 @@
         "url": "https://www.amazon.jobs/en/jobs/3189321/slp-expert-intl-slp-intl"
       },
       "amazon:3189450": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -24174,7 +24201,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017084"
       },
       "oraclecloud:26017085": {
-        "closed": "2026-12-18",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -37200,7 +37226,6 @@
         "url": "https://careers.chevron.com/job/bangkok/new-packaging-coordinator/38138/104415004304"
       },
       "sitemap:https://careers.chevron.com/job/barcelona/senior-petroleum-engineer/38138/104173359408": {
-        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
@@ -38370,7 +38395,6 @@
         "url": "https://careers.chevron.com/job/houston/sap-mdg-senior-architect/38138/96799252336"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-basin-modeler-and-petroleum-geochemist/38138/104482624496": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -38386,7 +38410,6 @@
         "url": "https://careers.chevron.com/job/houston/senior-business-performance-and-finance-analyst/38138/103524515600"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-deepwater-clastic-stratigrapher/38138/104436939072": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -41133,6 +41156,7 @@
         "url": "https://careers.cisco.com/global/en/job/2029281"
       },
       "phenom:2029291": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -42026,6 +42050,14 @@
         "rule": "fuzzy",
         "title": "Customer Success Engineer",
         "url": "https://careers.cisco.com/global/en/job/2031117"
+      },
+      "phenom:2031135": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T14:02+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Engineering Product Manager | SEO | AEO",
+        "url": "https://careers.cisco.com/global/en/job/2031135"
       },
       "phenom:2031151": {
         "decision": "baseline",
@@ -50925,6 +50957,7 @@
         "url": "http://careers.expediagroup.com/job/applied-scientist-iii-customer-lifetime-value/austin-tx/R-109542/"
       },
       "sitemap:http://careers.expediagroup.com/job/applied-scientist-iii-customer-lifetime-value/austin-tx/R-112044-1/": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -50933,6 +50966,7 @@
         "url": "http://careers.expediagroup.com/job/applied-scientist-iii-customer-lifetime-value/austin-tx/R-112044-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/applied-scientist-iii-customer-lifetime-value/seattle-wa/R-112044/": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -51199,6 +51233,7 @@
         "url": "http://careers.expediagroup.com/job/consumer-insights-manager/seattle-wa/R-111164-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/content-designer-iii/chicago-il/R-111878/": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -52362,6 +52397,7 @@
         "url": "http://careers.expediagroup.com/job/security-engineer-ii/gurgaon-hary-na/R-110931/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-account-manager/honolulu-hi/R-111632/": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -52433,6 +52469,7 @@
         "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/london-london-city-of/R-111563/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/london-london/R-111897-1/": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -52441,6 +52478,7 @@
         "url": "http://careers.expediagroup.com/job/senior-business-programs-manager/london-london/R-111897-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-business-programs-manager/madrid-madrid/R-111897/": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -67489,6 +67527,7 @@
         "url": "https://careers.micron.com/careers/job/40736533"
       },
       "eightfold:40736549": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71374,6 +71413,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346194"
       },
       "oraclecloud:346195": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -72230,6 +72270,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348478"
       },
       "oraclecloud:348485": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -75682,6 +75723,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353124"
       },
       "oraclecloud:353125": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-09T00:03+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -82137,6 +82179,14 @@
         "rule": "none",
         "title": "Coordinator, People Experience",
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008945"
+      },
+      "smartrecruiters:1000000000008968": {
+        "decision": "reject",
+        "first_seen": "2026-12-19T14:02+00:00",
+        "location": "Bengaluru; Karnataka; India",
+        "rule": "none",
+        "title": "State Head \u2013 Mass Premium Business (SmartPod)",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008968"
       }
     }
   },
@@ -88356,6 +88406,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=6348471"
       },
       "greenhouse:6447175": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
