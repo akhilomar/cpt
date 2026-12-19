@@ -1054,6 +1054,7 @@
         "url": "https://careers.adobe.com/us/en/job/R173828"
       },
       "phenom:R173877": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Noida, Uttar Pradesh, India; Gurgaon, Hary\u0101na, India",
@@ -10539,6 +10540,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10575487/associate-retail-process-cmt"
       },
       "amazon:10575489": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23879,6 +23881,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016514"
       },
       "oraclecloud:26016583": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Gurugram, HR, India",
@@ -24008,6 +24011,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016734"
       },
       "oraclecloud:26016736": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -24525,6 +24529,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017300"
       },
       "oraclecloud:26017301": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -24857,6 +24862,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692"
       },
       "oraclecloud:26017694": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "Gurugram, HR, India",
@@ -50596,6 +50602,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-114408"
       },
       "phenom:R-114419": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -61123,6 +61130,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787750"
       },
       "oraclecloud:210787954": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-09T00:03+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -61388,6 +61396,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794397"
       },
       "oraclecloud:210794563": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -62296,6 +62305,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805440"
       },
       "oraclecloud:210805463": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -62420,7 +62430,6 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806694"
       },
       "oraclecloud:210806703": {
-        "closed": "2026-12-09",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -62771,6 +62780,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808231"
       },
       "oraclecloud:210808645": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -62957,6 +62967,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809187"
       },
       "oraclecloud:210809232": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -63088,6 +63099,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809576"
       },
       "oraclecloud:210809585": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -63414,6 +63426,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811103"
       },
       "oraclecloud:210811110": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -63933,6 +63946,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812538"
       },
       "oraclecloud:210812541": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "none",
@@ -64185,6 +64199,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813161"
       },
       "oraclecloud:210813163": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -64217,6 +64232,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813197"
       },
       "oraclecloud:210813199": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -64367,6 +64383,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813933"
       },
       "oraclecloud:210813946": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -64518,6 +64535,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814519"
       },
       "oraclecloud:210814699": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -64659,6 +64677,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815104"
       },
       "oraclecloud:210815107": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -64789,6 +64808,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816227"
       },
       "oraclecloud:210816283": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Noida, Uttar Pradesh, India",
@@ -64806,6 +64826,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816473"
       },
       "oraclecloud:210816474": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -65012,6 +65033,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816918"
       },
       "oraclecloud:210817290": {
+        "closed": "2026-12-19",
         "decision": "near_miss",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -65020,6 +65042,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817290"
       },
       "oraclecloud:210817292": {
+        "closed": "2026-12-19",
         "decision": "accept",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -68884,6 +68907,7 @@
         "url": "https://careers.micron.com/careers/job/44911713"
       },
       "eightfold:44933448": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -69068,6 +69092,7 @@
         "url": "https://careers.micron.com/careers/job/45145701"
       },
       "eightfold:45145734": {
+        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -97138,6 +97163,7 @@
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/foods-mexico-finance-business-partner/34155/104308356736"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/head-of-c-and-ca-mexico/34155/104782330304": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -100226,6 +100252,7 @@
         "url": "https://careers.unilever.com/en/job/plaeng-yao/she-supervisor-gateway/34155/97167710560"
       },
       "sitemap:https://careers.unilever.com/en/job/pondi/assistant-finance-manager/34155/101749518800": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-06T12:34+00:00",
         "rule": "none",

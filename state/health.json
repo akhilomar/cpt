@@ -12,7 +12,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 55,
+    "last_job_count": 54,
     "last_success": "2026-12-19"
   },
   "Airbnb": {
@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 1977,
+    "last_job_count": 1976,
     "last_success": "2026-12-19"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 75,
+    "last_job_count": 71,
     "last_success": "2026-12-19"
   },
   "Angel One": {
@@ -140,7 +140,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 25,
+    "last_job_count": 24,
     "last_success": "2026-12-19"
   },
   "Expedia Group": {
@@ -172,12 +172,12 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 271,
+    "last_job_count": 255,
     "last_success": "2026-12-19"
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 11,
+    "consecutive_failures": 12,
     "last_attempt": "2026-12-19",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 336,
+    "last_job_count": 334,
     "last_success": "2026-12-19"
   },
   "Myntra": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 11,
+    "consecutive_failures": 12,
     "last_attempt": "2026-12-19",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-19",
     "last_error": null,
-    "last_job_count": 345,
+    "last_job_count": 343,
     "last_success": "2026-12-19"
   },
   "VMware (Broadcom)": {

@@ -17,32 +17,32 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 603 | 160 | 1977 | 3.0 |
-| Unilever | 530 | 1 | 340 | 6.0 |
-| JPMorgan Chase | 308 | 154 | 271 | 5 |
+| Amazon | 603 | 160 | 1976 | 3.0 |
+| Unilever | 530 | 1 | 338 | 6.0 |
+| JPMorgan Chase | 308 | 154 | 255 | 5 |
 | Oracle | 305 | 174 | 480 | 3.0 |
 | Barclays | 185 | 58 | 487 | 2 |
 | Cisco | 141 | 121 | 342 | 1.0 |
 | Expedia Group | 129 | 6 | 157 | 4.0 |
-| American Express | 128 | 27 | 75 | 7.0 |
+| American Express | 128 | 27 | 71 | 7.0 |
 | Chevron | 126 | 23 | 116 | 11.0 |
 | Intuit | 121 | 7 | 586 | 1.0 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 70 | 31 | 87 | 6.0 |
-| Adobe | 59 | 12 | 55 | 3 |
+| Adobe | 59 | 12 | 54 | 3.0 |
 | PhonePe | 52 | 13 | 188 | 6 |
 | Goldman Sachs | 51 | 9 | 154 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Apple | 31 | 20 | 202 | 8.0 |
 | Razorpay | 26 | 3 | 25 | 2 |
-| Eli Lilly | 24 | 10 | 25 | 4.5 |
+| Eli Lilly | 24 | 10 | 24 | 4.5 |
 | PayU | 20 | 5 | 147 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
 | Meesho | 11 | 1 | 64 | 7 |
 | Stripe | 11 | 1 | 625 | 4 |
 | Databricks | 10 | 8 | 672 | - |
-| Micron | 10 | 8 | 336 | - |
+| Micron | 10 | 8 | 334 | - |
 | Bain | 9 | 4 | 97 | 17 |
 | CRED | 8 | 0 | 13 | 1 |
 | Rubrik | 8 | 2 | 191 | 1 |
