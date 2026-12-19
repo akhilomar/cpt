@@ -11,22 +11,22 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1396 | 413 |
+| 2026-12-14 | 1398 | 415 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 603 | 160 | 1987 | 3.0 |
+| Amazon | 603 | 160 | 1977 | 3.0 |
 | Unilever | 530 | 1 | 340 | 6.0 |
 | JPMorgan Chase | 308 | 154 | 271 | 5 |
 | Oracle | 305 | 174 | 480 | 3.0 |
 | Barclays | 185 | 58 | 487 | 2 |
-| Cisco | 139 | 119 | 340 | 1.0 |
+| Cisco | 141 | 121 | 342 | 1.0 |
 | Expedia Group | 129 | 6 | 157 | 4.0 |
 | American Express | 128 | 27 | 75 | 7.0 |
-| Chevron | 126 | 23 | 118 | 11.5 |
-| Intuit | 121 | 7 | 587 | 2 |
+| Chevron | 126 | 23 | 116 | 11.0 |
+| Intuit | 121 | 7 | 586 | 1.0 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 70 | 31 | 87 | 6.0 |
 | Adobe | 59 | 12 | 55 | 3 |
@@ -59,7 +59,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 903 |
+| bengaluru | 905 |
 | hyderabad | 321 |
 | gurugram | 151 |
 | mumbai | 114 |

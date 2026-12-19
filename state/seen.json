@@ -21263,6 +21263,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10626782/booking-distribution-manager-theatrical-distribution-amazon-mgm-studios"
       },
       "amazon:10626794": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21271,6 +21272,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10626794/campaign-ops-associate-gss-campaign-operations"
       },
       "amazon:10626795": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21279,6 +21281,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10626795/campaign-ops-associate-gss-campaign-operations"
       },
       "amazon:10626796": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21287,6 +21290,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10626796/campaign-ops-associate-gss-campaign-operations"
       },
       "amazon:10626797": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21295,6 +21299,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10626797/campaign-ops-associate-gss-campaign-operations"
       },
       "amazon:10626798": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21479,6 +21484,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10627482/system-development-engineer-salesforce-aws-developer-amazon-shipping"
       },
       "amazon:10627494": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21802,6 +21808,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices"
       },
       "amazon:10628118": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21810,6 +21817,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10628118/campaign-ops-associate-gss-campaign-operations"
       },
       "amazon:10628119": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21818,6 +21826,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10628119/campaign-ops-associate-gss-campaign-operations"
       },
       "amazon:10628120": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -21834,6 +21843,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10628121/senior-economist-rbs-tech"
       },
       "amazon:10628131": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -37226,6 +37236,7 @@
         "url": "https://careers.chevron.com/job/bangkok/new-packaging-coordinator/38138/104415004304"
       },
       "sitemap:https://careers.chevron.com/job/barcelona/senior-petroleum-engineer/38138/104173359408": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
@@ -38395,6 +38406,7 @@
         "url": "https://careers.chevron.com/job/houston/sap-mdg-senior-architect/38138/96799252336"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-basin-modeler-and-petroleum-geochemist/38138/104482624496": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -38410,6 +38422,7 @@
         "url": "https://careers.chevron.com/job/houston/senior-business-performance-and-finance-analyst/38138/103524515600"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-deepwater-clastic-stratigrapher/38138/104436939072": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -42935,6 +42948,14 @@
         "title": "Board Design Engineer - 4 to 8 Years",
         "url": "https://careers.cisco.com/global/en/job/2033456"
       },
+      "phenom:2033460": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T18:19+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Meraki Network Support Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033460"
+      },
       "phenom:2033530": {
         "decision": "near_miss",
         "first_seen": "2026-12-18T00:58+00:00",
@@ -42951,6 +42972,14 @@
         "rule": "fuzzy",
         "title": "Site Reliability Engineer",
         "url": "https://careers.cisco.com/global/en/job/2033623"
+      },
+      "phenom:2033625": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-19T18:19+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Meraki Network Support Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033625"
       },
       "phenom:2033629": {
         "closed": "2026-12-10",
@@ -55087,7 +55116,6 @@
         "url": "https://jobs.intuit.com/job/atlanta/senior-customer-experience-operations-professional-payroll-tax-operations/27595/104645833360"
       },
       "sitemap:https://jobs.intuit.com/job/atlanta/senior-manager-mid-market-business-development/27595/104312136896": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -55148,6 +55176,7 @@
         "url": "https://jobs.intuit.com/job/atlanta/staff-manager-aml-operations/27595/99398508256"
       },
       "sitemap:https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -55156,7 +55185,6 @@
         "url": "https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304"
       },
       "sitemap:https://jobs.intuit.com/job/austin/account-management-senior-associate/27595/104729650304": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "",
@@ -59482,6 +59510,7 @@
         "url": "https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-2-eabp2-people-and-places/27595/104312136800"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-finance/27595/104784874000": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -60204,6 +60233,7 @@
         "url": "https://jobs.intuit.com/job/san-diego/staff-workforce-planning-analyst/27595/102055626720"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/strategic-staff-program-manager-customer-success-platform/27595/104784874016": {
+        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -84548,6 +84578,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8485356?gh_jid=8485356"
       },
       "greenhouse:8485739": {
+        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "Palo Alto, CA; Palo Alto, CA HQ Office",
