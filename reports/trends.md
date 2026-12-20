@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-19 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-20 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -21,12 +21,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Unilever | 530 | 1 | 338 | 6.0 |
 | JPMorgan Chase | 308 | 154 | 255 | 5 |
 | Oracle | 305 | 174 | 480 | 3.0 |
-| Barclays | 185 | 58 | 487 | 2 |
+| Barclays | 185 | 58 | 477 | 2.0 |
 | Cisco | 141 | 121 | 342 | 1.0 |
 | Expedia Group | 129 | 6 | 157 | 4.0 |
 | American Express | 128 | 27 | 71 | 7.0 |
-| Chevron | 126 | 23 | 116 | 11.0 |
-| Intuit | 121 | 7 | 586 | 1.0 |
+| Chevron | 126 | 23 | 118 | 11.5 |
+| Intuit | 121 | 7 | 587 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 70 | 31 | 87 | 6.0 |
 | Adobe | 59 | 12 | 54 | 3.0 |
@@ -42,7 +42,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Meesho | 11 | 1 | 64 | 7 |
 | Stripe | 11 | 1 | 625 | 4 |
 | Databricks | 10 | 8 | 672 | - |
-| Micron | 10 | 8 | 334 | - |
+| Micron | 10 | 8 | 326 | - |
 | Bain | 9 | 4 | 97 | 17 |
 | CRED | 8 | 0 | 13 | 1 |
 | Rubrik | 8 | 2 | 191 | 1 |

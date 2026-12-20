@@ -31726,6 +31726,7 @@
         "url": "https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597088"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/pc-prime-equities-analyst/13015/104305597440": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -31802,6 +31803,7 @@
         "url": "https://search.jobs.barclays/job/chennai/software-engineer-java/13015/104631701120"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/technical-product-owner/13015/103779996448": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32524,6 +32526,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/assistant-manager-fraud-analytics/13015/102324696688"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/avp-business-management-ukcb/13015/103213600000": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-18T18:21+00:00",
         "location": "",
@@ -32609,6 +32612,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/marketing-manager/13015/104074468480"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/personal-banker/13015/99719476368": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -32707,6 +32711,7 @@
         "url": "https://search.jobs.barclays/job/hong-kong/vp-apac-liquid-financing-production-support-lead/13015/99058681200"
       },
       "sitemap:https://search.jobs.barclays/job/hong-kong/vp-head-of-synthetic-etf-and-d1-middle-office/13015/103856455872": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "",
@@ -33858,6 +33863,7 @@
         "url": "https://search.jobs.barclays/job/mumbai/director/13015/67977039200"
       },
       "sitemap:https://search.jobs.barclays/job/mumbai/liquid-financing-risk/13015/101984437984": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "",
@@ -34800,6 +34806,7 @@
         "url": "https://search.jobs.barclays/job/pune/adf-architect/13015/99388021712"
       },
       "sitemap:https://search.jobs.barclays/job/pune/advanced-product-security-senior-tester/13015/103245521344": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35409,6 +35416,7 @@
         "url": "https://search.jobs.barclays/job/pune/gcp-infrastructure-engineer/13015/95243090544"
       },
       "sitemap:https://search.jobs.barclays/job/pune/gcp-product-manager/13015/95243090368": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35603,6 +35611,7 @@
         "url": "https://search.jobs.barclays/job/pune/network-engineering-core/13015/101746738560"
       },
       "sitemap:https://search.jobs.barclays/job/pune/network-solution-engineer/13015/98095115520": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Pune, India",
@@ -35620,6 +35629,7 @@
         "url": "https://search.jobs.barclays/job/pune/pc-equities-analyst/13015/103213601600"
       },
       "sitemap:https://search.jobs.barclays/job/pune/personal-banker/13015/99719476320": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -37242,7 +37252,6 @@
         "url": "https://careers.chevron.com/job/bangkok/new-packaging-coordinator/38138/104415004304"
       },
       "sitemap:https://careers.chevron.com/job/barcelona/senior-petroleum-engineer/38138/104173359408": {
-        "closed": "2026-12-19",
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
@@ -38412,7 +38421,6 @@
         "url": "https://careers.chevron.com/job/houston/sap-mdg-senior-architect/38138/96799252336"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-basin-modeler-and-petroleum-geochemist/38138/104482624496": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -38428,7 +38436,6 @@
         "url": "https://careers.chevron.com/job/houston/senior-business-performance-and-finance-analyst/38138/103524515600"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-deepwater-clastic-stratigrapher/38138/104436939072": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -55123,6 +55130,7 @@
         "url": "https://jobs.intuit.com/job/atlanta/senior-customer-experience-operations-professional-payroll-tax-operations/27595/104645833360"
       },
       "sitemap:https://jobs.intuit.com/job/atlanta/senior-manager-mid-market-business-development/27595/104312136896": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -55183,7 +55191,6 @@
         "url": "https://jobs.intuit.com/job/atlanta/staff-manager-aml-operations/27595/99398508256"
       },
       "sitemap:https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -55192,6 +55199,7 @@
         "url": "https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304"
       },
       "sitemap:https://jobs.intuit.com/job/austin/account-management-senior-associate/27595/104729650304": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "",
@@ -59517,7 +59525,6 @@
         "url": "https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-2-eabp2-people-and-places/27595/104312136800"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-finance/27595/104784874000": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -60240,7 +60247,6 @@
         "url": "https://jobs.intuit.com/job/san-diego/staff-workforce-planning-analyst/27595/102055626720"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/strategic-staff-program-manager-customer-success-platform/27595/104784874016": {
-        "closed": "2026-12-19",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -68626,6 +68632,7 @@
         "url": "https://careers.micron.com/careers/job/44590379"
       },
       "eightfold:44624805": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
@@ -68650,6 +68657,7 @@
         "url": "https://careers.micron.com/careers/job/44634677"
       },
       "eightfold:44634716": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68658,6 +68666,7 @@
         "url": "https://careers.micron.com/careers/job/44634716"
       },
       "eightfold:44635232": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68674,6 +68683,7 @@
         "url": "https://careers.micron.com/careers/job/44635492"
       },
       "eightfold:44638923": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68682,6 +68692,7 @@
         "url": "https://careers.micron.com/careers/job/44638923"
       },
       "eightfold:44638933": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68690,6 +68701,7 @@
         "url": "https://careers.micron.com/careers/job/44638933"
       },
       "eightfold:44638946": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68698,6 +68710,7 @@
         "url": "https://careers.micron.com/careers/job/44638946"
       },
       "eightfold:44638948": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68706,6 +68719,7 @@
         "url": "https://careers.micron.com/careers/job/44638948"
       },
       "eightfold:44649782": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68738,6 +68752,7 @@
         "url": "https://careers.micron.com/careers/job/44716364"
       },
       "eightfold:44716528": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68907,7 +68922,6 @@
         "url": "https://careers.micron.com/careers/job/44911713"
       },
       "eightfold:44933448": {
-        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -69092,7 +69106,6 @@
         "url": "https://careers.micron.com/careers/job/45145701"
       },
       "eightfold:45145734": {
-        "closed": "2026-12-19",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -69590,6 +69603,7 @@
         "url": "https://careers.micron.com/careers/job/45617072"
       },
       "eightfold:45681438": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
