@@ -4726,6 +4726,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10432823/software-development-engineer-i-finops-fp-a"
       },
       "amazon:10434199": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -9995,6 +9996,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10571493/transportation-representative-transportation-representative"
       },
       "amazon:10571496": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20073,6 +20075,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10622058/vendor-consultant-arabic-vendor-consultant-program"
       },
       "amazon:10622078": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -20492,6 +20495,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10623110/vrmo-seller-onboard-asc-pt-in-person-verification-var"
       },
       "amazon:10623120": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -20509,6 +20513,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10623121/technical-care-associate-amz-leo-global-business-ops"
       },
       "amazon:10623122": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -20517,6 +20522,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10623122/technical-care-associate-amz-leo-global-business-ops"
       },
       "amazon:10623123": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -20525,6 +20531,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10623123/technical-care-associate-amz-leo-global-business-ops"
       },
       "amazon:10623124": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -20533,6 +20540,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10623124/technical-care-associate-amz-leo-global-business-ops"
       },
       "amazon:10623125": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -22188,6 +22196,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10629400/sde-ii-gale-alexa-central-analytics-and-research-science-alexa-central-analytics-and-r-s"
       },
       "amazon:10629498": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -48131,6 +48140,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002"
       },
       "greenhouse:8885069002": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -51056,6 +51066,7 @@
         "url": "http://careers.expediagroup.com/job/applied-scientist-iii-customer-lifetime-value/seattle-wa/R-112044/"
       },
       "sitemap:http://careers.expediagroup.com/job/applied-scientist-iii-vrbo-pricing/austin-tx/R-105582/": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -52100,6 +52111,7 @@
         "url": "http://careers.expediagroup.com/job/pga-associate-account-manager-japanese-language/subang-jaya-selangor/R-110930/"
       },
       "sitemap:http://careers.expediagroup.com/job/pga-associate-account-manager-lodging/austin-tx/R-111949/": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -52180,6 +52192,7 @@
         "url": "http://careers.expediagroup.com/job/principal-designer-brand-studio/london-london-city-of/R-110168/"
       },
       "sitemap:http://careers.expediagroup.com/job/principal-machine-learning-scientist-personalization-and-search-amp-recommendations/san-jose-ca/R-108448-1/": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -52188,6 +52201,7 @@
         "url": "http://careers.expediagroup.com/job/principal-machine-learning-scientist-personalization-and-search-amp-recommendations/san-jose-ca/R-108448-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/principal-machine-learning-scientist-personalization-and-search-amp-recommendations/seattle-wa/R-108448/": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -52734,6 +52748,7 @@
         "url": "http://careers.expediagroup.com/job/senior-manager-employee-relations/london-london-city-of/R-111445/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-manager-finance-product-finance/seattle-wa/R-111369/": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59372,6 +59387,7 @@
         "url": "https://jobs.intuit.com/job/petah-tikva/senior-ai-scientist-genai-foresight/27595/104022792624"
       },
       "sitemap:https://jobs.intuit.com/job/petah-tikva/senior-product-manager/27595/104742352368": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "",
@@ -71452,6 +71468,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345716"
       },
       "oraclecloud:345718": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -74556,6 +74573,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351848"
       },
       "oraclecloud:351849": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -75033,6 +75051,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352402"
       },
       "oraclecloud:352403": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -75086,6 +75105,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352431"
       },
       "oraclecloud:352432": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -76674,6 +76694,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354357"
       },
       "oraclecloud:354415": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -76770,6 +76791,30 @@
         "rule": "fuzzy",
         "title": "Senior Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354492"
+      },
+      "oraclecloud:354493": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "India",
+        "rule": "none",
+        "title": "Principal Consultant",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354493"
+      },
+      "oraclecloud:354494": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "India",
+        "rule": "none",
+        "title": "Principal Consultant",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354494"
+      },
+      "oraclecloud:354496": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "BENGALURU, KARNATAKA, India; India",
+        "rule": "none",
+        "title": "Principal Consultant",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354496"
       },
       "oraclecloud:354507": {
         "decision": "reject",
@@ -84805,6 +84850,14 @@
         "title": "Senior Manager, Order Bookings & Fulfillment",
         "url": "https://www.rubrik.com/company/careers/departments/job.8498463?gh_jid=8498463"
       },
+      "greenhouse:8500149": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "Bangalore, India; Bangalore, India Office",
+        "rule": "none",
+        "title": "Customer Success Specialist  II",
+        "url": "https://www.rubrik.com/company/careers/departments/job.8500149?gh_jid=8500149"
+      },
       "greenhouse:8500174": {
         "decision": "reject",
         "first_seen": "2026-12-18T13:18+00:00",
@@ -92447,6 +92500,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8301957"
       },
       "greenhouse:8303870": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -96596,6 +96650,22 @@
         "title": "territory sales officer pro",
         "url": "https://careers.unilever.com/en/job/chennai/territory-sales-officer-pro/34155/104460042736"
       },
+      "sitemap:https://careers.unilever.com/en/job/chennai/territory-sales-officer-pro/34155/104844789600": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "territory sales officer pro",
+        "url": "https://careers.unilever.com/en/job/chennai/territory-sales-officer-pro/34155/104844789600"
+      },
+      "sitemap:https://careers.unilever.com/en/job/chennai/territory-sales-officer-pro/34155/104844789616": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "territory sales officer pro",
+        "url": "https://careers.unilever.com/en/job/chennai/territory-sales-officer-pro/34155/104844789616"
+      },
       "sitemap:https://careers.unilever.com/en/job/chennai/territory-sales-officer/34155/102318469760": {
         "closed": "2026-12-16",
         "decision": "reject",
@@ -99329,6 +99399,14 @@
         "rule": "exclude",
         "title": "territory sales officer pro",
         "url": "https://careers.unilever.com/en/job/kolkata/territory-sales-officer-pro/34155/104681194480"
+      },
+      "sitemap:https://careers.unilever.com/en/job/kolkata/territory-sales-officer-pro/34155/104844789584": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T17:42+00:00",
+        "location": "",
+        "rule": "exclude",
+        "title": "territory sales officer pro",
+        "url": "https://careers.unilever.com/en/job/kolkata/territory-sales-officer-pro/34155/104844789584"
       },
       "sitemap:https://careers.unilever.com/en/job/kolkata/territory-sales-officer/34155/103687655184": {
         "closed": "2026-12-06",
