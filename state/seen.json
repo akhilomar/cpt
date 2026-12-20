@@ -3505,6 +3505,14 @@
         "rule": "location",
         "title": "Market Manager",
         "url": "https://careers.airbnb.com/positions/8502065?gh_jid=8502065"
+      },
+      "greenhouse:8505589": {
+        "decision": "dropped",
+        "first_seen": "2026-12-20T12:49+00:00",
+        "location": "Tokyo, Japan",
+        "rule": "location",
+        "title": "Senior Reputation Manager, Japan",
+        "url": "https://careers.airbnb.com/positions/8505589?gh_jid=8505589"
       }
     }
   },
@@ -6328,6 +6336,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10498299/reliability-maintenance-engineer"
       },
       "amazon:10498328": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10427,6 +10436,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10574683/senior-sde-sde-iii-customer-service-experience-csx-tech"
       },
       "amazon:10574806": {
+        "closed": "2026-12-20",
         "decision": "accept",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -13435,6 +13445,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10596220/area-manager-infc"
       },
       "amazon:10596280": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14743,6 +14754,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10604189/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq"
       },
       "amazon:10604213": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17878,6 +17890,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10616174/data-centre-engineering-operations-engineer-data-centre-engineering-operations-engineer"
       },
       "amazon:10616176": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -24158,7 +24171,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016954"
       },
       "oraclecloud:26016983": {
-        "closed": "2026-12-18",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -34038,6 +34050,7 @@
         "url": "https://search.jobs.barclays/job/new-york/digital-product-manager-avp/13015/104741212512"
       },
       "sitemap:https://search.jobs.barclays/job/new-york/director-banking-and-wholesale-lending-data-strategy-and-governance/13015/103565435264": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -38451,6 +38464,7 @@
         "url": "https://careers.chevron.com/job/houston/senior-basin-modeler-and-petroleum-geochemist/38138/104482624496"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-business-performance-and-finance-analyst/38138/103524515600": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -75585,6 +75599,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352901"
       },
       "oraclecloud:352928": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India; PUNE, MAHARASHTRA, India; MUMBAI, MAHARASHTRA, India",
@@ -75706,6 +75721,14 @@
         "rule": "fuzzy",
         "title": "Principal Software Developer Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353038"
+      },
+      "oraclecloud:353053": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-20T12:49+00:00",
+        "location": "BENGALURU, KARNATAKA, India; India",
+        "rule": "fuzzy",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353053"
       },
       "oraclecloud:353059": {
         "decision": "near_miss",
@@ -76578,6 +76601,14 @@
         "title": "Principal Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354178"
       },
+      "oraclecloud:354187": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-20T12:49+00:00",
+        "location": "NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354187"
+      },
       "oraclecloud:354197": {
         "decision": "near_miss",
         "first_seen": "2026-12-17T10:10+00:00",
@@ -76675,6 +76706,14 @@
         "rule": "none",
         "title": "Supervisor, Customer Service",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354430"
+      },
+      "oraclecloud:354449": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-20T12:49+00:00",
+        "location": "HYDERABAD, TELANGANA, India; India",
+        "rule": "fuzzy",
+        "title": "Lead Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354449"
       },
       "oraclecloud:354458": {
         "decision": "near_miss",
@@ -76812,6 +76851,14 @@
         "title": "Senior Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354524"
       },
+      "oraclecloud:354686": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-20T12:49+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Support Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354686"
+      },
       "oraclecloud:354709": {
         "decision": "near_miss",
         "first_seen": "2026-12-18T06:29+00:00",
@@ -76867,6 +76914,14 @@
         "rule": "none",
         "title": "Project Manager 3 - Ops",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354744"
+      },
+      "oraclecloud:354778": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T12:49+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "none",
+        "title": "Senior Customer Service Specialist",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354778"
       }
     }
   },
@@ -99694,6 +99749,7 @@
         "url": "https://careers.unilever.com/en/job/minneapolis/associate-director-beauty-and-wellbeing-target/34155/103534357424"
       },
       "sitemap:https://careers.unilever.com/en/job/monclova/supervisor-de-ventas-ic/34155/103524474064": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",

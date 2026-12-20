@@ -11,21 +11,21 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1400 | 415 |
+| 2026-12-14 | 1405 | 419 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 604 | 160 | 1976 | 3 |
-| Unilever | 530 | 1 | 335 | 6 |
+| Amazon | 604 | 160 | 1971 | 3.0 |
+| Unilever | 530 | 1 | 334 | 6.0 |
+| Oracle | 310 | 178 | 481 | 3.0 |
 | JPMorgan Chase | 308 | 154 | 254 | 5.0 |
-| Oracle | 305 | 174 | 477 | 3 |
-| Barclays | 185 | 58 | 475 | 2.0 |
+| Barclays | 185 | 58 | 474 | 2.0 |
 | Cisco | 141 | 121 | 341 | 1.0 |
-| American Express | 129 | 27 | 71 | 7 |
+| American Express | 129 | 27 | 72 | 7 |
 | Expedia Group | 129 | 6 | 157 | 4.0 |
-| Chevron | 126 | 23 | 116 | 11.0 |
+| Chevron | 126 | 23 | 115 | 11.0 |
 | Intuit | 121 | 7 | 587 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 70 | 31 | 87 | 6.0 |
@@ -59,8 +59,8 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 905 |
-| hyderabad | 322 |
+| bengaluru | 909 |
+| hyderabad | 323 |
 | gurugram | 151 |
 | mumbai | 114 |
 | india (city not given) | 110 |
@@ -81,15 +81,15 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Senior Core Infrastructure Engineer | 14 |
 | Senior Application Software Engineer | 13 |
 | Software Dev Engineer II, Amazon Freight | 8 |
+| Senior Site Reliability Engineer | 8 |
 | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
-| Senior Site Reliability Engineer | 7 |
 | Support Engineer 2 | 7 |
 | Core Infrastructure Engineer 2 | 7 |
 | Data Engineer | 6 |
 | Senior Software Engineer | 6 |
+| Principal Core Infrastructure Engineer | 6 |
 | Cloud Engineer | 5 |
 | Lead Software Engineer | 5 |
-| Principal Core Infrastructure Engineer | 5 |
 | Principal Application Software Engineer | 5 |
 | Principal Platform Software Engineer | 5 |
 | Software Development Engineer 3 | 4 |

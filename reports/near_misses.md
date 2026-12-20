@@ -844,3 +844,7 @@
 | 2026-12-19 | Cisco | Engineering Product Manager / SEO / AEO | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2031135) |
 | 2026-12-19 | Cisco | Meraki Network Support Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033625) |
 | 2026-12-19 | Cisco | Meraki Network Support Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033460) |
+| 2026-12-20 | Oracle | Principal Core Infrastructure Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353053) |
+| 2026-12-20 | Oracle | Lead Principal Platform Software Engineer | HYDERABAD, TELANGANA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354449) |
+| 2026-12-20 | Oracle | Senior Support Engineer | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354686) |
+| 2026-12-20 | Oracle | Senior Site Reliability Engineer | NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354187) |

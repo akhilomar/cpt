@@ -1,9 +1,9 @@
 {
-  "companies_checked": 905,
-  "failures": 51,
-  "jobs_seen": 1699,
-  "last_digest_at": "2026-12-13T06:50+00:00",
-  "matches": 19,
-  "near_misses": 398,
-  "runs": 26
+  "companies_checked": 0,
+  "failures": 0,
+  "jobs_seen": 0,
+  "last_digest_at": "2026-12-20T12:49+00:00",
+  "matches": 0,
+  "near_misses": 0,
+  "runs": 1
 }
