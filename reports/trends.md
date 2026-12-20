@@ -18,24 +18,24 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
 | Amazon | 604 | 160 | 1962 | 3 |
-| Unilever | 533 | 1 | 337 | 6.0 |
-| Oracle | 313 | 178 | 479 | 3.0 |
-| JPMorgan Chase | 308 | 154 | 254 | 5.0 |
+| Unilever | 533 | 1 | 325 | 6 |
+| Oracle | 313 | 178 | 477 | 3 |
+| JPMorgan Chase | 308 | 154 | 252 | 5.0 |
 | Barclays | 185 | 58 | 474 | 2.0 |
 | Cisco | 141 | 121 | 341 | 1.0 |
-| American Express | 129 | 27 | 72 | 7 |
+| American Express | 129 | 27 | 65 | 7 |
 | Expedia Group | 129 | 6 | 152 | 4 |
-| Chevron | 126 | 23 | 115 | 11.0 |
-| Intuit | 121 | 7 | 586 | 2.0 |
+| Chevron | 126 | 23 | 110 | 11 |
+| Intuit | 121 | 7 | 584 | 2.0 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
-| Mastercard | 70 | 31 | 87 | 6.0 |
+| Mastercard | 70 | 31 | 85 | 6.0 |
 | Adobe | 59 | 12 | 54 | 3.0 |
 | PhonePe | 52 | 13 | 188 | 6 |
-| Goldman Sachs | 51 | 9 | 154 | 6.5 |
+| Goldman Sachs | 51 | 9 | 153 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Apple | 31 | 20 | 202 | 8.0 |
 | Razorpay | 26 | 3 | 24 | 2.0 |
-| Eli Lilly | 24 | 10 | 24 | 4.5 |
+| Eli Lilly | 24 | 10 | 23 | 5 |
 | PayU | 20 | 5 | 147 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
 | Atlassian | 11 | 3 | 0 | 3 |

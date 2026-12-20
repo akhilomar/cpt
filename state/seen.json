@@ -3872,6 +3872,22 @@
         "title": "Software Development Engineer",
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bogota/Software-Development-Engineer_R37849"
       },
+      "workday:R37862": {
+        "decision": "dropped",
+        "first_seen": "2026-12-20T21:29+00:00",
+        "location": "Bogota",
+        "rule": "location",
+        "title": "Travel Distribution AI, Product Definition Analyst",
+        "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bogota/Travel-Distribution-AI--Product-Definition-Analyst_R37862"
+      },
+      "workday:R37864": {
+        "decision": "dropped",
+        "first_seen": "2026-12-20T21:29+00:00",
+        "location": "Bogota",
+        "rule": "location",
+        "title": "Travel Distribution AI, QA Engineer",
+        "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bogota/Travel-Distribution-AI--QA-Engineer_R37864"
+      },
       "workday:R37884": {
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
@@ -23815,6 +23831,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016044"
       },
       "oraclecloud:26016059": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Gurugram, HR, India",
@@ -23888,6 +23905,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016447"
       },
       "oraclecloud:26016451": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-10T01:43+00:00",
         "location": "Gurugram, HR, India",
@@ -23904,6 +23922,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016455"
       },
       "oraclecloud:26016472": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Gurugram, HR, India",
@@ -24286,6 +24305,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017097"
       },
       "oraclecloud:26017101": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -24783,6 +24803,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017552"
       },
       "oraclecloud:26017553": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "Gurugram, HR, India",
@@ -24928,6 +24949,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017698"
       },
       "oraclecloud:26017701": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Gurugram, HR, India",
@@ -24936,6 +24958,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017701"
       },
       "oraclecloud:26017702": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Gurugram, HR, India",
@@ -37373,6 +37396,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/baec-ghg-reporting-analyst/38138/104028305392"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/chemical-management-and-digital-system-specialist/38138/102586055328": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -37411,6 +37435,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/control-systems-engineer-refinery/38138/96633664592"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/cost-engineer/38138/98831637872": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karn\u0101taka, India",
@@ -37507,6 +37532,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/facilities-engineer-instrumentation/38138/100700621584"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/forecasting-earth-scientist-shale-and-tight/38138/100168800416": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -37659,6 +37685,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/risk-analyst/38138/102895919776"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/routine-maintenance-scheduler/38138/101612381712": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "",
@@ -37786,6 +37813,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/subsea-pipeline-engineer/38138/92185371056"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/subsurface-hazard-specialist/38138/100168800528": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -50830,6 +50858,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-116659"
       },
       "phenom:R-116740": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "fuzzy",
@@ -54316,6 +54345,7 @@
         "url": "https://higher.gs.com/roles/187271"
       },
       "playwright:https://higher.gs.com/roles/187273": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-29T06:17+00:00",
         "rule": null,
@@ -59373,6 +59403,7 @@
         "url": "https://jobs.intuit.com/job/petah-tikva/fraud-red-team-staff-security-engineer/27595/102801857440"
       },
       "sitemap:https://jobs.intuit.com/job/petah-tikva/security-researcher-2/27595/103475659888": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59419,6 +59450,7 @@
         "url": "https://jobs.intuit.com/job/petah-tikva/staff-product-designer-foresight/27595/100260341760"
       },
       "sitemap:https://jobs.intuit.com/job/petah-tikva/staff-product-manager-bill-pay/27595/102253967344": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -63716,6 +63748,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811696"
       },
       "oraclecloud:210811715": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -64698,6 +64731,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814786"
       },
       "oraclecloud:210814854": {
+        "closed": "2026-12-20",
         "decision": "accept",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -66567,6 +66601,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-293568"
       },
       "phenom:R-293570": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "fuzzy",
@@ -66987,6 +67022,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-296762"
       },
       "phenom:R-296897": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "Gurgaon, India, 122002",
@@ -73380,6 +73416,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351031"
       },
       "oraclecloud:351081": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -76638,6 +76675,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354197"
       },
       "oraclecloud:354346": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-18T22:24+00:00",
         "location": "India",
@@ -94521,6 +94559,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8438345"
       },
       "greenhouse:8438352": {
+        "closed": "2026-12-20",
         "decision": "dropped",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "Remote California, USA; US",
@@ -95117,6 +95156,14 @@
         "rule": "location",
         "title": "Customer Success Manager, Issuing",
         "url": "https://stripe.com/jobs/search?gh_jid=8501550"
+      },
+      "greenhouse:8502393": {
+        "decision": "dropped",
+        "first_seen": "2026-12-20T21:29+00:00",
+        "location": "US-SF; US",
+        "rule": "location",
+        "title": "Global Product, Licensing & Expansion Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8502393"
       }
     }
   },
@@ -96557,6 +96604,7 @@
         "url": "https://careers.unilever.com/en/job/cavite/site-packing-engineer/34155/104342817328"
       },
       "sitemap:https://careers.unilever.com/en/job/cebu-city/foods-philippines-key-account-manager-alturas-la-neuva-gaisano-grand-cebu/34155/104291694864": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -96882,6 +96930,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-greater-asia-logistics-excellence-manager/34155/104620665200"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-ph-condiments-assistant-brand-manager/34155/101646164752": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -97041,6 +97090,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-go-to-market-she-assistant-manager/34155/104116573984"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-key-account-manager-7-11-dali-mdc/34155/104291695136": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -97049,6 +97099,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-key-account-manager-7-11-dali-mdc/34155/104291695136"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-key-account-manager-gaisano-grand-kcc-gaisano-inc/34155/104291694912": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -97200,6 +97251,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-senior-key-account-manager-national-wholesalers/34155/103798719936"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-philippines-store-operations-puregold-group-nws/34155/104291695120": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -97758,6 +97810,7 @@
         "url": "https://careers.unilever.com/en/job/general-trias/data-engineer/34155/103679258672"
       },
       "sitemap:https://careers.unilever.com/en/job/general-trias/focused-improvement-engineer/34155/104287052928": {
+        "closed": "2026-12-20",
         "decision": "dropped",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "General Trias, Philippines",
@@ -98207,6 +98260,7 @@
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/foods-vn-finance-operations-assistant-manager/34155/104072710128"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/foods-vn-she-manager-factory-and-gtm/34155/103515595728": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -99641,6 +99695,7 @@
         "url": "https://careers.unilever.com/en/job/la-lucia/supply-chain-finance-lead/34155/104165376592"
       },
       "sitemap:https://careers.unilever.com/en/job/lahore/area-manager-gujranwala-ufs/34155/104300106144": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -100162,6 +100217,7 @@
         "url": "https://careers.unilever.com/en/job/phnom-penh/cl-head-of-sc-and-qa-she/34155/103636711104"
       },
       "sitemap:https://careers.unilever.com/en/job/phnom-penh/finance-assistant-manager-tax-treasury-stp/34155/103636711088": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -100169,6 +100225,7 @@
         "url": "https://careers.unilever.com/en/job/phnom-penh/finance-assistant-manager-tax-treasury-stp/34155/103636711088"
       },
       "sitemap:https://careers.unilever.com/en/job/phnom-penh/integrated-planner/34155/103636711072": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -100401,6 +100458,7 @@
         "url": "https://careers.unilever.com/en/job/plaeng-yao/project-engineering-supervisor/34155/101061974960"
       },
       "sitemap:https://careers.unilever.com/en/job/plaeng-yao/project-engineering-supervisor/34155/104287052880": {
+        "closed": "2026-12-20",
         "decision": "dropped",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Planegyao, Chachoengsao, Thailand",
@@ -101736,6 +101794,7 @@
         "url": "https://careers.unilever.com/en/job/sydney/anz-financial-controller/34155/102843494576"
       },
       "sitemap:https://careers.unilever.com/en/job/tacloban-city/customer-development-executive-tacloban/34155/102027631632": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -101840,6 +101899,7 @@
         "url": "https://careers.unilever.com/en/job/taiwan/end-to-end-supply-chain-lead-taiwan-and-hong-kong/34155/102843494640"
       },
       "sitemap:https://careers.unilever.com/en/job/tangerang/bill-to-cash-excellence-asst-manager/34155/103810349984": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -101847,6 +101907,7 @@
         "url": "https://careers.unilever.com/en/job/tangerang/bill-to-cash-excellence-asst-manager/34155/103810349984"
       },
       "sitemap:https://careers.unilever.com/en/job/tangerang/foods-greater-asia-and-indonesia-logistics-procurement-manager/34155/102456982256": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "",
