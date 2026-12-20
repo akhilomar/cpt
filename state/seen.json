@@ -19502,6 +19502,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10620797/sps-associate-sps"
       },
       "amazon:10620798": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "none",
@@ -23152,6 +23153,14 @@
         "title": "Software Development Manager, Alexa International",
         "url": "https://www.amazon.jobs/en/jobs/10633776/software-development-manager-alexa-international"
       },
+      "amazon:10633971": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T06:10+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Sr. Program Manager, FIRE, Fraud Investigations, Recovery, and Enforcement (FIRE)",
+        "url": "https://www.amazon.jobs/en/jobs/10633971/sr-program-manager-fire-fraud-investigations-recovery-and-enforcement-fire"
+      },
       "amazon:3104755": {
         "closed": "2026-12-14",
         "decision": "baseline",
@@ -23673,6 +23682,14 @@
         "title": "Analyst-Data Analytics (Agentic)",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015040"
       },
+      "oraclecloud:26015076": {
+        "decision": "reject",
+        "first_seen": "2026-12-20T06:10+00:00",
+        "location": "Chennai, TN, India",
+        "rule": "none",
+        "title": "Director - Tech Operations",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015076"
+      },
       "oraclecloud:26015350": {
         "closed": "2026-12-08",
         "decision": "baseline",
@@ -23916,6 +23933,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016602"
       },
       "oraclecloud:26016604": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Gurugram, HR, India",
@@ -32345,6 +32363,7 @@
         "url": "https://search.jobs.barclays/job/glasgow/senior-business-analyst/13015/104770372576"
       },
       "sitemap:https://search.jobs.barclays/job/glasgow/senior-java-developer-integrated-financial-crime-ifc/13015/92460211520": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -33396,6 +33415,7 @@
         "url": "https://search.jobs.barclays/job/london/icb-finance-director/13015/104434281200"
       },
       "sitemap:https://search.jobs.barclays/job/london/investment-advisor/13015/104434280320": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -37252,6 +37272,7 @@
         "url": "https://careers.chevron.com/job/bangkok/new-packaging-coordinator/38138/104415004304"
       },
       "sitemap:https://careers.chevron.com/job/barcelona/senior-petroleum-engineer/38138/104173359408": {
+        "closed": "2026-12-20",
         "decision": "dropped",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "location",
@@ -38421,6 +38442,7 @@
         "url": "https://careers.chevron.com/job/houston/sap-mdg-senior-architect/38138/96799252336"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-basin-modeler-and-petroleum-geochemist/38138/104482624496": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -38436,6 +38458,7 @@
         "url": "https://careers.chevron.com/job/houston/senior-business-performance-and-finance-analyst/38138/103524515600"
       },
       "sitemap:https://careers.chevron.com/job/houston/senior-deepwater-clastic-stratigrapher/38138/104436939072": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -40220,6 +40243,7 @@
         "url": "https://careers.cisco.com/global/en/job/2025785"
       },
       "phenom:2025845": {
+        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -53333,6 +53357,7 @@
         "url": "http://careers.expediagroup.com/job/software-development-engineer-iii/seattle-wa/R-112084/"
       },
       "sitemap:http://careers.expediagroup.com/job/software-engineer-ii/madrid-madrid/R-111956/": {
+        "closed": "2026-12-20",
         "decision": "dropped",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Madrid, Madrid, Spain",
@@ -63864,6 +63889,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812326"
       },
       "oraclecloud:210812370": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "none",
@@ -68632,7 +68658,6 @@
         "url": "https://careers.micron.com/careers/job/44590379"
       },
       "eightfold:44624805": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
@@ -68657,7 +68682,6 @@
         "url": "https://careers.micron.com/careers/job/44634677"
       },
       "eightfold:44634716": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68666,7 +68690,6 @@
         "url": "https://careers.micron.com/careers/job/44634716"
       },
       "eightfold:44635232": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68683,7 +68706,6 @@
         "url": "https://careers.micron.com/careers/job/44635492"
       },
       "eightfold:44638923": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68692,7 +68714,6 @@
         "url": "https://careers.micron.com/careers/job/44638923"
       },
       "eightfold:44638933": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68701,7 +68722,6 @@
         "url": "https://careers.micron.com/careers/job/44638933"
       },
       "eightfold:44638946": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68710,7 +68730,6 @@
         "url": "https://careers.micron.com/careers/job/44638946"
       },
       "eightfold:44638948": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68719,7 +68738,6 @@
         "url": "https://careers.micron.com/careers/job/44638948"
       },
       "eightfold:44649782": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68752,7 +68770,6 @@
         "url": "https://careers.micron.com/careers/job/44716364"
       },
       "eightfold:44716528": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -76487,6 +76504,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354014"
       },
       "oraclecloud:354042": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -76633,6 +76651,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354415"
       },
       "oraclecloud:354428": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "India",
@@ -76649,6 +76668,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354429"
       },
       "oraclecloud:354430": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-18T22:24+00:00",
         "location": "India",
@@ -82584,6 +82604,7 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005"
       },
       "greenhouse:4764674005": {
+        "closed": "2026-12-20",
         "decision": "near_miss",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "Bengaluru; Payments",
@@ -97202,6 +97223,7 @@
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/mexico-corporate-affairs-specialist/34155/104146027264"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/senior-legal-counsel-mexico/34155/104782330720": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -98651,6 +98673,7 @@
         "url": "https://careers.unilever.com/en/job/indaiatuba/operador-tecnico-fabrica-de-indaiatuba-sp/34155/103696029584"
       },
       "sitemap:https://careers.unilever.com/en/job/indaiatuba/operador-tecnico-sopro-pet-e-envase-de-liquidos-fabrica-de-indaiatuba-sp/34155/103696029584": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -99761,6 +99784,7 @@
         "url": "https://careers.unilever.com/en/job/munro/coordinador-contable/34155/104181813056"
       },
       "sitemap:https://careers.unilever.com/en/job/munro/field-sales-supervisor-modern-trade/34155/104392425824": {
+        "closed": "2026-12-20",
         "decision": "reject",
         "first_seen": "2026-12-10T01:43+00:00",
         "location": "",

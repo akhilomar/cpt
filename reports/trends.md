@@ -11,21 +11,21 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-23 | 4 | 2 |
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
-| 2026-12-14 | 1398 | 415 |
+| 2026-12-14 | 1400 | 415 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 603 | 160 | 1976 | 3.0 |
-| Unilever | 530 | 1 | 338 | 6.0 |
-| JPMorgan Chase | 308 | 154 | 255 | 5 |
-| Oracle | 305 | 174 | 480 | 3.0 |
-| Barclays | 185 | 58 | 477 | 2.0 |
-| Cisco | 141 | 121 | 342 | 1.0 |
+| Amazon | 604 | 160 | 1976 | 3 |
+| Unilever | 530 | 1 | 335 | 6 |
+| JPMorgan Chase | 308 | 154 | 254 | 5.0 |
+| Oracle | 305 | 174 | 477 | 3 |
+| Barclays | 185 | 58 | 475 | 2.0 |
+| Cisco | 141 | 121 | 341 | 1.0 |
+| American Express | 129 | 27 | 71 | 7 |
 | Expedia Group | 129 | 6 | 157 | 4.0 |
-| American Express | 128 | 27 | 71 | 7.0 |
-| Chevron | 126 | 23 | 118 | 11.5 |
+| Chevron | 126 | 23 | 116 | 11.0 |
 | Intuit | 121 | 7 | 587 | 2 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 70 | 31 | 87 | 6.0 |
@@ -34,7 +34,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Goldman Sachs | 51 | 9 | 154 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Apple | 31 | 20 | 202 | 8.0 |
-| Razorpay | 26 | 3 | 25 | 2 |
+| Razorpay | 26 | 3 | 24 | 2.0 |
 | Eli Lilly | 24 | 10 | 24 | 4.5 |
 | PayU | 20 | 5 | 147 | 1.5 |
 | Myntra | 13 | 1 | 57 | 0.5 |
@@ -42,7 +42,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Meesho | 11 | 1 | 64 | 7 |
 | Stripe | 11 | 1 | 625 | 4 |
 | Databricks | 10 | 8 | 672 | - |
-| Micron | 10 | 8 | 326 | - |
+| Micron | 10 | 8 | 335 | - |
 | Bain | 9 | 4 | 97 | 17 |
 | CRED | 8 | 0 | 13 | 1 |
 | Rubrik | 8 | 2 | 191 | 1 |
@@ -60,12 +60,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | city | jobs |
 |---|---|
 | bengaluru | 905 |
-| hyderabad | 321 |
+| hyderabad | 322 |
 | gurugram | 151 |
 | mumbai | 114 |
 | india (city not given) | 110 |
 | pune | 99 |
-| chennai | 41 |
+| chennai | 42 |
 | delhi | 10 |
 | noida | 9 |
 | remote india | 4 |
