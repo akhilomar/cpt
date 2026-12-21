@@ -907,3 +907,11 @@
 | 2026-12-21 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10615122/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) |
 | 2026-12-21 | Apple | Software Development Engineer - Test | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200690088-1052/software-development-engineer-test?team=SFTWR) |
 | 2026-12-21 | Apple | Manufacturing Quality Engineer - Battery (Delhi / NCR) | Gurugram | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200698993-1281/manufacturing-quality-engineer-battery-delhi-ncr?team=OPMFG) |
+| 2026-12-21 | Chevron | Senior Reactor Engineer | Bengaluru, Karnātaka, India | fuzzy | 76 | [link](https://careers.chevron.com/job/bengaluru/senior-reactor-engineer/38138/104894145904) |
+| 2026-12-21 | Barclays | DevOps Engineer | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/devops-engineer/13015/99153516928) |
+| 2026-12-21 | Oracle | Senior Core Infrastructure Engineer | HYDERABAD, TELANGANA, India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354212) |
+| 2026-12-21 | Oracle | Core Infrastructure Engineer 2 | HYDERABAD, TELANGANA, India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354214) |
+| 2026-12-21 | Oracle | Senior Systems Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353603) |
+| 2026-12-21 | Intuit | Staff Software Engineer - ML Engineering | Karnātaka, India | fuzzy | 76 | [link](https://jobs.intuit.com/job/karnataka/staff-software-engineer-ml-engineering/27595/104343900592) |
+| 2026-12-21 | Amazon | Business Intel Engineer II, GTS Field | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634728/business-intel-engineer-ii-gts-field) |
+| 2026-12-21 | Amazon | Business Intelligence Engineer, Compliance Shared Services (CoSS) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627606/business-intelligence-engineer-compliance-shared-services-coss) |
