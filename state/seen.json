@@ -4096,6 +4096,7 @@
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bogota/IBS-Engineering-Specialist_R39032"
       },
       "workday:R39060": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Nice",
@@ -31806,6 +31807,7 @@
         "url": "https://search.jobs.barclays/job/chennai/product-owner-avp/13015/104465752592"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/product-owner-vp/13015/104686564048": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-17T03:12+00:00",
         "location": "",
@@ -32581,6 +32583,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/analyst-reporting-and-insights/13015/104727837568"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/assistant-manager-fraud-analytics/13015/102324696688": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "",
@@ -34928,6 +34931,7 @@
         "url": "https://search.jobs.barclays/job/pune/analyst/13015/104348344320"
       },
       "sitemap:https://search.jobs.barclays/job/pune/assistant-vice-president-product-control-valuations/13015/103200584480": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "",
@@ -35063,6 +35067,7 @@
         "url": "https://search.jobs.barclays/job/pune/business-analyst/13015/99792043488"
       },
       "sitemap:https://search.jobs.barclays/job/pune/caching-engineering-lead/13015/101359992240": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35080,6 +35085,7 @@
         "url": "https://search.jobs.barclays/job/pune/caching-sre/13015/101691072368"
       },
       "sitemap:https://search.jobs.barclays/job/pune/capital-engineer/13015/98800931648": {
+        "closed": "2026-12-21",
         "decision": "near_miss",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "Pune, India",
@@ -35088,6 +35094,7 @@
         "url": "https://search.jobs.barclays/job/pune/capital-engineer/13015/98800931648"
       },
       "sitemap:https://search.jobs.barclays/job/pune/change-and-release-manager-automation-and-ai/13015/97463244432": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "",
@@ -35096,6 +35103,7 @@
         "url": "https://search.jobs.barclays/job/pune/change-and-release-manager-automation-and-ai/13015/97463244432"
       },
       "sitemap:https://search.jobs.barclays/job/pune/cms-full-stack-developer/13015/98506859088": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35104,6 +35112,7 @@
         "url": "https://search.jobs.barclays/job/pune/cms-full-stack-developer/13015/98506859088"
       },
       "sitemap:https://search.jobs.barclays/job/pune/data-adoption-lead/13015/103987289312": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35121,6 +35130,7 @@
         "url": "https://search.jobs.barclays/job/pune/data-analyst/13015/99433631856"
       },
       "sitemap:https://search.jobs.barclays/job/pune/data-architect/13015/92548525456": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35397,6 +35407,7 @@
         "url": "https://search.jobs.barclays/job/pune/etl-automation-tester/13015/104673982320"
       },
       "sitemap:https://search.jobs.barclays/job/pune/fraud-operations-team-manager/13015/98648572576": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "",
@@ -35652,6 +35663,7 @@
         "url": "https://search.jobs.barclays/job/pune/liquid-financing-senior-it-analyst/13015/103856454640"
       },
       "sitemap:https://search.jobs.barclays/job/pune/mainframe-developer/13015/104029342048": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35668,6 +35680,7 @@
         "url": "https://search.jobs.barclays/job/pune/microsoft-endpoint-configuration-manager/13015/77326860368"
       },
       "sitemap:https://search.jobs.barclays/job/pune/network-engineering-core/13015/101746738560": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36247,6 +36260,7 @@
         "url": "https://search.jobs.barclays/job/pune/solution-designer/13015/103987288544"
       },
       "sitemap:https://search.jobs.barclays/job/pune/sr-developer/13015/103779995520": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36255,6 +36269,7 @@
         "url": "https://search.jobs.barclays/job/pune/sr-developer/13015/103779995520"
       },
       "sitemap:https://search.jobs.barclays/job/pune/sr-developer/13015/103779995600": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36312,6 +36327,7 @@
         "url": "https://search.jobs.barclays/job/pune/toolchain-enablement-manager/13015/103680415904"
       },
       "sitemap:https://search.jobs.barclays/job/pune/utif-senior-full-stack-developer/13015/103521809840": {
+        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -59403,7 +59419,6 @@
         "url": "https://jobs.intuit.com/job/petah-tikva/fraud-red-team-staff-security-engineer/27595/102801857440"
       },
       "sitemap:https://jobs.intuit.com/job/petah-tikva/security-researcher-2/27595/103475659888": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59450,7 +59465,6 @@
         "url": "https://jobs.intuit.com/job/petah-tikva/staff-product-designer-foresight/27595/100260341760"
       },
       "sitemap:https://jobs.intuit.com/job/petah-tikva/staff-product-manager-bill-pay/27595/102253967344": {
-        "closed": "2026-12-20",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -70325,6 +70339,22 @@
         "rule": null,
         "title": "Senior/Distinguished Member of Technical Staff,  AI/ML Semiconductor Device Engineering",
         "url": "https://careers.micron.com/careers/job/46166635"
+      },
+      "eightfold:46168626": {
+        "decision": "reject",
+        "first_seen": "2026-12-21T00:41+00:00",
+        "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "SENIOR MANAGER, SOFTWARE QA",
+        "url": "https://careers.micron.com/careers/job/46168626"
+      },
+      "eightfold:46170902": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-21T00:41+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Senior Engineer, TD ESD Design",
+        "url": "https://careers.micron.com/careers/job/46170902"
       }
     }
   },
@@ -86936,6 +86966,14 @@
         "title": "Enterprise Account Executive, Observe",
         "url": "https://jobs.ashbyhq.com/snowflake/8e68b4f3-04bc-4da8-b8db-7731a9100c7f"
       },
+      "ashby:8e7a3ceb-4cdd-4d7e-b958-6d8e11bd393e": {
+        "decision": "dropped",
+        "first_seen": "2026-12-21T00:41+00:00",
+        "location": "AU-Sydney; AU-Melbourne",
+        "rule": "location",
+        "title": "District Manager, State Government",
+        "url": "https://jobs.ashbyhq.com/snowflake/8e7a3ceb-4cdd-4d7e-b958-6d8e11bd393e"
+      },
       "ashby:8e88251e-e77e-428e-bccf-dc1ccadc22ef": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -96452,6 +96490,7 @@
         "url": "https://careers.unilever.com/en/job/bydgoszcz/kierownik-ds-jakosci/34155/104173494240"
       },
       "sitemap:https://careers.unilever.com/en/job/bydgoszcz/lider-zespo%c5%82u-automatyki-i-elektryki-k-m/34155/104300106976": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -97668,6 +97707,14 @@
         "rule": null,
         "title": "customer analytics",
         "url": "https://careers.unilever.com/en/job/englewood-cliffs/customer-analytics/34155/103705565696"
+      },
+      "sitemap:https://careers.unilever.com/en/job/englewood-cliffs/lead-generation-specialist-customer-development/34155/104861998688": {
+        "decision": "reject",
+        "first_seen": "2026-12-21T00:41+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "lead generation specialist customer development",
+        "url": "https://careers.unilever.com/en/job/englewood-cliffs/lead-generation-specialist-customer-development/34155/104861998688"
       },
       "sitemap:https://careers.unilever.com/en/job/englewood-cliffs/senior-customer-business-manager-ad-usa/34155/104126443360": {
         "decision": "reject",
@@ -99040,6 +99087,7 @@
         "url": "https://careers.unilever.com/en/job/islamabad/territory-manager-rawalpindi/34155/102332087232"
       },
       "sitemap:https://careers.unilever.com/en/job/istanbul/accounting-manager/34155/104300106096": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -99840,6 +99888,14 @@
         "title": "mitarbeiter in qualitat d w m",
         "url": "https://careers.unilever.com/en/job/mannheim/mitarbeiter-in-qualitat-d-w-m/34155/103534357472"
       },
+      "sitemap:https://careers.unilever.com/en/job/mannheim/operator-logistik-d-w-m/34155/104861985760": {
+        "decision": "reject",
+        "first_seen": "2026-12-21T00:41+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "operator logistik d w m",
+        "url": "https://careers.unilever.com/en/job/mannheim/operator-logistik-d-w-m/34155/104861985760"
+      },
       "sitemap:https://careers.unilever.com/en/job/mannheim/quality-and-innovation-manager-d-f-m/34155/104698723392": {
         "closed": "2026-12-17",
         "decision": "reject",
@@ -99848,6 +99904,14 @@
         "rule": "none",
         "title": "quality and innovation manager d f m",
         "url": "https://careers.unilever.com/en/job/mannheim/quality-and-innovation-manager-d-f-m/34155/104698723392"
+      },
+      "sitemap:https://careers.unilever.com/en/job/mannheim/technical-operator-abpackung-d-w-m/34155/104861985712": {
+        "decision": "reject",
+        "first_seen": "2026-12-21T00:41+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "technical operator abpackung d w m",
+        "url": "https://careers.unilever.com/en/job/mannheim/technical-operator-abpackung-d-w-m/34155/104861985712"
       },
       "sitemap:https://careers.unilever.com/en/job/medellin/key-account-tradicional-antioquia/34155/104782330400": {
         "decision": "reject",
@@ -100884,6 +100948,7 @@
         "url": "https://careers.unilever.com/en/job/rome/country-controller-analyst-italy/34155/104384187040"
       },
       "sitemap:https://careers.unilever.com/en/job/rome/country-controller-foods-italy/34155/104300106176": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -100900,6 +100965,7 @@
         "url": "https://careers.unilever.com/en/job/rome/customer-service-specialist-italy/34155/104773062096"
       },
       "sitemap:https://careers.unilever.com/en/job/rome/customer-strategy-and-planning-specialist-foods-italy/34155/104300107008": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -100940,6 +101006,7 @@
         "url": "https://careers.unilever.com/en/job/rome/stock-balancing-and-repacking-planning-specialist-italy/34155/104384187072"
       },
       "sitemap:https://careers.unilever.com/en/job/rome/team-admin-support-foods/34155/104300107088": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -101013,6 +101080,7 @@
         "url": "https://careers.unilever.com/en/job/rotterdam/foods-global-media-relations-lead/34155/103774482672"
       },
       "sitemap:https://careers.unilever.com/en/job/rotterdam/foods-group-financial-accounting-manager/34155/104317822160": {
+        "closed": "2026-12-21",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",

@@ -848,3 +848,4 @@
 | 2026-12-20 | Oracle | Lead Principal Platform Software Engineer | HYDERABAD, TELANGANA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354449) |
 | 2026-12-20 | Oracle | Senior Support Engineer | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354686) |
 | 2026-12-20 | Oracle | Senior Site Reliability Engineer | NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354187) |
+| 2026-12-21 | Micron | Senior Engineer, TD ESD Design | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46170902) |

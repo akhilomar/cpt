@@ -2,183 +2,183 @@
   "6sense": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 35,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Adobe": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 54,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Airbnb": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 190,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Amadeus": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
-    "last_job_count": 60,
-    "last_success": "2026-12-20"
+    "last_job_count": 59,
+    "last_success": "2026-12-21"
   },
   "Amazon": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 1962,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "American Express": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 65,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Angel One": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 6,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Apple": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 202,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Atlassian": {
     "alerted": "zero",
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 0,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "BCG": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 119,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Bain": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 97,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Barclays": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
-    "last_job_count": 487,
-    "last_success": "2026-12-20"
+    "last_job_count": 472,
+    "last_success": "2026-12-21"
   },
   "CRED": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 14,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Chevron": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 122,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Cisco": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 341,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Databricks": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 744,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Druva": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 18,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Eli Lilly": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 23,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Expedia Group": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 171,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Goldman Sachs": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 153,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Intuit": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
-    "last_job_count": 613,
-    "last_success": "2026-12-20"
+    "last_job_count": 615,
+    "last_success": "2026-12-21"
   },
   "JPMorgan Chase": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 252,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 17,
-    "last_attempt": "2026-12-20",
+    "consecutive_failures": 18,
+    "last_attempt": "2026-12-21",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
     "last_success": "2026-12-17"
@@ -186,55 +186,55 @@
   "Mastercard": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 85,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Meesho": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 64,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Micron": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
-    "last_job_count": 335,
-    "last_success": "2026-12-20"
+    "last_job_count": 337,
+    "last_success": "2026-12-21"
   },
   "Myntra": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 57,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Oracle": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 477,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "PayU": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 147,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 17,
-    "last_attempt": "2026-12-20",
+    "consecutive_failures": 18,
+    "last_attempt": "2026-12-21",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
     "last_success": "2026-12-17"
@@ -242,26 +242,26 @@
   "PhonePe": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 188,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Razorpay": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 24,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Rubrik": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 241,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Samsung Research": {
     "alerted": "failing",
@@ -278,18 +278,18 @@
   "Snowflake": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
-    "last_job_count": 404,
-    "last_success": "2026-12-20"
+    "last_job_count": 405,
+    "last_success": "2026-12-21"
   },
   "Stripe": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 740,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Synechron": {
     "alerted": "failing",
@@ -300,18 +300,18 @@
   "Thoughtworks": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
     "last_job_count": 52,
-    "last_success": "2026-12-20"
+    "last_success": "2026-12-21"
   },
   "Unilever": {
     "alerted": null,
     "consecutive_failures": 0,
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-21",
     "last_error": null,
-    "last_job_count": 328,
-    "last_success": "2026-12-20"
+    "last_job_count": 325,
+    "last_success": "2026-12-21"
   },
   "VMware (Broadcom)": {
     "alerted": "failing",
