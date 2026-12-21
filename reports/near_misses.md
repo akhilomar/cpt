@@ -849,3 +849,26 @@
 | 2026-12-20 | Oracle | Senior Support Engineer | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354686) |
 | 2026-12-20 | Oracle | Senior Site Reliability Engineer | NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354187) |
 | 2026-12-21 | Micron | Senior Engineer, TD ESD Design | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46170902) |
+| 2026-12-21 | Micron | Engineer, Manufacturing | Gujarat, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46264476) |
+| 2026-12-21 | JPMorgan Chase | Software Engineer III - ServiceNow, Custom Scoped App Development | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782490) |
+| 2026-12-21 | JPMorgan Chase | Software Engineer III - Salesforce Marketing Cloud | Hyderabad, Telangana, India | fuzzy | 85 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799636) |
+| 2026-12-21 | JPMorgan Chase | Lead Software Engineer | Bengaluru, Karnataka, India | fuzzy | 80 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810326) |
+| 2026-12-21 | JPMorgan Chase | Lead Software Engineer - Java | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814052) |
+| 2026-12-21 | JPMorgan Chase | Senior Lead Software Engineer - Salesforce | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818258) |
+| 2026-12-21 | JPMorgan Chase | Lead Software Engineer-Java  Spring boot | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818649) |
+| 2026-12-21 | Snowflake | Senior Solution Engineer - GCC | IN-Bangalore-MSO | fuzzy | 76 | [link](https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1) |
+| 2026-12-21 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354902) |
+| 2026-12-21 | Cisco | Laboratory Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034839) |
+| 2026-12-21 | Cisco | Security Engineer, Directory Services | Bangalore, India; Hyderabad, Telangāna, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033288) |
+| 2026-12-21 | Cisco | Laboratory Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034843) |
+| 2026-12-21 | Cisco | Laboratory Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034842) |
+| 2026-12-21 | Cisco | Laboratory Engineer/ 4-8 Years | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034841) |
+| 2026-12-21 | Cisco | Technical Marketing Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033459) |
+| 2026-12-21 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634022/system-development-engineer-amazon-global-logistics) |
+| 2026-12-21 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics) |
+| 2026-12-21 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics) |
+| 2026-12-21 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics) |
+| 2026-12-21 | Amazon | System Development Engineer, Amazon Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634021/system-development-engineer-amazon-global-logistics) |
+| 2026-12-21 | Amazon | Reliability & Maintenance Engineer, RME | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10629370/reliability-maintenance-engineer-rme) |
+| 2026-12-21 | Amazon | Software Development Engineer II, Product and Offers Experience | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience) |
+| 2026-12-21 | Apple | Engineering Manager, Apple Ads | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200701556-1052/engineering-manager-apple-ads?team=SFTWR) |
