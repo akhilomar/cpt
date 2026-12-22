@@ -915,3 +915,12 @@
 | 2026-12-21 | Intuit | Staff Software Engineer - ML Engineering | Karnātaka, India | fuzzy | 76 | [link](https://jobs.intuit.com/job/karnataka/staff-software-engineer-ml-engineering/27595/104343900592) |
 | 2026-12-21 | Amazon | Business Intel Engineer II, GTS Field | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634728/business-intel-engineer-ii-gts-field) |
 | 2026-12-21 | Amazon | Business Intelligence Engineer, Compliance Shared Services (CoSS) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10627606/business-intelligence-engineer-compliance-shared-services-coss) |
+| 2026-12-22 | Micron | Principal HPC Workflow Engineer | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46206468) |
+| 2026-12-22 | Goldman Sachs | The Core Engineering-L2-Bengaluru-Associate-Software Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/191281) |
+| 2026-12-22 | Goldman Sachs | The Core Engineering-L2-Bengaluru-Vice President-Software Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/191280) |
+| 2026-12-22 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344349) |
+| 2026-12-22 | Cisco | Software Development Test Engineer (switching, wireless, and routing platforms, SD-WAN, security, L2/L3 / 8-12 years) | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2035036) |
+| 2026-12-22 | Amazon | Electrical BIM Designer, DC Design Engineering, Design Services (DS) | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634955/electrical-bim-designer-dc-design-engineering-design-services-ds) |
+| 2026-12-22 | Amazon | Software Development Engineer III, Customer Experience Infrastructure (CXI) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10629235/software-development-engineer-iii-customer-experience-infrastructure-cxi) |
+| 2026-12-22 | Amazon | System Development Engineer, XB Selection Tech and Services | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634989/system-development-engineer-xb-selection-tech-and-services) |
+| 2026-12-22 | Amazon | Software Development Engineer | Noida, Uttar Pradesh, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634198/software-development-engineer) |
