@@ -958,3 +958,15 @@
 | 2026-12-22 | Amazon | Software Development Engineer, ESI | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi) |
 | 2026-12-22 | Apple | ML System Software Engineer | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200702422-0321/ml-system-software-engineer?team=OPMFG) |
 | 2026-12-22 | Apple | Voice Platform Engineer | Bengaluru | fuzzy | 87 | [link](https://jobs.apple.com/en-in/details/200680900-0321/voice-platform-engineer?team=SFTWR) |
+| 2026-12-22 | Barclays | AWS Cloud Engineer – Development, Automation & AI | Pune, India | fuzzy | 85 | [link](https://search.jobs.barclays/job/pune/aws-cloud-engineer-development-automation-and-ai/13015/99661800896) |
+| 2026-12-22 | Barclays | Software Engineer – AI | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103987288368) |
+| 2026-12-22 | Oracle | Data Systems Software Engineer 2 | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354754) |
+| 2026-12-22 | Oracle | Senior Security Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354465) |
+| 2026-12-22 | Oracle | Principal Application Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354702) |
+| 2026-12-22 | Oracle | Principal Security Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354230) |
+| 2026-12-22 | Oracle | Principal Security Engineer | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354232) |
+| 2026-12-22 | Amazon | Software Development Engineer II, Prime Video Resilience, Prime Video App Experience | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience) |
+| 2026-12-22 | Amazon | Software Development Engineer, Alexa Kids Experience | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience) |
+| 2026-12-22 | Amazon | Software Development Engineer, Alexa Kids Experience | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience) |
+| 2026-12-22 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635347/support-engineer-amazon-pharmacy-operations) |
+| 2026-12-22 | Apple | Database Engineer (Search SRE) | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200701643-1052/database-engineer-search-sre?team=SFTWR) |
