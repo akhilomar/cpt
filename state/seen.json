@@ -736,6 +736,7 @@
         "url": "https://careers.adobe.com/us/en/job/R173673"
       },
       "phenom:R173680": {
+        "closed": "2026-12-23",
         "decision": "accept",
         "first_seen": "2026-12-22T20:48+00:00",
         "location": "Noida, Uttar Pradesh, India",
@@ -1229,6 +1230,14 @@
         "rule": "fuzzy",
         "title": "Full Stack Engineer",
         "url": "https://careers.adobe.com/us/en/job/R174197"
+      },
+      "phenom:R174214": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, Karn\u0101taka, India",
+        "rule": "none",
+        "title": "Member of Technical staff 2",
+        "url": "https://careers.adobe.com/us/en/job/R174214"
       },
       "phenom:R174215": {
         "decision": "reject",
@@ -3703,6 +3712,38 @@
         "rule": "location",
         "title": "Senior Staff Software Engineer, Services & Experiences",
         "url": "https://careers.airbnb.com/positions/8507536?gh_jid=8507536"
+      },
+      "greenhouse:8510573": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Montreal, Quebec, Canada; Montreal, Canada; Toronto, Canada",
+        "rule": "location",
+        "title": "Superviseur(e), R\u00e9ponse r\u00e9glementaire",
+        "url": "https://careers.airbnb.com/positions/8510573?gh_jid=8510573"
+      },
+      "greenhouse:8510575": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Montreal, Quebec, Canada; Montreal, Canada; Toronto, Canada",
+        "rule": "location",
+        "title": "Supervisor, Regulatory Response",
+        "url": "https://careers.airbnb.com/positions/8510575?gh_jid=8510575"
+      },
+      "greenhouse:8510955": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Montreal, Quebec, Canada; Montreal, Canada; Toronto, Canada",
+        "rule": "location",
+        "title": "Sp\u00e9cialiste du soutien, R\u00e9ponse r\u00e9glementaire",
+        "url": "https://careers.airbnb.com/positions/8510955?gh_jid=8510955"
+      },
+      "greenhouse:8510957": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Montreal, Quebec, Canada / Toronto, Ontario, Canada; Montreal, Canada; Toronto, Canada",
+        "rule": "location",
+        "title": "Support Specialist, Regulatory Response",
+        "url": "https://careers.airbnb.com/positions/8510957?gh_jid=8510957"
       }
     }
   },
@@ -4314,6 +4355,14 @@
         "rule": null,
         "title": "Business Controller - temporary contract (CDD)",
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Business-Controller---temporary-contract--CDD-_R39060"
+      },
+      "workday:R39105": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore",
+        "rule": "none",
+        "title": "Architect",
+        "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Architect_R39105"
       },
       "workday:R39220": {
         "decision": "dropped",
@@ -5019,6 +5068,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10435882/software-development-engineer-ftv-frameworks-and-performance"
       },
       "amazon:10436504": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -5031,6 +5081,14 @@
         "rule": null,
         "title": "Solutions Architect, Conglomerates, AGS-APJ-India-SA-Conglomerates",
         "url": "https://www.amazon.jobs/en/jobs/10436575/solutions-architect-conglomerates-ags-apj-india-sa-conglomerates"
+      },
+      "amazon:10436631": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Applied Scientist II, Vertical Search Relevance",
+        "url": "https://www.amazon.jobs/en/jobs/10436631/applied-scientist-ii-vertical-search-relevance"
       },
       "amazon:10436667": {
         "decision": "baseline",
@@ -6402,6 +6460,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10493121/business-analyst-ii-verification-risk-management-ops-analytics"
       },
       "amazon:10493756": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -7802,6 +7861,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10530811/tax-analyst-international-itx-compliance-apac-itx-compliance"
       },
       "amazon:10530827": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -8779,6 +8839,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10554363/procurement-manager-excellence-apac-procurement"
       },
       "amazon:10554370": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -9655,6 +9716,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10565190/senior-financial-analyst-ww-ops-finance"
       },
       "amazon:10565192": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10043,6 +10105,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10568797/sr-solutions-architect-aws-industries-india-s-t"
       },
       "amazon:10568817": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10403,6 +10466,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10571572/financial-deduction-expert-financial-deduction-vendor-consultant-program"
       },
       "amazon:10571634": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10586,6 +10650,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10572884/data-centre-engineering-operations-dceo-facility-manager"
       },
       "amazon:10572945": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10607,6 +10672,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10572963/category-manager-home-entertainment"
       },
       "amazon:10572974": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -12380,6 +12446,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10588284/senior-sde-utr-automation"
       },
       "amazon:10588347": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14389,6 +14456,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out"
       },
       "amazon:10600737": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14404,6 +14472,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports"
       },
       "amazon:10600827": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -15308,6 +15377,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10605639/sr-program-manager-row-hcp"
       },
       "amazon:10605640": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16387,6 +16457,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10610389/training-manager-ii-relay-product-excellence"
       },
       "amazon:10610414": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16394,6 +16465,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10610414/inv-specialist-in-worlwide-operations-investigations"
       },
       "amazon:10610415": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16560,6 +16632,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition"
       },
       "amazon:10611133": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17579,6 +17652,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10613871/operations-manager-amxl-fc"
       },
       "amazon:10613885": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -17650,6 +17724,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10614409/support-engineer-intelligent-document-processing-cors-rapid-solutions"
       },
       "amazon:10614625": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -17658,6 +17733,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10614625/vrmo-manager-ii-investigations-ipv"
       },
       "amazon:10614627": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -17666,6 +17742,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10614627/vrmo-manager-ii-investigations-ipv"
       },
       "amazon:10614628": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -18813,6 +18890,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10617567/senior-product-manager-amazon-now"
       },
       "amazon:10617568": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18820,6 +18898,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10617568/instock-manager"
       },
       "amazon:10617569": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -19247,6 +19326,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10618702/business-head-india-amazon-fuse"
       },
       "amazon:10618703": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -19564,6 +19644,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10619795/senior-applied-scientist-amazon-supply-chain-services"
       },
       "amazon:10619796": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20569,6 +20650,14 @@
         "rule": "fuzzy",
         "title": "System Development Engineer, SNOW",
         "url": "https://www.amazon.jobs/en/jobs/10622196/system-development-engineer-snow"
+      },
+      "amazon:10622218": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Business Developer, FaaS",
+        "url": "https://www.amazon.jobs/en/jobs/10622218/business-developer-faas"
       },
       "amazon:10622282": {
         "decision": "reject",
@@ -22031,6 +22120,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10627158/senior-sde-kernel-engineer-ssg"
       },
       "amazon:10627254": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -23207,6 +23297,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product"
       },
       "amazon:10630743": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -23809,6 +23900,14 @@
         "title": "Machine Learning Engineer II, Amazon Freight",
         "url": "https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight"
       },
+      "amazon:10633295": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Sr. Supply Chain Manager, Network Strategy and Performance",
+        "url": "https://www.amazon.jobs/en/jobs/10633295/sr-supply-chain-manager-network-strategy-and-performance"
+      },
       "amazon:10633296": {
         "decision": "near_miss",
         "first_seen": "2026-12-18T18:21+00:00",
@@ -24113,6 +24212,14 @@
         "title": "Quality Auditor, NOC Vigil",
         "url": "https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil"
       },
+      "amazon:10634076": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Quality Audit Representative, NOC Vigil",
+        "url": "https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil"
+      },
       "amazon:10634086": {
         "decision": "near_miss",
         "first_seen": "2026-12-21T17:10+00:00",
@@ -24388,6 +24495,22 @@
         "title": "AI Benchmarking Spec. -Spanish",
         "url": "https://www.amazon.jobs/en/jobs/10634992/ai-benchmarking-spec-spanish"
       },
+      "amazon:10635013": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Vendor Manager , AWIPL, AWIPL",
+        "url": "https://www.amazon.jobs/en/jobs/10635013/vendor-manager-awipl-awipl"
+      },
+      "amazon:10635014": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Principal, RISC Cost to Serve, RISC",
+        "url": "https://www.amazon.jobs/en/jobs/10635014/principal-risc-cost-to-serve-risc"
+      },
       "amazon:10635015": {
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
@@ -24501,6 +24624,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10635118/manager-category-management-p-l-lead-amazon-now"
       },
       "amazon:10635219": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -24509,6 +24633,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10635219/eu-fba-ops-specialist"
       },
       "amazon:10635220": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -24517,6 +24642,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10635220/eu-fba-ops-specialist"
       },
       "amazon:10635221": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -24572,6 +24698,14 @@
         "title": "Software Development Engineer, Alexa Kids Experience",
         "url": "https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience"
       },
+      "amazon:10635463": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Chennai, Tamil Nadu, India",
+        "rule": "fuzzy",
+        "title": "Support Engineer III, Quest",
+        "url": "https://www.amazon.jobs/en/jobs/10635463/support-engineer-iii-quest"
+      },
       "amazon:10636030": {
         "decision": "reject",
         "first_seen": "2026-12-23T01:16+00:00",
@@ -24603,6 +24737,78 @@
         "rule": "none",
         "title": "Quality Auditor, NOC Vigil",
         "url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil"
+      },
+      "amazon:10636299": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Navi Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "Team Lead -  AMZL Last Mile, Team Lead",
+        "url": "https://www.amazon.jobs/en/jobs/10636299/team-lead-amzl-last-mile-team-lead"
+      },
+      "amazon:10636314": {
+        "decision": "accept",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "synonym",
+        "title": "Data Engineer, Amazon Business Flywheel Inputs",
+        "url": "https://www.amazon.jobs/en/jobs/10636314/data-engineer-amazon-business-flywheel-inputs"
+      },
+      "amazon:10636316": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Chennai, Tamil Nadu, India",
+        "rule": "none",
+        "title": "Quality Service Associate",
+        "url": "https://www.amazon.jobs/en/jobs/10636316/quality-service-associate"
+      },
+      "amazon:10636320": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Business Analyst II, GFS PPT",
+        "url": "https://www.amazon.jobs/en/jobs/10636320/business-analyst-ii-gfs-ppt"
+      },
+      "amazon:10636330": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Executive Assistant II, Seller Fulfillment Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10636330/executive-assistant-ii-seller-fulfillment-technology"
+      },
+      "amazon:10636332": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gurugram, Haryana, India",
+        "rule": "none",
+        "title": "WHS Officer",
+        "url": "https://www.amazon.jobs/en/jobs/10636332/whs-officer"
+      },
+      "amazon:10636334": {
+        "decision": "accept",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "synonym",
+        "title": "Data Engineer, Amazon Business Flywheel Inputs",
+        "url": "https://www.amazon.jobs/en/jobs/10636334/data-engineer-amazon-business-flywheel-inputs"
+      },
+      "amazon:10636344": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Packaging Associate (S), IN Packaging",
+        "url": "https://www.amazon.jobs/en/jobs/10636344/packaging-associate-s-in-packaging"
+      },
+      "amazon:10636356": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Program Manager, Routing Insights and Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10636356/program-manager-routing-insights-and-analytics"
       },
       "amazon:3104755": {
         "closed": "2026-12-14",
@@ -25032,7 +25238,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012998"
       },
       "oraclecloud:26013300": {
-        "closed": "2026-12-08",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Gurugram, HR, India",
@@ -25491,7 +25696,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016675"
       },
       "oraclecloud:26016676": {
-        "closed": "2026-12-17",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -25636,7 +25840,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016954"
       },
       "oraclecloud:26016983": {
-        "closed": "2026-12-22",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26417,7 +26620,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017698"
       },
       "oraclecloud:26017701": {
-        "closed": "2026-12-22",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Gurugram, HR, India",
@@ -26672,6 +26874,22 @@
         "title": "Manager-Technology  Risk & Control",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017973"
       },
+      "oraclecloud:26017976": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Analyst Data Governance & Management",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017976"
+      },
+      "oraclecloud:26017977": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Analyst Data Governance & Management",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017977"
+      },
       "oraclecloud:26017983": {
         "closed": "2026-12-18",
         "decision": "reject",
@@ -26698,6 +26916,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018023"
       },
       "oraclecloud:26018040": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "Gurugram, HR, India",
@@ -26905,6 +27124,14 @@
         "title": "Lead Analyst",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018308"
       },
+      "oraclecloud:26018326": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, KA, India",
+        "rule": "none",
+        "title": "Lead Analyst",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018326"
+      },
       "oraclecloud:26018335": {
         "decision": "accept",
         "first_seen": "2026-12-18T06:29+00:00",
@@ -26944,6 +27171,22 @@
         "rule": "none",
         "title": "Senior Analyst-Data Science",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018344"
+      },
+      "oraclecloud:26018394": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Analyst-Compliance",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018394"
+      },
+      "oraclecloud:26018470": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gurugram, HR, India",
+        "rule": "none",
+        "title": "Lead Analyst",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018470"
       },
       "oraclecloud:26018491": {
         "decision": "reject",
@@ -27423,6 +27666,7 @@
         "url": "https://jobs.apple.com/en-in/details/200670682-0321/technical-program-manager-product-operations?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200670692-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -27500,6 +27744,7 @@
         "url": "https://jobs.apple.com/en-in/details/200675610-0321/operations-npi-test-engineer?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200675701-0321/materials-program-manager?team=OPMFG": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -28086,6 +28331,7 @@
         "url": "https://jobs.apple.com/en-in/details/200690961-0321/service-reliability-engineer-apple-data-platforms?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200691210-1281/program-manager-sales-transformation-india-sales-bpr?team=SLDEV": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -33270,6 +33516,7 @@
         "url": "https://search.jobs.barclays/job/birmingham/wealth-planner-wealth-management/13015/103793627088"
       },
       "sitemap:https://search.jobs.barclays/job/bournemouth/director-sanctions-compliance/13015/100476107520": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35216,6 +35463,7 @@
         "url": "https://search.jobs.barclays/job/london/business-development-director-financial-institutions-barclaycard-payments-bpl/13015/103168122912"
       },
       "sitemap:https://search.jobs.barclays/job/london/business-development-director-retail-barclaycard-payments-bpl/13015/104631705136": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "",
@@ -35315,6 +35563,7 @@
         "url": "https://search.jobs.barclays/job/london/director-business-oversight-compliance-credit-and-securitised-products/13015/104119414000"
       },
       "sitemap:https://search.jobs.barclays/job/london/director-real-estate-credit-risk/13015/102209235936": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35424,6 +35673,7 @@
         "url": "https://search.jobs.barclays/job/london/group-policy-report-design-specialist/13015/104420702224"
       },
       "sitemap:https://search.jobs.barclays/job/london/group-strategy-avp/13015/97923288480": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-21T23:47+00:00",
         "location": "",
@@ -35741,6 +35991,7 @@
         "url": "https://search.jobs.barclays/job/london/senior-sre-networks-engineer/13015/96505386160"
       },
       "sitemap:https://search.jobs.barclays/job/london/senior-technical-business-analyst-in-structured-products-technology/13015/102556760944": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-17T03:12+00:00",
         "location": "",
@@ -36719,6 +36970,7 @@
         "url": "https://search.jobs.barclays/job/northampton/customer-success-manager-barclaycard-payments-bpl/13015/95647591168"
       },
       "sitemap:https://search.jobs.barclays/job/northampton/data-product-manager/13015/95888753600": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "",
@@ -36727,6 +36979,7 @@
         "url": "https://search.jobs.barclays/job/northampton/data-product-manager/13015/95888753600"
       },
       "sitemap:https://search.jobs.barclays/job/northampton/economic-crime-risk-manager-product-review/13015/98878062144": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36820,6 +37073,7 @@
         "url": "https://search.jobs.barclays/job/northampton/technical-engineering-lead/13015/97600024976"
       },
       "sitemap:https://search.jobs.barclays/job/northampton/transformation-lead/13015/104879251088": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "",
@@ -40019,6 +40273,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/lead-cloud-engineer-kpi/38138/104589237616"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/lead-cloud-engineer-pki/38138/104589237616": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Bengaluru, Karn\u0101taka, India",
@@ -40132,6 +40387,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/senior-cloud-engineer-messaging-and-scheduling/38138/103373108688"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/senior-integration-software-engineer-geophysics/38138/104415004240": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "Bengaluru, Karn\u0101taka, India",
@@ -40699,6 +40955,7 @@
         "url": "https://careers.chevron.com/job/greeley/drill-site-representative/38138/104638384288"
       },
       "sitemap:https://careers.chevron.com/job/greeley/drill-site-representative/38138/104722429824": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "",
@@ -40817,6 +41074,7 @@
         "url": "https://careers.chevron.com/job/houston/bpf-portfolio-lead-corporate-organizations/38138/104596856448"
       },
       "sitemap:https://careers.chevron.com/job/houston/business-analyst-shale-and-tight/38138/102655987600": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -40921,6 +41179,7 @@
         "url": "https://careers.chevron.com/job/houston/global-category-manager-rigs/38138/104638383504"
       },
       "sitemap:https://careers.chevron.com/job/houston/gsat-natural-gas-trader-rng/38138/104773094256": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -42357,7 +42616,6 @@
         "url": "https://careers.cisco.com/global/en/job/2021146"
       },
       "phenom:2021621": {
-        "closed": "2026-12-16",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -42971,6 +43229,7 @@
         "url": "https://careers.cisco.com/global/en/job/2026493"
       },
       "phenom:2026638": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -43080,7 +43339,6 @@
         "url": "https://careers.cisco.com/global/en/job/2026827"
       },
       "phenom:2026953": {
-        "closed": "2026-12-10",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -43462,6 +43720,14 @@
         "title": "Embedded Software Engineering Technical Leader",
         "url": "https://careers.cisco.com/global/en/job/2027910"
       },
+      "phenom:2027950": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, India",
+        "rule": "none",
+        "title": "Director, Strategy & Planning",
+        "url": "https://careers.cisco.com/global/en/job/2027950"
+      },
       "phenom:2027972": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -43610,6 +43876,7 @@
         "url": "https://careers.cisco.com/global/en/job/2028450"
       },
       "phenom:2028463": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -45064,6 +45331,7 @@
         "url": "https://careers.cisco.com/global/en/job/2031516"
       },
       "phenom:2031523": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Bangalore, India",
@@ -45173,6 +45441,7 @@
         "url": "https://careers.cisco.com/global/en/job/2031718"
       },
       "phenom:2031720": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -45657,6 +45926,14 @@
         "title": "Mechanical Engineer",
         "url": "https://careers.cisco.com/global/en/job/2033080"
       },
+      "phenom:2033159": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, India; Chennai, India",
+        "rule": "none",
+        "title": "Business Analysis Manager",
+        "url": "https://careers.cisco.com/global/en/job/2033159"
+      },
       "phenom:2033217": {
         "decision": "near_miss",
         "first_seen": "2026-12-19T01:39+00:00",
@@ -45910,6 +46187,14 @@
         "title": "ASIC Engineer",
         "url": "https://careers.cisco.com/global/en/job/2034076"
       },
+      "phenom:2034200": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, India; Hyderabad, Telang\u0101na, India",
+        "rule": "none",
+        "title": "Technical Leader \u2013 SRE & Cloud Infrastructure | Kubernetes, AWS/GCP, Python from 10+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034200"
+      },
       "phenom:2034217": {
         "closed": "2026-12-21",
         "decision": "near_miss",
@@ -45934,6 +46219,14 @@
         "rule": "none",
         "title": "Business Analyst",
         "url": "https://careers.cisco.com/global/en/job/2034246"
+      },
+      "phenom:2034303": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, India; Hyderabad, Telang\u0101na, India",
+        "rule": "fuzzy",
+        "title": "Senior Site Reliability Engineer \u2013 Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years",
+        "url": "https://careers.cisco.com/global/en/job/2034303"
       },
       "phenom:2034466": {
         "closed": "2026-12-22",
@@ -47514,6 +47807,14 @@
         "rule": null,
         "title": "Solutions Architect",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8437008002"
+      },
+      "greenhouse:8438773002": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Mumbai, India",
+        "rule": "none",
+        "title": "Sr. Solutions Architect",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438773002"
       },
       "greenhouse:8438791002": {
         "decision": "baseline",
@@ -49944,6 +50245,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002"
       },
       "greenhouse:8785053002": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -49958,6 +50260,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785055002"
       },
       "greenhouse:8785059002": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -50749,6 +51052,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874892002"
       },
       "greenhouse:8874896002": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -50771,6 +51075,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876388002"
       },
       "greenhouse:8876613002": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Remote - India; Karnataka, India",
@@ -53101,6 +53406,22 @@
         "rule": "location",
         "title": "Founding Engineer (Staff level), Stealth AI Product",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002"
+      },
+      "greenhouse:8998188002": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Tokyo, Japan",
+        "rule": "location",
+        "title": "Solutions Architect (Pre-sales) - Utilities/ Energy",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002"
+      },
+      "greenhouse:8998190002": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Tokyo, Japan",
+        "rule": "location",
+        "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002"
       }
     }
   },
@@ -54790,7 +55111,6 @@
         "url": "http://careers.expediagroup.com/job/ios-engineer-ii-vrbo-brand/seattle-wa/R-111883/"
       },
       "sitemap:http://careers.expediagroup.com/job/it-technical-support-tech/montreal-quebec/R-111217/": {
-        "closed": "2026-12-10",
         "decision": "reject",
         "first_seen": "2026-12-05T04:43+00:00",
         "rule": "none",
@@ -54942,6 +55262,7 @@
         "url": "http://careers.expediagroup.com/job/manager-employee-relations/seattle-wa/R-111519-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/manager-network-engineering/prague-prague/R-105176/": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -55771,6 +56092,7 @@
         "url": "http://careers.expediagroup.com/job/senior-manager-finance-product-finance/seattle-wa/R-111369/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-manager-integrated-marketing-hotels-com-uk-amp-france/london-london-city-of/R-110926/": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -55785,6 +56107,14 @@
         "rule": null,
         "title": "senior manager machine learning science vrbo pricing",
         "url": "http://careers.expediagroup.com/job/senior-manager-machine-learning-science-vrbo-pricing/austin-tx/R-110016/"
+      },
+      "sitemap:http://careers.expediagroup.com/job/senior-manager-payment-strategy-amp-planning/seattle-wa/R-111496/": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior manager payment strategy amp planning",
+        "url": "http://careers.expediagroup.com/job/senior-manager-payment-strategy-amp-planning/seattle-wa/R-111496/"
       },
       "sitemap:http://careers.expediagroup.com/job/senior-manager-planning-amp-product-operations/seattle-wa/R-112048/": {
         "decision": "reject",
@@ -56180,6 +56510,14 @@
         "title": "senior software development engineer",
         "url": "http://careers.expediagroup.com/job/senior-software-development-engineer/london-london-city-of/R-107083/"
       },
+      "sitemap:http://careers.expediagroup.com/job/senior-software-development-engineer/seattle-wa/R-111084/": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Seattle, WA, United States",
+        "rule": "location",
+        "title": "Senior Software Development Engineer",
+        "url": "http://careers.expediagroup.com/job/senior-software-development-engineer/seattle-wa/R-111084/"
+      },
       "sitemap:http://careers.expediagroup.com/job/senior-software-engineer-distribution-and-supply/seattle-wa/R-110161/": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -56473,7 +56811,6 @@
         "url": "http://careers.expediagroup.com/job/sr-partner-solutions-specialist/austin-tx/R-111177/"
       },
       "sitemap:http://careers.expediagroup.com/job/sr-product-manager-eg-advertising-travel-supply-campaigns/chicago-il/R-111036-2/": {
-        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -56481,7 +56818,6 @@
         "url": "http://careers.expediagroup.com/job/sr-product-manager-eg-advertising-travel-supply-campaigns/chicago-il/R-111036-2/"
       },
       "sitemap:http://careers.expediagroup.com/job/sr-product-manager-eg-advertising-travel-supply-campaigns/san-jose-ca/R-111036-1/": {
-        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -56489,7 +56825,6 @@
         "url": "http://careers.expediagroup.com/job/sr-product-manager-eg-advertising-travel-supply-campaigns/san-jose-ca/R-111036-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/sr-product-manager-eg-advertising-travel-supply-campaigns/seattle-wa/R-111036/": {
-        "closed": "2026-12-21",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -56564,6 +56899,7 @@
         "url": "http://careers.expediagroup.com/job/technical-amp-ai-solutions-engineer-ii/madrid-madrid/R-111739-1/"
       },
       "sitemap:http://careers.expediagroup.com/job/technical-product-manager-iii/madrid-madrid/R-111281/": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -57079,6 +57415,7 @@
         "url": "https://higher.gs.com/roles/183844"
       },
       "playwright:https://higher.gs.com/roles/184063": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-11-29T06:17+00:00",
         "rule": null,
@@ -57968,6 +58305,14 @@
         "rule": "none",
         "title": "Asset & Wealth Management-Pwm Ops Accounting & Recon-Senior Analyst-Bengaluru",
         "url": "https://higher.gs.com/roles/190230"
+      },
+      "playwright:https://higher.gs.com/roles/190232": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru\u00b7India",
+        "rule": "none",
+        "title": "Asset & Wealth Management - Pwm Ops Trade Management & Settlement - Analyst - Bengaluru",
+        "url": "https://higher.gs.com/roles/190232"
       },
       "playwright:https://higher.gs.com/roles/190240": {
         "closed": "2026-12-08",
@@ -64360,6 +64705,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776310"
       },
       "oraclecloud:210776624": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -65225,6 +65571,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800523"
       },
       "oraclecloud:210800627": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -65397,6 +65744,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802823"
       },
       "oraclecloud:210802831": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -66397,6 +66745,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808676"
       },
       "oraclecloud:210808679": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -66521,6 +66870,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809180"
       },
       "oraclecloud:210809187": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -66560,6 +66910,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809506"
       },
       "oraclecloud:210809529": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -66908,6 +67259,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810489"
       },
       "oraclecloud:210810703": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -67091,6 +67443,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811522"
       },
       "oraclecloud:210811525": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "fuzzy",
@@ -67490,6 +67843,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812503"
       },
       "oraclecloud:210812520": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-09T11:08+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -68422,6 +68776,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815784"
       },
       "oraclecloud:210815826": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -68753,6 +69108,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817292"
       },
       "oraclecloud:210817295": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -68778,6 +69134,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817306"
       },
       "oraclecloud:210817310": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -68786,6 +69143,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817310"
       },
       "oraclecloud:210817314": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -69014,6 +69372,14 @@
         "title": "Fund Servicing Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818281"
       },
+      "oraclecloud:210818641": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Delhi, India",
+        "rule": "exclude",
+        "title": "Corporate Payments Sales - Associate - Delhi",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818641"
+      },
       "oraclecloud:210818649": {
         "decision": "near_miss",
         "first_seen": "2026-12-21T07:10+00:00",
@@ -69021,6 +69387,14 @@
         "rule": "fuzzy",
         "title": "Lead Software Engineer-Java  Spring boot",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818649"
+      },
+      "oraclecloud:210818650": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "exclude",
+        "title": "Corporate Payments Sales - Vice President - Bengaluru",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818650"
       },
       "oraclecloud:210818651": {
         "decision": "reject",
@@ -69095,6 +69469,14 @@
         "title": "Fund Servicing Associate I",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818741"
       },
+      "oraclecloud:210818788": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Fund Servicing Associate - Reconciliation",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818788"
+      },
       "oraclecloud:210818985": {
         "decision": "near_miss",
         "first_seen": "2026-12-22T14:38+00:00",
@@ -69110,6 +69492,22 @@
         "rule": "fuzzy",
         "title": "Software Engineer III - Fullstack, Insurance",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986"
+      },
+      "oraclecloud:210819225": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Mumbai, Maharashtra, India",
+        "rule": "fuzzy",
+        "title": "Lead Software Engineer - Full Stack/AI Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225"
+      },
+      "oraclecloud:210819292": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "Asset Servicing Specialist",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819292"
       },
       "oraclecloud:210819378": {
         "decision": "near_miss",
@@ -70335,6 +70733,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-292939"
       },
       "phenom:R-292945": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "fuzzy",
@@ -71244,6 +71643,14 @@
         "title": "Manager Partnership",
         "url": "https://jobs.lever.co/meesho/90bd9dc0-07c0-4461-8d02-4a562eb87004"
       },
+      "lever:9205b29b-1f94-46b9-93b9-585cb0aebcd9": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, Karnataka",
+        "rule": "none",
+        "title": "Product Manager II - Ranking",
+        "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9"
+      },
       "lever:93e6d880-d65e-4764-b280-8ea2eb85b7c7": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -71525,6 +71932,7 @@
         "url": "https://careers.micron.com/careers/job/38769519"
       },
       "eightfold:38769521": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71686,6 +72094,7 @@
         "url": "https://careers.micron.com/careers/job/41564220"
       },
       "eightfold:41830240": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71694,6 +72103,7 @@
         "url": "https://careers.micron.com/careers/job/41830240"
       },
       "eightfold:41830255": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71710,6 +72120,7 @@
         "url": "https://careers.micron.com/careers/job/41830273"
       },
       "eightfold:41830293": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71718,6 +72129,7 @@
         "url": "https://careers.micron.com/careers/job/41830293"
       },
       "eightfold:41830301": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71758,6 +72170,7 @@
         "url": "https://careers.micron.com/careers/job/41854424"
       },
       "eightfold:41854437": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71889,6 +72302,7 @@
         "url": "https://careers.micron.com/careers/job/42296028"
       },
       "eightfold:42296091": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71897,6 +72311,7 @@
         "url": "https://careers.micron.com/careers/job/42296091"
       },
       "eightfold:42301276": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71913,6 +72328,7 @@
         "url": "https://careers.micron.com/careers/job/42499160"
       },
       "eightfold:42539530": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71921,6 +72337,7 @@
         "url": "https://careers.micron.com/careers/job/42539530"
       },
       "eightfold:42566633": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71929,6 +72346,7 @@
         "url": "https://careers.micron.com/careers/job/42566633"
       },
       "eightfold:42799877": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71937,6 +72355,7 @@
         "url": "https://careers.micron.com/careers/job/42799877"
       },
       "eightfold:42834815": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71971,6 +72390,7 @@
         "url": "https://careers.micron.com/careers/job/43060687"
       },
       "eightfold:43060740": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -71979,6 +72399,7 @@
         "url": "https://careers.micron.com/careers/job/43060740"
       },
       "eightfold:43060907": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
@@ -72004,6 +72425,7 @@
         "url": "https://careers.micron.com/careers/job/43133519"
       },
       "eightfold:43133722": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72012,6 +72434,7 @@
         "url": "https://careers.micron.com/careers/job/43133722"
       },
       "eightfold:43206887": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72141,6 +72564,7 @@
         "url": "https://careers.micron.com/careers/job/43526140"
       },
       "eightfold:43531099": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72149,6 +72573,7 @@
         "url": "https://careers.micron.com/careers/job/43531099"
       },
       "eightfold:43556068": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72157,6 +72582,7 @@
         "url": "https://careers.micron.com/careers/job/43556068"
       },
       "eightfold:43606855": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72165,6 +72591,7 @@
         "url": "https://careers.micron.com/careers/job/43606855"
       },
       "eightfold:43607996": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72181,6 +72608,7 @@
         "url": "https://careers.micron.com/careers/job/43617841"
       },
       "eightfold:43645437": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72302,7 +72730,6 @@
         "url": "https://careers.micron.com/careers/job/43844272"
       },
       "eightfold:43844283": {
-        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72359,6 +72786,7 @@
         "url": "https://careers.micron.com/careers/job/44125362"
       },
       "eightfold:44139142": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72401,6 +72829,7 @@
         "url": "https://careers.micron.com/careers/job/44139875"
       },
       "eightfold:44146156": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72427,6 +72856,7 @@
         "url": "https://careers.micron.com/careers/job/44146168"
       },
       "eightfold:44146170": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -72872,6 +73302,7 @@
         "url": "https://careers.micron.com/careers/job/44790959"
       },
       "eightfold:44811505": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -73088,7 +73519,6 @@
         "url": "https://careers.micron.com/careers/job/45118243"
       },
       "eightfold:45118244": {
-        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74227,6 +74657,22 @@
         "title": "Senior/Staff/Principal CAD Product Development Engineer",
         "url": "https://careers.micron.com/careers/job/46082331"
       },
+      "eightfold:46092110": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gujarat, India",
+        "rule": "none",
+        "title": "Post Electrical QDR Technician",
+        "url": "https://careers.micron.com/careers/job/46092110"
+      },
+      "eightfold:46092265": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Gujarat, India",
+        "rule": "none",
+        "title": "Post Electrical QDR Technician",
+        "url": "https://careers.micron.com/careers/job/46092265"
+      },
       "eightfold:46092362": {
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
@@ -74268,6 +74714,7 @@
         "url": "https://careers.micron.com/careers/job/46168379"
       },
       "eightfold:46168626": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-21T00:41+00:00",
         "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
@@ -74276,6 +74723,7 @@
         "url": "https://careers.micron.com/careers/job/46168626"
       },
       "eightfold:46170902": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-21T00:41+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74503,6 +74951,14 @@
         "title": "Senior Director - Design",
         "url": "https://jobs.myntra.com/jobs/2771748982"
       },
+      "spire2grow:2785704742": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bangalore, Karnataka, India",
+        "rule": "none",
+        "title": "Apprentice",
+        "url": "https://jobs.myntra.com/jobs/2785704742"
+      },
       "spire2grow:279627119": {
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -74686,6 +75142,7 @@
         "url": "https://jobs.myntra.com/jobs/5057564538"
       },
       "spire2grow:5128722469": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
         "location": "Bangalore, Karnataka, India",
@@ -75340,6 +75797,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342933"
       },
       "oraclecloud:342934": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -75385,6 +75843,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343194"
       },
       "oraclecloud:343406": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -78762,6 +79221,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351858"
       },
       "oraclecloud:351859": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -79110,6 +79570,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352231"
       },
       "oraclecloud:352242": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-05T14:14+00:00",
         "rule": "fuzzy",
@@ -80941,6 +81402,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354428"
       },
       "oraclecloud:354429": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "India; BENGALURU, KARNATAKA, India",
@@ -81288,6 +81750,14 @@
         "rule": "fuzzy",
         "title": "Senior Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354902"
+      },
+      "oraclecloud:354968": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "India",
+        "rule": "fuzzy",
+        "title": "Support Engineer 1",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354968"
       },
       "oraclecloud:354997": {
         "decision": "near_miss",
@@ -81966,6 +82436,14 @@
         "title": "Gurgaon Data Engineer",
         "url": "https://careers.payu.in/PayU/job/Gurgaon-Data-Engineer/54433080/"
       },
+      "sitemap:https://careers.payu.in/PayU/job/Gurgaon-Data-Science-Intern/54641580/": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "India",
+        "rule": "exclude",
+        "title": "Gurgaon Data Science Intern",
+        "url": "https://careers.payu.in/PayU/job/Gurgaon-Data-Science-Intern/54641580/"
+      },
       "sitemap:https://careers.payu.in/PayU/job/Gurgaon-Data-Science-Manager-BFSI/3838780/": {
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
@@ -82154,6 +82632,7 @@
         "url": "https://careers.payu.in/PayU/job/Gurgaon-P3-Assistant-Manager-Sales/53931480/"
       },
       "sitemap:https://careers.payu.in/PayU/job/Gurgaon-P3-Assistant-Manager-Taxation/54098380/": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
         "location": "India",
@@ -82299,6 +82778,7 @@
         "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Manager-Supply-Chain-Financing/53899180/"
       },
       "sitemap:https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer-AI/54568380/": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "India",
@@ -82307,6 +82787,7 @@
         "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer-AI/54568380/"
       },
       "sitemap:https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer-AI/54568480/": {
+        "closed": "2026-12-23",
         "decision": "near_miss",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "India",
@@ -85603,6 +86084,7 @@
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004942"
       },
       "smartrecruiters:1000000000004965": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -86669,6 +87151,7 @@
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008763"
       },
       "smartrecruiters:1000000000008812": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru; Karnataka; India",
@@ -86677,6 +87160,7 @@
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
       },
       "smartrecruiters:1000000000008818": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru; Karnataka; India",
@@ -86821,6 +87305,14 @@
         "rule": "none",
         "title": "Manager, Disputes",
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009046"
+      },
+      "smartrecruiters:1000000000009069": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Bengaluru; Karnataka; India",
+        "rule": "none",
+        "title": "RTA Executive, WFM",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009069"
       }
     }
   },
@@ -87023,6 +87515,7 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005"
       },
       "greenhouse:4757185005": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Bengaluru; Platforms",
@@ -87310,6 +87803,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.7939330?gh_jid=7939330"
       },
       "greenhouse:7942501": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -87497,6 +87991,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8154541?gh_jid=8154541"
       },
       "greenhouse:8157246": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -87625,6 +88120,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8223186?gh_jid=8223186"
       },
       "greenhouse:8223214": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -87632,6 +88128,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8223214?gh_jid=8223214"
       },
       "greenhouse:8223279": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -88249,6 +88746,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288"
       },
       "greenhouse:8352451": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -88399,6 +88897,7 @@
         "url": "https://www.rubrik.com/company/careers/departments/job.8367768?gh_jid=8367768"
       },
       "greenhouse:8370556": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -98037,6 +98536,14 @@
         "title": "Head of Sales, Payments APAC",
         "url": "https://stripe.com/jobs/search?gh_jid=8348332"
       },
+      "greenhouse:8348606": {
+        "decision": "dropped",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "Chicago, IL; US",
+        "rule": "location",
+        "title": "Sales Manager, Velocity Platforms, Hunter",
+        "url": "https://stripe.com/jobs/search?gh_jid=8348606"
+      },
       "greenhouse:8348731": {
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
@@ -100081,6 +100588,7 @@
         "url": "https://www.thoughtworks.com/en-in/careers/jobs/38148f5a-c163-43d8-82d3-ae42cc3ab5c8"
       },
       "playwright:https://www.thoughtworks.com/en-in/careers/jobs/3a0f28ce-28a0-4868-a1cf-85a587afa2b9": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-11-29T08:40+00:00",
         "rule": null,
@@ -100295,6 +100803,7 @@
         "url": "https://www.thoughtworks.com/en-in/careers/jobs/89c79408-8341-445d-8278-ddd6bc8957d7"
       },
       "playwright:https://www.thoughtworks.com/en-in/careers/jobs/8cd7d5dc-fcce-467a-8fb0-3c2e424bfc9b": {
+        "closed": "2026-12-23",
         "decision": "dropped",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Singapore Singapore",
@@ -100399,6 +100908,7 @@
         "url": "https://www.thoughtworks.com/en-in/careers/jobs/b376a44d-cad2-4b96-afbc-23f1f69a90cb"
       },
       "playwright:https://www.thoughtworks.com/en-in/careers/jobs/b598bc9d-3964-418b-aa4b-e0cf6e3affb2": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-11-29T08:40+00:00",
         "rule": null,
@@ -100887,6 +101397,14 @@
         "title": "foods th cx mt assistant manager",
         "url": "https://careers.unilever.com/en/job/bangkok/foods-th-cx-mt-assistant-manager/34155/104914419600"
       },
+      "sitemap:https://careers.unilever.com/en/job/bangkok/foods-th-gtm-excellence-assistant-manager/34155/104955338976": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "foods th gtm excellence assistant manager",
+        "url": "https://careers.unilever.com/en/job/bangkok/foods-th-gtm-excellence-assistant-manager/34155/104955338976"
+      },
       "sitemap:https://careers.unilever.com/en/job/bangkok/foods-th-logistics-assistant-manager/34155/104914419216": {
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
@@ -100894,6 +101412,14 @@
         "rule": "none",
         "title": "foods th logistics assistant manager",
         "url": "https://careers.unilever.com/en/job/bangkok/foods-th-logistics-assistant-manager/34155/104914419216"
+      },
+      "sitemap:https://careers.unilever.com/en/job/bangkok/foods-thailand-gt-channel-development-lead/34155/104955339392": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "foods thailand gt channel development lead",
+        "url": "https://careers.unilever.com/en/job/bangkok/foods-thailand-gt-channel-development-lead/34155/104955339392"
       },
       "sitemap:https://careers.unilever.com/en/job/bangkok/foods-thailand-gtm-she-assistant-manager/34155/104334067872": {
         "decision": "reject",
@@ -101837,6 +102363,7 @@
         "url": "https://careers.unilever.com/en/job/chicago/instrumentation-electrical-technician/34155/104401849184"
       },
       "sitemap:https://careers.unilever.com/en/job/chicago/maintenance-mechanic-team-lead-line-technician/34155/97936957040": {
+        "closed": "2026-12-23",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -101931,6 +102458,7 @@
         "url": "https://careers.unilever.com/en/job/city-of-taguig/foods-greater-asia-logistics-excellence-manager/34155/104620665200"
       },
       "sitemap:https://careers.unilever.com/en/job/city-of-taguig/foods-ph-category-strategy-manager-cooking-aids/34155/104909269760": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T06:36+00:00",
         "location": "",
@@ -102428,6 +102956,7 @@
         "url": "https://careers.unilever.com/en/job/col-bosques-de-las-lomas/financial-control-analyst/34155/104146027536"
       },
       "sitemap:https://careers.unilever.com/en/job/col-bosques-de-las-lomas/foods-mexico-finance-business-partner/34155/104308356736": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "",
@@ -103049,12 +103578,28 @@
         "title": "safety executive",
         "url": "https://careers.unilever.com/en/job/hamirpur/safety-executive/34155/104918719920"
       },
+      "sitemap:https://careers.unilever.com/en/job/hammond/forklift-logstic-operator/34155/104950177488": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "forklift logstic operator",
+        "url": "https://careers.unilever.com/en/job/hammond/forklift-logstic-operator/34155/104950177488"
+      },
       "sitemap:https://careers.unilever.com/en/job/hammond/instrumentation-electrical-technician/34155/102741403216": {
         "decision": "reject",
         "first_seen": "2026-11-30T08:00+00:00",
         "rule": "none",
         "title": "instrumentation electrical technician",
         "url": "https://careers.unilever.com/en/job/hammond/instrumentation-electrical-technician/34155/102741403216"
+      },
+      "sitemap:https://careers.unilever.com/en/job/hammond/line-operator/34155/104950177408": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "line operator",
+        "url": "https://careers.unilever.com/en/job/hammond/line-operator/34155/104950177408"
       },
       "sitemap:https://careers.unilever.com/en/job/hammond/maintenance-packaging-machinist/34155/104935143888": {
         "decision": "reject",
@@ -104767,6 +105312,14 @@
         "title": "key account manager chains and cpu",
         "url": "https://careers.unilever.com/en/job/kuala-lumpur/key-account-manager-chains-and-cpu/34155/104873083456"
       },
+      "sitemap:https://careers.unilever.com/en/job/kuala-lumpur/marketing-manager-head-of-foods-retail/34155/104955338384": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "marketing manager head of foods retail",
+        "url": "https://careers.unilever.com/en/job/kuala-lumpur/marketing-manager-head-of-foods-retail/34155/104955338384"
+      },
       "sitemap:https://careers.unilever.com/en/job/kuala-lumpur/mt-dcomm-lead/34155/104710337072": {
         "decision": "reject",
         "first_seen": "2026-12-17T10:10+00:00",
@@ -104945,6 +105498,14 @@
         "rule": "none",
         "title": "territory manager lahore",
         "url": "https://careers.unilever.com/en/job/lahore/territory-manager-lahore/34155/102161280464"
+      },
+      "sitemap:https://careers.unilever.com/en/job/lahore/territory-manager-lahore/34155/104955339520": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "territory manager lahore",
+        "url": "https://careers.unilever.com/en/job/lahore/territory-manager-lahore/34155/104955339520"
       },
       "sitemap:https://careers.unilever.com/en/job/leeds/automation-engineer/34155/103696029968": {
         "closed": "2026-12-11",
@@ -106017,6 +106578,7 @@
         "url": "https://careers.unilever.com/en/job/recife/promotor-de-merchandising/34155/104638522816"
       },
       "sitemap:https://careers.unilever.com/en/job/recife/promotor-de-merchandising/34155/104927316176": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T20:48+00:00",
         "location": "",
@@ -106113,6 +106675,7 @@
         "url": "https://careers.unilever.com/en/job/rio-de-janeiro/promotor-de-merchandising/34155/104722554432"
       },
       "sitemap:https://careers.unilever.com/en/job/rogers/associate-customer-business-manager-walmart-condiments/34155/103489258096": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-10T01:43+00:00",
         "location": "",
@@ -106788,6 +107351,7 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/coordenador-de-trade-marketing-canal-cash-and-carry/34155/104765246752"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/coordenador-fiscal/34155/100629722368": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-09T00:03+00:00",
         "location": "",
@@ -107264,6 +107828,14 @@
         "title": "foods id assistant brand manager",
         "url": "https://careers.unilever.com/en/job/tangerang/foods-id-assistant-brand-manager/34155/104878161088"
       },
+      "sitemap:https://careers.unilever.com/en/job/tangerang/foods-id-assistant-manager-dt-customer-facing-outer-island-ufs-retail/34155/104950177360": {
+        "decision": "reject",
+        "first_seen": "2026-12-23T07:48+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "foods id assistant manager dt customer facing outer island ufs retail",
+        "url": "https://careers.unilever.com/en/job/tangerang/foods-id-assistant-manager-dt-customer-facing-outer-island-ufs-retail/34155/104950177360"
+      },
       "sitemap:https://careers.unilever.com/en/job/tangerang/foods-id-asst-finance-business-partner-manager-bango/34155/104878161296": {
         "decision": "reject",
         "first_seen": "2026-12-21T17:10+00:00",
@@ -107619,6 +108191,7 @@
         "url": "https://careers.unilever.com/en/job/vinhedo/auxiliar-de-movimentacao-de-materiais/34155/104894042944"
       },
       "sitemap:https://careers.unilever.com/en/job/vinhedo/auxiliar-de-movimentacao-de-materiais/34155/104935143920": {
+        "closed": "2026-12-23",
         "decision": "reject",
         "first_seen": "2026-12-22T20:48+00:00",
         "location": "",

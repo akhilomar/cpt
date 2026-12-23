@@ -12,62 +12,62 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
-| 2026-12-21 | 503 | 130 |
+| 2026-12-21 | 552 | 137 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 740 | 194 | 2008 | 4 |
-| Unilever | 595 | 3 | 337 | 7 |
-| JPMorgan Chase | 360 | 174 | 265 | 5.0 |
-| Oracle | 339 | 196 | 456 | 3.0 |
-| Barclays | 238 | 61 | 402 | 4 |
-| Cisco | 161 | 139 | 320 | 2 |
-| American Express | 155 | 28 | 69 | 7 |
-| Chevron | 146 | 26 | 123 | 11.5 |
+| Amazon | 756 | 198 | 1995 | 4 |
+| Unilever | 602 | 3 | 337 | 7 |
+| JPMorgan Chase | 365 | 175 | 257 | 5.0 |
+| Oracle | 340 | 197 | 452 | 3.0 |
+| Barclays | 238 | 61 | 394 | 4.0 |
+| Cisco | 165 | 140 | 322 | 2.0 |
+| American Express | 160 | 28 | 77 | 7.0 |
+| Chevron | 146 | 26 | 118 | 11.0 |
 | Intuit | 145 | 8 | 573 | 3 |
-| Expedia Group | 139 | 9 | 136 | 4 |
+| Expedia Group | 140 | 9 | 138 | 4 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
-| Mastercard | 78 | 34 | 85 | 6.0 |
-| Adobe | 66 | 14 | 57 | 3.0 |
-| Goldman Sachs | 64 | 13 | 161 | 8 |
-| PhonePe | 59 | 14 | 186 | 4 |
-| Apple | 40 | 26 | 207 | 6.5 |
+| Mastercard | 78 | 34 | 84 | 6 |
+| Adobe | 67 | 14 | 57 | 3 |
+| Goldman Sachs | 65 | 13 | 161 | 8 |
+| PhonePe | 60 | 14 | 184 | 6 |
+| Apple | 40 | 26 | 204 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Razorpay | 30 | 3 | 24 | 5.5 |
+| Razorpay | 30 | 3 | 23 | 5 |
+| Micron | 25 | 17 | 311 | 2.0 |
 | Eli Lilly | 24 | 10 | 19 | 6.0 |
-| Micron | 23 | 17 | 334 | - |
-| PayU | 23 | 5 | 147 | 2.0 |
-| Myntra | 17 | 1 | 54 | 0 |
+| PayU | 24 | 5 | 145 | 3.5 |
+| Myntra | 18 | 1 | 54 | 0 |
+| Meesho | 12 | 1 | 63 | 7 |
 | Atlassian | 11 | 3 | 0 | 3 |
-| Meesho | 11 | 1 | 62 | 7 |
+| Databricks | 11 | 8 | 650 | 11 |
 | Stripe | 11 | 1 | 595 | 5.5 |
 | Bain | 10 | 4 | 96 | 13.0 |
-| Databricks | 10 | 8 | 653 | - |
-| Rubrik | 10 | 2 | 183 | 1 |
+| Rubrik | 10 | 2 | 177 | 1 |
 | CRED | 8 | 0 | 12 | 1 |
 | Snowflake | 7 | 4 | 299 | 6.5 |
 | Druva | 6 | 4 | 17 | 2.0 |
 | Airbnb | 5 | 0 | 107 | 5 |
+| Amadeus | 4 | 2 | 53 | 3 |
 | Angel One | 4 | 2 | 6 | - |
 | 6sense | 3 | 2 | 26 | - |
-| Amadeus | 3 | 2 | 52 | 3 |
-| Thoughtworks | 3 | 1 | 18 | 2.0 |
+| Thoughtworks | 3 | 1 | 16 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
 
 ## Cities, new jobs in 90 days
 
 | city | jobs |
 |---|---|
-| bengaluru | 1085 |
-| hyderabad | 373 |
-| gurugram | 177 |
-| mumbai | 160 |
-| india (city not given) | 137 |
+| bengaluru | 1106 |
+| hyderabad | 377 |
+| gurugram | 182 |
+| mumbai | 164 |
+| india (city not given) | 141 |
 | pune | 109 |
-| chennai | 47 |
-| delhi | 14 |
+| chennai | 49 |
+| delhi | 15 |
 | noida | 11 |
 | remote india | 4 |
 | kolkata | 3 |

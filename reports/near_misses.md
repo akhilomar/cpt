@@ -973,3 +973,8 @@
 | 2026-12-23 | Unilever | technical engineer automated systems and technology north america |  | location-unknown | 76 | [link](https://careers.unilever.com/en/job/englewood-cliffs/technical-engineer-automated-systems-and-technology-north-america/34155/104944336976) |
 | 2026-12-23 | Unilever | associate director packaging engineering na |  | location-unknown | 76 | [link](https://careers.unilever.com/en/job/jefferson-city/associate-director-packaging-engineering-na/34155/104944336912) |
 | 2026-12-23 | Amazon | Business Intelligence Engineer, Risk and Compliance Solutions (RCS) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10636034/business-intelligence-engineer-risk-and-compliance-solutions-rcs) |
+| 2026-12-23 | JPMorgan Chase | Lead Software Engineer - Full Stack/AI Engineer | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225) |
+| 2026-12-23 | Oracle | Support Engineer 1 | India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354968) |
+| 2026-12-23 | Cisco | Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years | Bangalore, India; Hyderabad, Telangāna, India | fuzzy | 85 | [link](https://careers.cisco.com/global/en/job/2034303) |
+| 2026-12-23 | Amazon | Support Engineer III, Quest | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635463/support-engineer-iii-quest) |
+| 2026-12-23 | Amazon | Business Developer, FaaS | Bengaluru, Karnataka, India | fuzzy | 82 | [link](https://www.amazon.jobs/en/jobs/10622218/business-developer-faas) |
