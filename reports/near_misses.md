@@ -970,3 +970,6 @@
 | 2026-12-22 | Amazon | Software Development Engineer, Alexa Kids Experience | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience) |
 | 2026-12-22 | Amazon | Support Engineer, Amazon Pharmacy Operations | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635347/support-engineer-amazon-pharmacy-operations) |
 | 2026-12-22 | Apple | Database Engineer (Search SRE) | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200701643-1052/database-engineer-search-sre?team=SFTWR) |
+| 2026-12-23 | Unilever | technical engineer automated systems and technology north america |  | location-unknown | 76 | [link](https://careers.unilever.com/en/job/englewood-cliffs/technical-engineer-automated-systems-and-technology-north-america/34155/104944336976) |
+| 2026-12-23 | Unilever | associate director packaging engineering na |  | location-unknown | 76 | [link](https://careers.unilever.com/en/job/jefferson-city/associate-director-packaging-engineering-na/34155/104944336912) |
+| 2026-12-23 | Amazon | Business Intelligence Engineer, Risk and Compliance Solutions (RCS) | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10636034/business-intelligence-engineer-risk-and-compliance-solutions-rcs) |
