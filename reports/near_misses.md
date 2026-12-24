@@ -1007,3 +1007,16 @@
 | 2026-12-23 | Amazon | Software Development Engineer II, Relay Fleet Technology | Gurugram, Haryana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology) |
 | 2026-12-23 | Amazon | Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp) |
 | 2026-12-24 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355183) |
+| 2026-12-24 | Mastercard | Vice President, Software Engineering | Pune, India, 411006 | fuzzy | 76 | [link](https://careers.mastercard.com/us/en/job/R-296630) |
+| 2026-12-24 | Goldman Sachs | The Core Engineering-L2-Bengaluru-Associate-Software Engineering | Bengaluru·India | fuzzy | 76 | [link](https://higher.gs.com/roles/192019) |
+| 2026-12-24 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354349) |
+| 2026-12-24 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2034672) |
+| 2026-12-24 | Cisco | Software Engineer (004) | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2034667) |
+| 2026-12-24 | PhonePe | Software Engineer - Backend (5-7) YOE, Core | Bengaluru; Karnataka; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009154) |
+| 2026-12-24 | Amazon | System Devlopment Engineer | Chennai, Tamil Nadu, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer) |
+| 2026-12-24 | Amazon | System Development Engineer, Kindle Ingestion eXperience | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) |
+| 2026-12-24 | Amazon | Software Development Engineer II, Featured Merchant Algorithm | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm) |
+| 2026-12-24 | Amazon | Support Engineer II, CMT Tech Support | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634418/support-engineer-ii-cmt-tech-support) |
+| 2026-12-24 | Amazon | Software Dev Engineer, Int'l TechnologyEURegionalfund | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10569098/software-dev-engineer-int-l-technologyeuregionalfund) |
+| 2026-12-24 | Amazon | Quality Assurance Engineer II, Prime Benefits, Pricing & Constructs | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10571451/quality-assurance-engineer-ii-prime-benefits-pricing-constructs) |
+| 2026-12-24 | Apple | Software Engineer — Search & Indexing Platform, Apple Ads | Hyderabad | fuzzy | 87 | [link](https://jobs.apple.com/en-in/details/200692400-1052/software-engineer-search-indexing-platform-apple-ads?team=SFTWR) |
