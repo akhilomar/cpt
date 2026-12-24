@@ -1020,3 +1020,15 @@
 | 2026-12-24 | Amazon | Software Dev Engineer, Int'l TechnologyEURegionalfund | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10569098/software-dev-engineer-int-l-technologyeuregionalfund) |
 | 2026-12-24 | Amazon | Quality Assurance Engineer II, Prime Benefits, Pricing & Constructs | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10571451/quality-assurance-engineer-ii-prime-benefits-pricing-constructs) |
 | 2026-12-24 | Apple | Software Engineer — Search & Indexing Platform, Apple Ads | Hyderabad | fuzzy | 87 | [link](https://jobs.apple.com/en-in/details/200692400-1052/software-engineer-search-indexing-platform-apple-ads?team=SFTWR) |
+| 2026-12-24 | Barclays | Test Engineer | Pune, India | fuzzy | 77 | [link](https://search.jobs.barclays/job/pune/test-engineer/13015/104292733632) |
+| 2026-12-24 | Barclays | .Net Developer | Pune, India | fuzzy | 92 | [link](https://search.jobs.barclays/job/pune/net-developer/13015/103779995568) |
+| 2026-12-24 | Barclays | API Software Engineer - AVP | Bengaluru, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/bengaluru/api-software-engineer-avp/13015/102293927296) |
+| 2026-12-24 | Mastercard | Senior Software Engineer (Java) | Pune, India, 411006 | fuzzy | 76 | [link](https://careers.mastercard.com/us/en/job/R-289595) |
+| 2026-12-24 | Mastercard | Software Engineer | Pune, India, 411006 | fuzzy | 80 | [link](https://careers.mastercard.com/us/en/job/R-290463) |
+| 2026-12-24 | Databricks | Workday Integration Developer | Bengaluru, India | fuzzy | 82 | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) |
+| 2026-12-24 | Oracle | Manager, Platform Software Engineering | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355406) |
+| 2026-12-24 | Oracle | Senior Quality Engineer | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355307) |
+| 2026-12-24 | Oracle | Software Developer 4 | India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354696) |
+| 2026-12-24 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2015029) |
+| 2026-12-24 | Amazon | Software Dev Engineer II, Ads AI Core Infra | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10628285/software-dev-engineer-ii-ads-ai-core-infra) |
+| 2026-12-24 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10615120/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) |
