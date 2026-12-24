@@ -12,35 +12,35 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
-| 2026-12-21 | 781 | 198 |
+| 2026-12-21 | 786 | 201 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
 | Amazon | 814 | 210 | 1987 | 4.0 |
-| Unilever | 628 | 3 | 343 | 7 |
+| Unilever | 628 | 3 | 325 | 7 |
 | JPMorgan Chase | 377 | 180 | 262 | 5.0 |
-| Oracle | 361 | 214 | 449 | 3 |
+| Oracle | 363 | 215 | 451 | 3 |
 | Barclays | 269 | 67 | 392 | 4.0 |
-| American Express | 179 | 28 | 86 | 7 |
-| Cisco | 174 | 148 | 310 | 2.0 |
+| American Express | 179 | 28 | 71 | 7.0 |
+| Cisco | 174 | 148 | 306 | 2.0 |
 | Chevron | 154 | 26 | 122 | 10.0 |
-| Intuit | 149 | 8 | 565 | 4 |
+| Intuit | 149 | 8 | 562 | 4 |
 | Expedia Group | 142 | 9 | 129 | 5.0 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
-| Mastercard | 86 | 37 | 86 | 6.0 |
+| Mastercard | 86 | 37 | 81 | 6.0 |
 | Adobe | 67 | 14 | 57 | 3 |
-| Goldman Sachs | 67 | 14 | 157 | 8.0 |
+| Goldman Sachs | 67 | 14 | 155 | 8.0 |
 | PhonePe | 63 | 15 | 186 | 5.0 |
-| Apple | 43 | 27 | 205 | 6.5 |
+| Apple | 46 | 29 | 208 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 30 | 21 | 334 | 5 |
+| Micron | 30 | 21 | 336 | 5 |
 | Razorpay | 30 | 3 | 20 | 6.5 |
-| Eli Lilly | 25 | 10 | 20 | 6 |
-| Myntra | 24 | 1 | 56 | 0 |
+| Eli Lilly | 25 | 10 | 18 | 7 |
+| Myntra | 24 | 1 | 54 | 0 |
 | PayU | 24 | 5 | 142 | 2 |
-| Databricks | 13 | 9 | 637 | - |
+| Databricks | 13 | 9 | 635 | - |
 | Meesho | 13 | 1 | 63 | 7 |
 | Rubrik | 13 | 2 | 177 | 1 |
 | Atlassian | 11 | 3 | 0 | 3 |
@@ -60,11 +60,11 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1190 |
+| bengaluru | 1193 |
 | hyderabad | 392 |
 | gurugram | 201 |
 | mumbai | 168 |
-| india (city not given) | 162 |
+| india (city not given) | 164 |
 | pune | 121 |
 | chennai | 54 |
 | delhi | 16 |
@@ -83,10 +83,10 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Senior Core Infrastructure Engineer | 17 |
 | Senior Application Software Engineer | 13 |
 | Software Dev Engineer II, Amazon Freight | 9 |
+| Core Infrastructure Engineer 2 | 9 |
 | System Development Engineer, Amazon Global Logistics | 8 |
 | Senior Site Reliability Engineer | 8 |
 | Principal Platform Software Engineer | 8 |
-| Core Infrastructure Engineer 2 | 8 |
 | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
 | Lead Software Engineer | 7 |
 | Support Engineer 2 | 7 |

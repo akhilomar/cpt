@@ -1032,3 +1032,6 @@
 | 2026-12-24 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2015029) |
 | 2026-12-24 | Amazon | Software Dev Engineer II, Ads AI Core Infra | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10628285/software-dev-engineer-ii-ads-ai-core-infra) |
 | 2026-12-24 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10615120/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) |
+| 2026-12-24 | Oracle | Core Infrastructure Engineer 2 | India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353986) |
+| 2026-12-24 | Apple | Site Reliability Engineer | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200701540-0321/site-reliability-engineer?team=SFTWR) |
+| 2026-12-24 | Apple | Site Reliability Engineer | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200701539-0321/site-reliability-engineer?team=SFTWR) |
