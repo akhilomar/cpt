@@ -1006,3 +1006,4 @@
 | 2026-12-23 | Oracle | Principal Data Systems Software Engineer | India; BENGALURU, KARNATAKA, India; PUNE, MAHARASHTRA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354719) |
 | 2026-12-23 | Amazon | Software Development Engineer II, Relay Fleet Technology | Gurugram, Haryana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology) |
 | 2026-12-23 | Amazon | Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp) |
+| 2026-12-24 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355183) |
