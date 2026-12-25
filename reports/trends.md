@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-24 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-25 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -12,17 +12,17 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
-| 2026-12-21 | 786 | 201 |
+| 2026-12-21 | 800 | 203 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
 | Amazon | 814 | 210 | 1987 | 4.0 |
-| Unilever | 628 | 3 | 325 | 7 |
+| Unilever | 628 | 3 | 318 | 7 |
 | JPMorgan Chase | 377 | 180 | 262 | 5.0 |
-| Oracle | 363 | 215 | 451 | 3 |
-| Barclays | 269 | 67 | 392 | 4.0 |
+| Oracle | 364 | 216 | 451 | 3.0 |
+| Barclays | 282 | 68 | 387 | 4.0 |
 | American Express | 179 | 28 | 71 | 7.0 |
 | Cisco | 174 | 148 | 306 | 2.0 |
 | Chevron | 154 | 26 | 122 | 10.0 |
@@ -40,15 +40,15 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Eli Lilly | 25 | 10 | 18 | 7 |
 | Myntra | 24 | 1 | 54 | 0 |
 | PayU | 24 | 5 | 142 | 2 |
-| Databricks | 13 | 9 | 635 | - |
+| Databricks | 13 | 9 | 634 | - |
 | Meesho | 13 | 1 | 63 | 7 |
 | Rubrik | 13 | 2 | 177 | 1 |
 | Atlassian | 11 | 3 | 0 | 3 |
 | Bain | 11 | 4 | 98 | 17 |
-| Stripe | 11 | 1 | 588 | 5.5 |
+| Stripe | 11 | 1 | 587 | 5.5 |
 | CRED | 8 | 0 | 12 | 1 |
 | Snowflake | 7 | 4 | 293 | 6.5 |
-| Amadeus | 6 | 2 | 52 | 3 |
+| Amadeus | 6 | 2 | 48 | 4 |
 | Angel One | 6 | 4 | 8 | - |
 | Druva | 6 | 4 | 16 | 4 |
 | Airbnb | 5 | 0 | 105 | 5 |
@@ -60,9 +60,9 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1193 |
+| bengaluru | 1194 |
 | hyderabad | 392 |
-| gurugram | 201 |
+| gurugram | 202 |
 | mumbai | 168 |
 | india (city not given) | 164 |
 | pune | 121 |
@@ -96,4 +96,4 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Data Engineer | 6 |
 | Senior Software Engineer | 6 |
 | Principal Core Infrastructure Engineer | 6 |
-| Support Engineer, Amazon Pharmacy Operations | 5 |
+| Support Engineer 1 | 6 |
