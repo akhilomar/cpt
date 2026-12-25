@@ -12,22 +12,22 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
-| 2026-12-21 | 800 | 203 |
+| 2026-12-21 | 811 | 205 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 814 | 210 | 1987 | 4.0 |
-| Unilever | 628 | 3 | 318 | 7 |
+| Amazon | 820 | 210 | 1980 | 4 |
+| Unilever | 628 | 3 | 305 | 7 |
 | JPMorgan Chase | 377 | 180 | 262 | 5.0 |
-| Oracle | 364 | 216 | 451 | 3.0 |
+| Oracle | 367 | 218 | 447 | 3 |
 | Barclays | 282 | 68 | 387 | 4.0 |
-| American Express | 179 | 28 | 71 | 7.0 |
-| Cisco | 174 | 148 | 306 | 2.0 |
-| Chevron | 154 | 26 | 122 | 10.0 |
+| American Express | 179 | 28 | 64 | 7.0 |
+| Cisco | 174 | 148 | 303 | 2.0 |
+| Chevron | 156 | 26 | 120 | 9.0 |
 | Intuit | 149 | 8 | 562 | 4 |
-| Expedia Group | 142 | 9 | 129 | 5.0 |
+| Expedia Group | 142 | 9 | 126 | 5.0 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 86 | 37 | 81 | 6.0 |
 | Adobe | 67 | 14 | 57 | 3 |
@@ -35,10 +35,10 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | PhonePe | 63 | 15 | 186 | 5.0 |
 | Apple | 46 | 29 | 208 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 30 | 21 | 336 | 5 |
+| Micron | 30 | 21 | 326 | 5 |
 | Razorpay | 30 | 3 | 20 | 6.5 |
 | Eli Lilly | 25 | 10 | 18 | 7 |
-| Myntra | 24 | 1 | 54 | 0 |
+| Myntra | 24 | 1 | 52 | 0 |
 | PayU | 24 | 5 | 142 | 2 |
 | Databricks | 13 | 9 | 634 | - |
 | Meesho | 13 | 1 | 63 | 7 |
@@ -60,11 +60,11 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1194 |
-| hyderabad | 392 |
+| bengaluru | 1197 |
+| hyderabad | 397 |
 | gurugram | 202 |
 | mumbai | 168 |
-| india (city not given) | 164 |
+| india (city not given) | 165 |
 | pune | 121 |
 | chennai | 54 |
 | delhi | 16 |
@@ -83,10 +83,10 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Senior Core Infrastructure Engineer | 17 |
 | Senior Application Software Engineer | 13 |
 | Software Dev Engineer II, Amazon Freight | 9 |
+| Principal Platform Software Engineer | 9 |
 | Core Infrastructure Engineer 2 | 9 |
 | System Development Engineer, Amazon Global Logistics | 8 |
 | Senior Site Reliability Engineer | 8 |
-| Principal Platform Software Engineer | 8 |
 | Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions | 7 |
 | Lead Software Engineer | 7 |
 | Support Engineer 2 | 7 |

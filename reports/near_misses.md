@@ -1037,3 +1037,5 @@
 | 2026-12-24 | Apple | Site Reliability Engineer | Bengaluru | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200701539-0321/site-reliability-engineer?team=SFTWR) |
 | 2026-12-25 | Barclays | Senior AI Engineer - AI platform Eng | Gurugram, India | fuzzy | 92 | [link](https://search.jobs.barclays/job/gurugram/senior-ai-engineer-ai-platform-eng/13015/105014422448) |
 | 2026-12-25 | Oracle | Support Engineer 1 | BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354751) |
+| 2026-12-25 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355402) |
+| 2026-12-25 | Oracle | Senior Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355409) |
