@@ -19511,6 +19511,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10618739/customer-experience-specialist-accounts-payable"
       },
       "amazon:10618741": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26504,6 +26505,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016954"
       },
       "oraclecloud:26016983": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26578,6 +26580,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017084"
       },
       "oraclecloud:26017085": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -26830,6 +26833,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017266"
       },
       "oraclecloud:26017268": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "Gurugram, HR, India",
@@ -27541,6 +27545,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017966"
       },
       "oraclecloud:26017970": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Gurugram, HR, India",
@@ -27837,6 +27842,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018279"
       },
       "oraclecloud:26018308": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-18T18:21+00:00",
         "location": "Gurugram, HR, India",
@@ -37607,6 +37613,7 @@
         "url": "https://search.jobs.barclays/job/new-york/engineering-manager-vp/13015/93156155904"
       },
       "sitemap:https://search.jobs.barclays/job/new-york/equity-avp-restaurants/13015/103579167360": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -37615,6 +37622,7 @@
         "url": "https://search.jobs.barclays/job/new-york/equity-avp-restaurants/13015/103579167360"
       },
       "sitemap:https://search.jobs.barclays/job/new-york/equity-research-aerospace-and-defense-defense-tech-avp/13015/95104583024": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -40341,6 +40349,14 @@
         "title": "vp solution architect",
         "url": "https://search.jobs.barclays/job/pune/vp-solution-architect/13015/104377336496"
       },
+      "sitemap:https://search.jobs.barclays/job/pune/vp-technology-and-operations-executive-recruiter-india/13015/104377340432": {
+        "decision": "reject",
+        "first_seen": "2026-12-25T21:33+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "vp technology and operations executive recruiter india",
+        "url": "https://search.jobs.barclays/job/pune/vp-technology-and-operations-executive-recruiter-india/13015/104377340432"
+      },
       "sitemap:https://search.jobs.barclays/job/reading/senior-wealth-planner-wealth-management/13015/103793627264": {
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
@@ -42817,6 +42833,7 @@
         "url": "https://careers.chevron.com/job/makati-city/bdrd-team-lead-accounts-payable-night-shift/38138/103187951408"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/business-analyst-finance/38138/102624427888": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "none",
@@ -42824,6 +42841,7 @@
         "url": "https://careers.chevron.com/job/makati-city/business-analyst-finance/38138/102624427888"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/business-analyst/38138/104460084752": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -42832,6 +42850,7 @@
         "url": "https://careers.chevron.com/job/makati-city/business-analyst/38138/104460084752"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/cash-applications-analyst-dayshift/38138/104281762864": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -42951,6 +42970,7 @@
         "url": "https://careers.chevron.com/job/makati-city/due-diligence-compliance-analyst/38138/104996454960"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/expat-payroll-tax-analyst/38138/104460084736": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -42959,6 +42979,7 @@
         "url": "https://careers.chevron.com/job/makati-city/expat-payroll-tax-analyst/38138/104460084736"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/expat-payroll-tax-analyst/38138/104460084768": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -42975,6 +42996,7 @@
         "url": "https://careers.chevron.com/job/makati-city/intercompany-analyst/38138/103679302640"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/intercompany-analyst/38138/104281762848": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "",
@@ -43069,6 +43091,7 @@
         "url": "https://careers.chevron.com/job/makati-city/retail-accounting-analyst/38138/104714905584"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/sap-s-4hana-finance-fico-functional-consultant/38138/102147550720": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": "none",
@@ -55744,6 +55767,7 @@
         "url": "https://careers.lilly.com/us/en/job/R-116570"
       },
       "phenom:R-116659": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "exclude",
@@ -72309,6 +72333,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-291285"
       },
       "phenom:R-291345": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-08T01:52+00:00",
         "location": "Gurgaon, India, 122002",
@@ -75251,6 +75276,7 @@
         "url": "https://careers.micron.com/careers/job/44790959"
       },
       "eightfold:44811505": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -76210,6 +76236,7 @@
         "url": "https://careers.micron.com/careers/job/45769219"
       },
       "eightfold:45769220": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -76282,6 +76309,7 @@
         "url": "https://careers.micron.com/careers/job/45769298"
       },
       "eightfold:45784621": {
+        "closed": "2026-12-25",
         "decision": "near_miss",
         "first_seen": "2026-12-17T10:29+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77516,6 +77544,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336378"
       },
       "oraclecloud:337237": {
+        "closed": "2026-12-25",
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "India",
@@ -83897,6 +83926,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354748"
       },
       "oraclecloud:354751": {
+        "closed": "2026-12-25",
         "decision": "near_miss",
         "first_seen": "2026-12-25T01:45+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -105629,6 +105659,7 @@
         "url": "https://careers.unilever.com/en/job/colombo/account-manager-distributive-trade/34155/101559582896"
       },
       "sitemap:https://careers.unilever.com/en/job/colombo/account-manager-distributive-trade/34155/104072710208": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -108541,6 +108572,7 @@
         "url": "https://careers.unilever.com/en/job/navi-mumbai/assistant-customer-excellence-manager/34155/104918720656"
       },
       "sitemap:https://careers.unilever.com/en/job/navi-mumbai/customer-development-manager/34155/103863513392": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
