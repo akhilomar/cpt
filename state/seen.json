@@ -20448,6 +20448,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10621725/investigation-specialist-sr-abbizops"
       },
       "amazon:10621726": {
+        "closed": "2026-12-25",
         "decision": "near_miss",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Delhi, Delhi, India",
@@ -21189,6 +21190,14 @@
         "rule": "none",
         "title": "VRMO Seller Onboard Asc - PT,  In-Person Verification - VAR",
         "url": "https://www.amazon.jobs/en/jobs/10623110/vrmo-seller-onboard-asc-pt-in-person-verification-var"
+      },
+      "amazon:10623117": {
+        "decision": "reject",
+        "first_seen": "2026-12-25T16:29+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "VRMO Manager II, Investigation, Fraud Prevention",
+        "url": "https://www.amazon.jobs/en/jobs/10623117/vrmo-manager-ii-investigation-fraud-prevention"
       },
       "amazon:10623120": {
         "closed": "2026-12-20",
@@ -24588,6 +24597,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil"
       },
       "amazon:10634098": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Delhi, India",
@@ -24596,6 +24606,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634098/transportation-representative-amazonnowco-row-apex"
       },
       "amazon:10634099": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Andhra Pradesh, India",
@@ -24604,6 +24615,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634099/transportation-representative-amazonnowco-row-apex"
       },
       "amazon:10634100": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Andhra Pradesh, India",
@@ -24612,6 +24624,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634100/transportation-representative-amazonnowco-row-apex"
       },
       "amazon:10634101": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Punjab, India",
@@ -24652,6 +24665,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634121/transportation-representative-amazonnowco-row-apex"
       },
       "amazon:10634123": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Telangana, India",
@@ -24660,6 +24674,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634123/transportation-representative-amazonnowco-row-apex"
       },
       "amazon:10634124": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Telangana, India",
@@ -24668,6 +24683,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634124/transportation-representative-amazonnowco-row-apex"
       },
       "amazon:10634125": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "Telangana, India",
@@ -26198,7 +26214,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016455"
       },
       "oraclecloud:26016472": {
-        "closed": "2026-12-22",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Gurugram, HR, India",
@@ -35446,6 +35461,7 @@
         "url": "https://search.jobs.barclays/job/glasgow/specialist-investment-operations/13015/93422774112"
       },
       "sitemap:https://search.jobs.barclays/job/glasgow/transaction-monitoring-daml-datf-quality-control-people-leader/13015/104783496176": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "",
@@ -36218,6 +36234,7 @@
         "url": "https://search.jobs.barclays/job/knutsford/gen-ai-architect/13015/94778657920"
       },
       "sitemap:https://search.jobs.barclays/job/knutsford/lead-full-stack-java-engineer/13015/100812843856": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36508,6 +36525,7 @@
         "url": "https://search.jobs.barclays/job/london/business-analyst/13015/100812844080"
       },
       "sitemap:https://search.jobs.barclays/job/london/business-development-director-financial-institutions-barclaycard-payments-bpl/13015/103168122912": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36964,6 +36982,7 @@
         "url": "https://search.jobs.barclays/job/london/quantitative-finance-associate-off-cycle-internship-programme-2027-london/13015/100174976080"
       },
       "sitemap:https://search.jobs.barclays/job/london/regional-sales-leader-barclaycard-payments-bpl/13015/104727837696": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "",
@@ -37123,6 +37142,7 @@
         "url": "https://search.jobs.barclays/job/london/structured-cabling-design-engineer/13015/99104684752"
       },
       "sitemap:https://search.jobs.barclays/job/london/technical-solution-consultant-barclaycard-payments-bpl/13015/104727840768": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "",
@@ -74206,7 +74226,6 @@
         "url": "https://careers.micron.com/careers/job/42254840"
       },
       "eightfold:42254909": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74248,7 +74267,6 @@
         "url": "https://careers.micron.com/careers/job/42296028"
       },
       "eightfold:42296091": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74305,7 +74323,6 @@
         "url": "https://careers.micron.com/careers/job/42834815"
       },
       "eightfold:43060673": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74322,7 +74339,6 @@
         "url": "https://careers.micron.com/careers/job/43060685"
       },
       "eightfold:43060687": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -75137,7 +75153,6 @@
         "url": "https://careers.micron.com/careers/job/44716528"
       },
       "eightfold:44716587": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -75179,7 +75194,6 @@
         "url": "https://careers.micron.com/careers/job/44719391"
       },
       "eightfold:44740691": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -75632,7 +75646,6 @@
         "url": "https://careers.micron.com/careers/job/45215519"
       },
       "eightfold:45272878": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -76029,7 +76042,6 @@
         "url": "https://careers.micron.com/careers/job/45685668"
       },
       "eightfold:45720484": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -76038,7 +76050,6 @@
         "url": "https://careers.micron.com/careers/job/45720484"
       },
       "eightfold:45720491": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -76535,7 +76546,6 @@
         "url": "https://careers.micron.com/careers/job/46074278"
       },
       "eightfold:46074472": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77367,6 +77377,7 @@
         "url": "https://jobs.myntra.com/jobs/8414044853"
       },
       "spire2grow:8547951069": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
         "location": "Bangalore, Karnataka, India",
@@ -77586,6 +77597,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338869"
       },
       "oraclecloud:339052": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -80587,6 +80599,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351727"
       },
       "oraclecloud:351728": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -80991,6 +81004,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351814"
       },
       "oraclecloud:351815": {
+        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -82972,6 +82986,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353618"
       },
       "oraclecloud:353640": {
+        "closed": "2026-12-25",
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "HYDERABAD, TELANGANA, India",
@@ -83662,6 +83677,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354510"
       },
       "oraclecloud:354511": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "CHENNAI, TAMIL NADU, India; MUMBAI, MAHARASHTRA, India; NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India",
@@ -83719,6 +83735,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354524"
       },
       "oraclecloud:354666": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-24T21:28+00:00",
         "location": "India",
@@ -83919,6 +83936,14 @@
         "rule": "fuzzy",
         "title": "Senior Platform Software Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354902"
+      },
+      "oraclecloud:354930": {
+        "decision": "near_miss",
+        "first_seen": "2026-12-25T16:29+00:00",
+        "location": "BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Senior Data Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354930"
       },
       "oraclecloud:354968": {
         "closed": "2026-12-24",
@@ -107416,7 +107441,16 @@
         "title": "nilever food solution digital marketing assistant manager",
         "url": "https://careers.unilever.com/en/job/istanbul/nilever-food-solution-digital-marketing-assistant-manager/34155/104638522448"
       },
+      "sitemap:https://careers.unilever.com/en/job/istanbul/planning-and-cx-excellence-specialist-turkey/34155/105000701264": {
+        "decision": "reject",
+        "first_seen": "2026-12-25T16:29+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "planning and cx excellence specialist turkey",
+        "url": "https://careers.unilever.com/en/job/istanbul/planning-and-cx-excellence-specialist-turkey/34155/105000701264"
+      },
       "sitemap:https://careers.unilever.com/en/job/istanbul/planning-and-cx-excellence-turkey/34155/105000701264": {
+        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-24T16:24+00:00",
         "location": "",
@@ -109895,7 +109929,6 @@
         "url": "https://careers.unilever.com/en/job/rueil-malmaison/responsable-de-secteur-gms-f-h-unilever-food/34155/97552129408"
       },
       "sitemap:https://careers.unilever.com/en/job/rueil-malmaison/responsable-de-secteur-marseille-gms-f-h-unilever-food/34155/104589209040": {
-        "closed": "2026-12-25",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
