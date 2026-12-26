@@ -1118,6 +1118,7 @@
         "url": "https://careers.adobe.com/us/en/job/R173915"
       },
       "phenom:R173917": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-10T01:43+00:00",
         "location": "Remote, Uttar Pradesh, India",
@@ -17982,6 +17983,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10615155/sr-key-account-manager-omnichannel"
       },
       "amazon:10615158": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -22897,6 +22899,14 @@
         "title": "Transportation Specialist, EU Fleet",
         "url": "https://www.amazon.jobs/en/jobs/10628173/transportation-specialist-eu-fleet"
       },
+      "amazon:10628174": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T19:40+00:00",
+        "location": "Gurugram, Haryana, India",
+        "rule": "none",
+        "title": "Transportation Specialist, EU Fleet",
+        "url": "https://www.amazon.jobs/en/jobs/10628174/transportation-specialist-eu-fleet"
+      },
       "amazon:10628177": {
         "closed": "2026-12-17",
         "decision": "reject",
@@ -23554,6 +23564,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10630615/gss-tech-sourcing-recruiter-wwas-ta-c-sourcing"
       },
       "amazon:10630623": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Chennai, Tamil Nadu, India",
@@ -24054,6 +24065,14 @@
         "rule": "fuzzy",
         "title": "Software Development Engineer II, Workplace Productivity",
         "url": "https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-workplace-productivity"
+      },
+      "amazon:10632684": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T19:40+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Senior Solutions Architect - Integrations",
+        "url": "https://www.amazon.jobs/en/jobs/10632684/senior-solutions-architect-integrations"
       },
       "amazon:10632685": {
         "decision": "reject",
@@ -25480,6 +25499,14 @@
         "title": "Team Lead, ASSPL-MUMBAI",
         "url": "https://www.amazon.jobs/en/jobs/10637637/team-lead-asspl-mumbai"
       },
+      "amazon:10637640": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T19:40+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Investigation Associate, Middle Mile Product & Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology"
+      },
       "amazon:3104755": {
         "closed": "2026-12-14",
         "decision": "baseline",
@@ -26418,6 +26445,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016746"
       },
       "oraclecloud:26016751": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-17T21:09+00:00",
         "location": "Gurugram, HR, India",
@@ -27730,6 +27758,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018142"
       },
       "oraclecloud:26018183": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-18T06:29+00:00",
         "location": "Gurugram, HR, India",
@@ -40558,6 +40587,7 @@
         "url": "https://search.jobs.barclays/job/singapore/investment-banking-financial-crime-officer/13015/104631702080"
       },
       "sitemap:https://search.jobs.barclays/job/singapore/investments-services-platforms-vp/13015/100066892960": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-23T21:16+00:00",
         "location": "",
@@ -74265,6 +74295,7 @@
         "url": "https://careers.micron.com/careers/job/42021684"
       },
       "eightfold:42058960": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -74395,6 +74426,7 @@
         "url": "https://careers.micron.com/careers/job/42834815"
       },
       "eightfold:43060673": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74411,6 +74443,7 @@
         "url": "https://careers.micron.com/careers/job/43060685"
       },
       "eightfold:43060687": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74419,6 +74452,7 @@
         "url": "https://careers.micron.com/careers/job/43060687"
       },
       "eightfold:43060740": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74427,6 +74461,7 @@
         "url": "https://careers.micron.com/careers/job/43060740"
       },
       "eightfold:43060907": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
@@ -74452,6 +74487,7 @@
         "url": "https://careers.micron.com/careers/job/43133519"
       },
       "eightfold:43133722": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74460,6 +74496,7 @@
         "url": "https://careers.micron.com/careers/job/43133722"
       },
       "eightfold:43206887": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -74485,6 +74522,7 @@
         "url": "https://careers.micron.com/careers/job/43282293"
       },
       "eightfold:43286436": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -80349,6 +80387,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351506"
       },
       "oraclecloud:351541": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -107539,6 +107578,14 @@
         "rule": "none",
         "title": "nilever food solution digital marketing assistant manager",
         "url": "https://careers.unilever.com/en/job/istanbul/nilever-food-solution-digital-marketing-assistant-manager/34155/104638522448"
+      },
+      "sitemap:https://careers.unilever.com/en/job/istanbul/packaging-procurement-assistant-manager-ptab-corrugates-and-flexibles/34155/105096257152": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T19:40+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "packaging procurement assistant manager ptab corrugates and flexibles",
+        "url": "https://careers.unilever.com/en/job/istanbul/packaging-procurement-assistant-manager-ptab-corrugates-and-flexibles/34155/105096257152"
       },
       "sitemap:https://careers.unilever.com/en/job/istanbul/planning-and-cx-excellence-specialist-turkey/34155/105000701264": {
         "decision": "reject",
