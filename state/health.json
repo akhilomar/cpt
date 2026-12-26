@@ -25,9 +25,9 @@
   },
   "Amadeus": {
     "alerted": null,
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
-    "last_error": "HTTP 429 https://amadeus.wd502.myworkdayjobs.com/wday/cxs/amadeus/jobs/jobs",
+    "last_error": null,
     "last_job_count": 52,
     "last_success": "2026-12-26"
   },
@@ -169,7 +169,7 @@
   },
   "JPMorgan Chase": {
     "alerted": "failing",
-    "consecutive_failures": 11,
+    "consecutive_failures": 12,
     "last_attempt": "2026-12-26",
     "last_error": "invalid JSON https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
     "last_job_count": 262,
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 40,
+    "consecutive_failures": 41,
     "last_attempt": "2026-12-26",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 40,
+    "consecutive_failures": 41,
     "last_attempt": "2026-12-26",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
