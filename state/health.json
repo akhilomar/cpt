@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 1972,
+    "last_job_count": 1971,
     "last_success": "2026-12-26"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 60,
+    "last_job_count": 59,
     "last_success": "2026-12-26"
   },
   "Angel One": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 125,
+    "last_job_count": 124,
     "last_success": "2026-12-26"
   },
   "Cisco": {
@@ -169,7 +169,7 @@
   },
   "JPMorgan Chase": {
     "alerted": "failing",
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "last_attempt": "2026-12-26",
     "last_error": "invalid JSON https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
     "last_job_count": 262,
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 37,
+    "consecutive_failures": 38,
     "last_attempt": "2026-12-26",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 334,
+    "last_job_count": 335,
     "last_success": "2026-12-26"
   },
   "Myntra": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 440,
+    "last_job_count": 439,
     "last_success": "2026-12-26"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 37,
+    "consecutive_failures": 38,
     "last_attempt": "2026-12-26",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -280,7 +280,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 399,
+    "last_job_count": 398,
     "last_success": "2026-12-26"
   },
   "Stripe": {
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 312,
+    "last_job_count": 303,
     "last_success": "2026-12-26"
   },
   "VMware (Broadcom)": {

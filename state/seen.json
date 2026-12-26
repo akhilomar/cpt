@@ -8947,6 +8947,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10554760/its-support-associate-it-services"
       },
       "amazon:10554765": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18198,6 +18199,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data"
       },
       "amazon:10615631": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -18764,6 +18766,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility"
       },
       "amazon:10616648": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -24062,6 +24065,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10632686/software-development-manager-alexa-kids-experience"
       },
       "amazon:10632734": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -25443,6 +25447,30 @@
         "rule": "none",
         "title": "Category Merchant Manager, MENA Marketplace",
         "url": "https://www.amazon.jobs/en/jobs/10637616/category-merchant-manager-mena-marketplace"
+      },
+      "amazon:10637633": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T08:33+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Senior Product Manager, Technical",
+        "url": "https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical"
+      },
+      "amazon:10637634": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T08:33+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "AI Benchmarking Spec. -Spanish",
+        "url": "https://www.amazon.jobs/en/jobs/10637634/ai-benchmarking-spec-spanish"
+      },
+      "amazon:10637637": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T08:33+00:00",
+        "location": "Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "Team Lead, ASSPL-MUMBAI",
+        "url": "https://www.amazon.jobs/en/jobs/10637637/team-lead-asspl-mumbai"
       },
       "amazon:3104755": {
         "closed": "2026-12-14",
@@ -27785,6 +27813,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018265"
       },
       "oraclecloud:26018266": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gurugram, HR, India",
@@ -42113,6 +42142,7 @@
         "url": "https://careers.chevron.com/job/buenos-aires/joint-interest-auditor/38138/103792339296"
       },
       "sitemap:https://careers.chevron.com/job/buenos-aires/labor-relations-counselor-latin-america/38138/96007846016": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -73933,7 +73963,6 @@
         "url": "https://careers.micron.com/careers/job/38769519"
       },
       "eightfold:38769521": {
-        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -84096,6 +84125,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355306"
       },
       "oraclecloud:355307": {
+        "closed": "2026-12-26",
         "decision": "near_miss",
         "first_seen": "2026-12-24T16:24+00:00",
         "location": "HYDERABAD, TELANGANA, India",
@@ -94280,6 +94310,7 @@
         "url": "https://jobs.ashbyhq.com/snowflake/8084aa87-1033-468b-8de6-296bf42581b8"
       },
       "ashby:8106ecf2-a0c4-46da-8cf7-98fc5f3bb50d": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -104171,6 +104202,14 @@
         "title": "assistant manager intercompany pec and governance",
         "url": "https://careers.unilever.com/en/job/bengaluru/assistant-manager-intercompany-pec-and-governance/34155/103239706544"
       },
+      "sitemap:https://careers.unilever.com/en/job/bengaluru/assistant-manager-it-controls-sme/34155/98568176624": {
+        "decision": "reject",
+        "first_seen": "2026-12-26T08:33+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "assistant manager it controls sme",
+        "url": "https://careers.unilever.com/en/job/bengaluru/assistant-manager-it-controls-sme/34155/98568176624"
+      },
       "sitemap:https://careers.unilever.com/en/job/bengaluru/assistant-manager-t-and-e/34155/102629228672": {
         "closed": "2026-12-06",
         "decision": "baseline",
@@ -106000,6 +106039,7 @@
         "url": "https://careers.unilever.com/en/job/etobicoke-west-mall/people-partner/34155/104054187408"
       },
       "sitemap:https://careers.unilever.com/en/job/etobicoke-west-mall/process-engineer/34155/104638522848": {
+        "closed": "2026-12-26",
         "decision": "near_miss",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "",
@@ -106442,6 +106482,7 @@
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/basic-operator/34155/104579484160"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/basic-operator/34155/104579484176": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "",
@@ -106625,6 +106666,7 @@
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/plant-maintenance-and-automation-lead/34155/101384961392"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/pm-technician-ky-thuat-vien-bao-tri-bao-duong/34155/104757718464": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "",
@@ -106846,6 +106888,7 @@
         "url": "https://careers.unilever.com/en/job/hoboken/collaborative-planning-forecasting-and-replenishment-cpfr-analyst-ufs/34155/104935143856"
       },
       "sitemap:https://careers.unilever.com/en/job/hoboken/customer-experience-associate-director/34155/104181813024": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -106885,6 +106928,7 @@
         "url": "https://careers.unilever.com/en/job/hoboken/financial-control-associate-manager/34155/104638522944"
       },
       "sitemap:https://careers.unilever.com/en/job/hoboken/go-to-market-safety-health-and-environment-north-america/34155/104596996928": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -106918,6 +106962,7 @@
         "url": "https://careers.unilever.com/en/job/hoboken/material-requirements-planning-team-lead/34155/104646663680"
       },
       "sitemap:https://careers.unilever.com/en/job/hoboken/packaging-procurement-assistant-manager-north-america-rigids-support/34155/104646663920": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -107339,6 +107384,7 @@
         "url": "https://careers.unilever.com/en/job/independence/processing-associate-mixer-compounder/34155/90357114608"
       },
       "sitemap:https://careers.unilever.com/en/job/independence/training-and-development-supervisor/34155/104646663984": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -107354,6 +107400,7 @@
         "url": "https://careers.unilever.com/en/job/independence/unilever-via-aerotek-packaging-associate-independence-mo/34155/100443676768"
       },
       "sitemap:https://careers.unilever.com/en/job/ipojuca/analista-de-qualidade-validacao/34155/104646664128": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "",
@@ -107608,6 +107655,7 @@
         "url": "https://careers.unilever.com/en/job/jefferson-city/facilities-supervisor/34155/104482597696"
       },
       "sitemap:https://careers.unilever.com/en/job/jefferson-city/facilities-technical-lead/34155/104491908464": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -109011,6 +109059,7 @@
         "url": "https://careers.unilever.com/en/job/piaui/promotor-de-merchandising/34155/104967296864"
       },
       "sitemap:https://careers.unilever.com/en/job/pilar/asistente-de-she/34155/103792281568": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
