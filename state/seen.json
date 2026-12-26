@@ -34502,6 +34502,7 @@
         "url": "https://search.jobs.barclays/job/chennai/analyst-capital-and-leverage-management/13015/104919808880"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104335174688": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -35759,6 +35760,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/fcs-senior-analyst/13015/104673993968"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/kyc-processing-analyst/13015/102281361296": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-25T01:45+00:00",
         "location": "",
@@ -37347,6 +37349,7 @@
         "url": "https://search.jobs.barclays/job/mumbai/assistant-vice-president-corporate-banking-business-oversight-compliance-barclays-bank-india/13015/100442636208"
       },
       "sitemap:https://search.jobs.barclays/job/mumbai/avp-tax/13015/102166836016": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -37971,6 +37974,7 @@
         "url": "https://search.jobs.barclays/job/newcastle-upon-tyne/head-of-mid-corporate-north-east/13015/105014423504"
       },
       "sitemap:https://search.jobs.barclays/job/noida/assistant-vice-president-non-tech-sourcing/13015/94817756448": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "",
@@ -39682,6 +39686,7 @@
         "url": "https://search.jobs.barclays/job/pune/sdet/13015/103767325360"
       },
       "sitemap:https://search.jobs.barclays/job/pune/sdet/13015/105014420992": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-25T01:45+00:00",
         "location": "",
@@ -39690,6 +39695,7 @@
         "url": "https://search.jobs.barclays/job/pune/sdet/13015/105014420992"
       },
       "sitemap:https://search.jobs.barclays/job/pune/sdet/13015/105014421072": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-25T01:45+00:00",
         "location": "",
@@ -73927,6 +73933,7 @@
         "url": "https://careers.micron.com/careers/job/38769519"
       },
       "eightfold:38769521": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -76236,7 +76243,6 @@
         "url": "https://careers.micron.com/careers/job/45769219"
       },
       "eightfold:45769220": {
-        "closed": "2026-12-25",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -76309,7 +76315,6 @@
         "url": "https://careers.micron.com/careers/job/45769298"
       },
       "eightfold:45784621": {
-        "closed": "2026-12-25",
         "decision": "near_miss",
         "first_seen": "2026-12-17T10:29+00:00",
         "location": "Hyderabad, Telangana, India",
