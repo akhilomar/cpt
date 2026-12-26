@@ -6931,6 +6931,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10502034/software-dev-engineer-wwgst-workforce-management"
       },
       "amazon:10502477": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -10949,6 +10950,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10575463/senior-software-development-engineer-aza"
       },
       "amazon:10575465": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16083,6 +16085,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10607846/operations-lead-first-mile-operations"
       },
       "amazon:10607847": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -19259,6 +19262,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10617856/software-development-manager-aft-flow"
       },
       "amazon:10617926": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -19944,6 +19948,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow"
       },
       "amazon:10620351": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -23018,6 +23023,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10629106/senior-vendor-manager-awipl"
       },
       "amazon:10629107": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -23067,6 +23073,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10629173/team-lead-amzl-blrp"
       },
       "amazon:10629174": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Thane, Maharashtra, India",
@@ -25369,6 +25376,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10637221/advertising-account-specialist-amazon"
       },
       "amazon:10637222": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-24T08:44+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -37080,6 +37088,7 @@
         "url": "https://search.jobs.barclays/job/london/senior-bid-manager-barclaycard-payments-bpl/13015/102916554192"
       },
       "sitemap:https://search.jobs.barclays/job/london/senior-data-engineer/13015/100174967072": {
+        "closed": "2026-12-26",
         "decision": "dropped",
         "first_seen": "2026-12-18T18:21+00:00",
         "location": "London, United Kingdom",
@@ -47734,6 +47743,7 @@
         "url": "https://careers.cisco.com/global/en/job/2034069"
       },
       "phenom:2034072": {
+        "closed": "2026-12-26",
         "decision": "near_miss",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Bangalore, India; Hyderabad, Telang\u0101na, India",
@@ -47769,6 +47779,7 @@
         "url": "https://careers.cisco.com/global/en/job/2034075"
       },
       "phenom:2034076": {
+        "closed": "2026-12-26",
         "decision": "near_miss",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Bangalore, India; Ahmedabad, India",
@@ -77047,6 +77058,7 @@
         "url": "https://jobs.myntra.com/jobs/3019104616"
       },
       "spire2grow:3258887026": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-06T20:54+00:00",
         "location": "Bangalore, Karnataka, India",
@@ -79024,6 +79036,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348394"
       },
       "oraclecloud:348396": {
+        "closed": "2026-12-26",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -80359,6 +80372,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351546"
       },
       "oraclecloud:351547": {
+        "closed": "2026-12-26",
         "decision": "reject",
         "first_seen": "2026-12-04T16:23+00:00",
         "rule": "none",
@@ -83017,6 +83031,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353611"
       },
       "oraclecloud:353612": {
+        "closed": "2026-12-26",
         "decision": "near_miss",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -84134,6 +84149,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355307"
       },
       "oraclecloud:355319": {
+        "closed": "2026-12-26",
         "decision": "near_miss",
         "first_seen": "2026-12-23T15:44+00:00",
         "location": "BENGALURU, KARNATAKA, India; PUNE, MAHARASHTRA, India; NOIDA, UTTAR PRADESH, India; CHENNAI, TAMIL NADU, India",

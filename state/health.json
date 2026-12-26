@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 1971,
+    "last_job_count": 1963,
     "last_success": "2026-12-26"
   },
   "American Express": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 400,
+    "last_job_count": 399,
     "last_success": "2026-12-26"
   },
   "CRED": {
@@ -116,7 +116,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 303,
+    "last_job_count": 301,
     "last_success": "2026-12-26"
   },
   "Databricks": {
@@ -169,7 +169,7 @@
   },
   "JPMorgan Chase": {
     "alerted": "failing",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "last_attempt": "2026-12-26",
     "last_error": "invalid JSON https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
     "last_job_count": 262,
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 38,
+    "consecutive_failures": 39,
     "last_attempt": "2026-12-26",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -212,7 +212,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 51,
+    "last_job_count": 50,
     "last_success": "2026-12-26"
   },
   "Oracle": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-26",
     "last_error": null,
-    "last_job_count": 439,
+    "last_job_count": 435,
     "last_success": "2026-12-26"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 38,
+    "consecutive_failures": 39,
     "last_attempt": "2026-12-26",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,

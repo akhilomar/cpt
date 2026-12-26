@@ -18,13 +18,13 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 824 | 210 | 1971 | 4.0 |
+| Amazon | 824 | 210 | 1963 | 4 |
 | Unilever | 630 | 3 | 295 | 7 |
 | JPMorgan Chase | 377 | 180 | 262 | 5.0 |
-| Oracle | 368 | 219 | 439 | 3.0 |
+| Oracle | 368 | 219 | 435 | 3 |
 | Barclays | 283 | 68 | 375 | 4.0 |
 | American Express | 179 | 28 | 59 | 7 |
-| Cisco | 174 | 148 | 303 | 2.0 |
+| Cisco | 174 | 148 | 301 | 2.5 |
 | Chevron | 156 | 26 | 112 | 11 |
 | Intuit | 149 | 8 | 562 | 4 |
 | Expedia Group | 142 | 9 | 126 | 5.0 |
@@ -38,7 +38,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Micron | 30 | 21 | 335 | 5 |
 | Razorpay | 30 | 3 | 20 | 6.5 |
 | Eli Lilly | 25 | 10 | 17 | 10.0 |
-| Myntra | 24 | 1 | 51 | 0 |
+| Myntra | 24 | 1 | 50 | 0 |
 | PayU | 24 | 5 | 142 | 2 |
 | Databricks | 13 | 9 | 634 | - |
 | Meesho | 13 | 1 | 63 | 7 |
