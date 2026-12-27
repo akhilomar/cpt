@@ -4238,6 +4238,7 @@
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Barcelona/Digital-Media-Performance-Strategist_R38142"
       },
       "workday:R38147": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "2 Locations",
@@ -5333,6 +5334,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10451111/data-center-manager-data-center-operations"
       },
       "amazon:10451134": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -22902,6 +22904,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10628173/transportation-specialist-eu-fleet"
       },
       "amazon:10628174": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-26T19:40+00:00",
         "location": "Gurugram, Haryana, India",
@@ -26805,6 +26808,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017158"
       },
       "oraclecloud:26017162": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -29683,6 +29687,7 @@
         "url": "https://jobs.apple.com/en-in/details/200698107-0321/technical-operations-leader-product-operations?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200698678-0321/business-analyst-growth-initiatives?team=OPMFG": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Bengaluru",
@@ -29691,6 +29696,7 @@
         "url": "https://jobs.apple.com/en-in/details/200698678-0321/business-analyst-growth-initiatives?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200698679-0321/lead-ui-engineer?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Bengaluru",
@@ -29707,6 +29713,7 @@
         "url": "https://jobs.apple.com/en-in/details/200698693-1936/retail-account-manager-rtm-consumer?team=SLDEV"
       },
       "playwright:https://jobs.apple.com/en-in/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-10T01:43+00:00",
         "location": "Hyderabad",
@@ -29715,6 +29722,7 @@
         "url": "https://jobs.apple.com/en-in/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Hyderabad",
@@ -29732,6 +29740,7 @@
         "url": "https://jobs.apple.com/en-in/details/200698993-0321/manufacturing-quality-engineer-battery?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200698993-1281/manufacturing-quality-engineer-battery-delhi-ncr?team=OPMFG": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Gurugram",
@@ -29740,6 +29749,7 @@
         "url": "https://jobs.apple.com/en-in/details/200698993-1281/manufacturing-quality-engineer-battery-delhi-ncr?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699236-1052/ai-ml-engineer?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "Hyderabad",
@@ -29748,6 +29758,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699236-1052/ai-ml-engineer?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699260-1052/database-engineer-rrdbms-nosql?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Hyderabad",
@@ -29756,6 +29767,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699260-1052/database-engineer-rrdbms-nosql?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699268-1936/business-manager-app-store-india?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "Mumbai",
@@ -29764,6 +29776,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699268-1936/business-manager-app-store-india?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699494-1052/security-engineer-g-a-solutions-engineering?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "Hyderabad",
@@ -29772,6 +29785,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699494-1052/security-engineer-g-a-solutions-engineering?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Hyderabad",
@@ -29780,6 +29794,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "Hyderabad",
@@ -29788,6 +29803,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699518-0321/technical-program-manager-product-operations?team=OPMFG": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-14T10:39+00:00",
         "location": "Bengaluru",
@@ -29796,6 +29812,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699518-0321/technical-program-manager-product-operations?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699719-0321/talent-sourcer-contract?team=CORSV": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Bengaluru",
@@ -29804,6 +29821,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699719-0321/talent-sourcer-contract?team=CORSV"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699728-0321/ml-system-software-engineer?team=OPMFG": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Bengaluru",
@@ -29812,6 +29830,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699728-0321/ml-system-software-engineer?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG": {
+        "closed": "2026-12-27",
         "decision": "accept",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "Bengaluru",
@@ -29820,6 +29839,7 @@
         "url": "https://jobs.apple.com/en-in/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200699830-1052/java-application-support-engineer?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "Hyderabad",
@@ -29836,6 +29856,7 @@
         "url": "https://jobs.apple.com/en-in/details/200700016-1936/education-marketing-manager-india?team=MKTG"
       },
       "playwright:https://jobs.apple.com/en-in/details/200700076-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-16T15:18+00:00",
         "location": "Bengaluru",
@@ -29853,6 +29874,7 @@
         "url": "https://jobs.apple.com/en-in/details/200700314-0321/chartered-accountant?team=CORSV"
       },
       "playwright:https://jobs.apple.com/en-in/details/200700314-0321/senior-accountant-r2r?team=CORSV": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-21T07:10+00:00",
         "location": "Bengaluru",
@@ -29861,6 +29883,7 @@
         "url": "https://jobs.apple.com/en-in/details/200700314-0321/senior-accountant-r2r?team=CORSV"
       },
       "playwright:https://jobs.apple.com/en-in/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Hyderabad",
@@ -29893,6 +29916,7 @@
         "url": "https://jobs.apple.com/en-in/details/200701540-0321/site-reliability-engineer?team=SFTWR"
       },
       "playwright:https://jobs.apple.com/en-in/details/200701556-1052/engineering-manager-apple-ads?team=SFTWR": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-21T07:10+00:00",
         "location": "Hyderabad",
@@ -38870,6 +38894,7 @@
         "url": "https://search.jobs.barclays/job/pune/business-analyst/13015/91824515968"
       },
       "sitemap:https://search.jobs.barclays/job/pune/business-analyst/13015/97128380528": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "",
@@ -41491,6 +41516,7 @@
         "url": "https://careers.chevron.com/job/belle-chasse/machinist-mechanic/38138/103091448288"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/ai-product-manager/38138/91149965040": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -41547,6 +41573,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/baec-ghg-reporting-analyst/38138/104028305392"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/chemical-management-and-digital-system-specialist/38138/102586055328": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-03T10:37+00:00",
         "rule": "none",
@@ -41554,6 +41581,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/chemical-management-and-digital-system-specialist/38138/102586055328"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/cloud-engineer-infrastructure-as-code/38138/88812826288": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -41749,6 +41777,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/it-system-support-analyst/38138/104023621552"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/java-developer/38138/103373108592": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -61050,6 +61079,22 @@
         "title": "senior product designer consumer group insurance",
         "url": "https://jobs.intuit.com/job/charlotte/senior-product-designer-consumer-group-insurance/27595/104391564912"
       },
+      "sitemap:https://jobs.intuit.com/job/charlotte/senior-staff-product-manager-credit-karma-app-platform/27595/105134583536": {
+        "decision": "reject",
+        "first_seen": "2026-12-27T21:24+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "senior staff product manager credit karma app platform",
+        "url": "https://jobs.intuit.com/job/charlotte/senior-staff-product-manager-credit-karma-app-platform/27595/105134583536"
+      },
+      "sitemap:https://jobs.intuit.com/job/charlotte/sr-staff-product-manager-credit-ecosystem/27595/105134583552": {
+        "decision": "reject",
+        "first_seen": "2026-12-27T21:24+00:00",
+        "location": "",
+        "rule": "none",
+        "title": "sr staff product manager credit ecosystem",
+        "url": "https://jobs.intuit.com/job/charlotte/sr-staff-product-manager-credit-ecosystem/27595/105134583552"
+      },
       "sitemap:https://jobs.intuit.com/job/charlotte/staff-banking-and-payments-operations-manager/27595/104391565056": {
         "decision": "reject",
         "first_seen": "2026-12-10T01:43+00:00",
@@ -73241,6 +73286,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-294362"
       },
       "phenom:R-294363": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Pune, India, 411006",
@@ -74457,6 +74503,7 @@
         "url": "https://careers.micron.com/careers/job/42021684"
       },
       "eightfold:42058960": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -74775,6 +74822,7 @@
         "url": "https://careers.micron.com/careers/job/43489702"
       },
       "eightfold:43526140": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -75669,6 +75717,7 @@
         "url": "https://careers.micron.com/careers/job/45031490"
       },
       "eightfold:45031650": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -76040,6 +76089,7 @@
         "url": "https://careers.micron.com/careers/job/45453944"
       },
       "eightfold:45466522": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -76283,6 +76333,7 @@
         "url": "https://careers.micron.com/careers/job/45681438"
       },
       "eightfold:45684246": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -81322,6 +81373,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351819"
       },
       "oraclecloud:351820": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -82210,6 +82262,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352764"
       },
       "oraclecloud:352772": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-05T04:43+00:00",
         "rule": "fuzzy",
@@ -84196,6 +84249,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354754"
       },
       "oraclecloud:354756": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-22T20:48+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -106360,6 +106414,7 @@
         "url": "https://careers.unilever.com/en/job/general-trias/quality-analyst-fixed-term-contract/34155/103679258624"
       },
       "sitemap:https://careers.unilever.com/en/job/general-trias/quality-engineer-digital/34155/103653186528": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -106746,7 +106801,6 @@
         "url": "https://careers.unilever.com/en/job/ho-chi-minh-city/cu-chi-engineering-manager-foods-vietnam/34155/103515595504"
       },
       "sitemap:https://careers.unilever.com/en/job/ho-chi-minh-city/cu-chi-nhan-vien-van-hanh-he-thong-xu-ly-nuoc-thai/34155/103717399120": {
-        "closed": "2026-12-08",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -107316,6 +107370,7 @@
         "url": "https://careers.unilever.com/en/job/hong-kong/market-lead-hk-foods-retail/34155/102233144592"
       },
       "sitemap:https://careers.unilever.com/en/job/hong-kong/product-manager/34155/104589208896": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -111260,6 +111315,7 @@
         "url": "https://careers.unilever.com/en/job/valinhos/tecnico-de-laboratorio-de-qualidade-fabrica-valinhos-sp/34155/100035334640"
       },
       "sitemap:https://careers.unilever.com/en/job/vientiane/channel-and-cd-excellence-manager/34155/98553005664": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -111267,6 +111323,7 @@
         "url": "https://careers.unilever.com/en/job/vientiane/channel-and-cd-excellence-manager/34155/98553005664"
       },
       "sitemap:https://careers.unilever.com/en/job/vientiane/senior-area-sales-executive-general-trade/34155/102932194832": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -111274,6 +111331,7 @@
         "url": "https://careers.unilever.com/en/job/vientiane/senior-area-sales-executive-general-trade/34155/102932194832"
       },
       "sitemap:https://careers.unilever.com/en/job/vientiane/senior-sales-executive/34155/102883108864": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
