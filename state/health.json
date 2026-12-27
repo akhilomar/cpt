@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 1964,
+    "last_job_count": 1963,
     "last_success": "2026-12-27"
   },
   "American Express": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 398,
+    "last_job_count": 386,
     "last_success": "2026-12-27"
   },
   "CRED": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 124,
+    "last_job_count": 121,
     "last_success": "2026-12-27"
   },
   "Cisco": {
@@ -124,7 +124,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 719,
+    "last_job_count": 717,
     "last_success": "2026-12-27"
   },
   "Druva": {
@@ -164,20 +164,20 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 593,
+    "last_job_count": 591,
     "last_success": "2026-12-27"
   },
   "JPMorgan Chase": {
-    "alerted": "failing",
-    "consecutive_failures": 13,
+    "alerted": null,
+    "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
-    "last_error": "invalid JSON https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
-    "last_job_count": 262,
-    "last_success": "2026-12-24"
+    "last_error": null,
+    "last_job_count": 226,
+    "last_success": "2026-12-27"
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 42,
+    "consecutive_failures": 43,
     "last_attempt": "2026-12-27",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 330,
+    "last_job_count": 335,
     "last_success": "2026-12-27"
   },
   "Myntra": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 42,
+    "consecutive_failures": 43,
     "last_attempt": "2026-12-27",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -252,7 +252,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 20,
+    "last_job_count": 19,
     "last_success": "2026-12-27"
   },
   "Rubrik": {
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2026-12-27",
     "last_error": null,
-    "last_job_count": 304,
+    "last_job_count": 303,
     "last_success": "2026-12-27"
   },
   "VMware (Broadcom)": {

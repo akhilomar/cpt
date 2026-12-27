@@ -1040,3 +1040,5 @@
 | 2026-12-25 | Oracle | Principal Platform Software Engineer | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355402) |
 | 2026-12-25 | Oracle | Senior Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355409) |
 | 2026-12-25 | Oracle | Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354930) |
+| 2026-12-27 | JPMorgan Chase | Lead Software Engineer - Java/Python, AI/ML | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819112) |
+| 2026-12-27 | Myntra | Lead Data Scientist | Bangalore, Karnataka, India | exclude-override | 3 | [link](https://jobs.myntra.com/jobs/5868538474) |
