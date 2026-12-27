@@ -12,26 +12,26 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-11-30 | 633 | 140 |
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
-| 2026-12-21 | 832 | 208 |
+| 2026-12-21 | 836 | 208 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 827 | 210 | 1963 | 4.0 |
+| Amazon | 830 | 210 | 1962 | 4 |
 | Unilever | 631 | 3 | 295 | 7.5 |
 | JPMorgan Chase | 385 | 181 | 226 | 6 |
-| Oracle | 368 | 219 | 434 | 3.0 |
-| Barclays | 283 | 68 | 362 | 4 |
+| Oracle | 368 | 219 | 431 | 3.0 |
+| Barclays | 283 | 68 | 360 | 4 |
 | American Express | 179 | 28 | 57 | 7 |
 | Cisco | 174 | 148 | 301 | 2.5 |
-| Chevron | 156 | 26 | 109 | 11.0 |
+| Chevron | 156 | 26 | 108 | 11 |
 | Intuit | 149 | 8 | 560 | 4 |
 | Expedia Group | 142 | 9 | 126 | 5.0 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 86 | 37 | 80 | 6 |
 | Adobe | 67 | 14 | 56 | 3.0 |
-| Goldman Sachs | 67 | 14 | 155 | 8.0 |
+| Goldman Sachs | 67 | 14 | 154 | 8.0 |
 | PhonePe | 63 | 15 | 186 | 5.0 |
 | Apple | 46 | 29 | 208 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
@@ -40,12 +40,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Eli Lilly | 25 | 10 | 17 | 10.0 |
 | Myntra | 25 | 2 | 50 | 0 |
 | PayU | 24 | 5 | 142 | 2 |
-| Databricks | 13 | 9 | 632 | 16.0 |
+| Databricks | 13 | 9 | 631 | 16.0 |
 | Meesho | 13 | 1 | 63 | 7 |
 | Rubrik | 13 | 2 | 177 | 1 |
+| Stripe | 12 | 1 | 588 | 5.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
 | Bain | 11 | 4 | 98 | 17 |
-| Stripe | 11 | 1 | 587 | 5.5 |
 | CRED | 8 | 0 | 12 | 1 |
 | Snowflake | 7 | 4 | 292 | 6.5 |
 | Amadeus | 6 | 2 | 48 | 4 |
@@ -60,12 +60,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1208 |
+| bengaluru | 1210 |
 | hyderabad | 399 |
 | gurugram | 203 |
-| mumbai | 170 |
+| mumbai | 171 |
 | india (city not given) | 166 |
-| pune | 121 |
+| pune | 122 |
 | chennai | 54 |
 | delhi | 16 |
 | noida | 11 |

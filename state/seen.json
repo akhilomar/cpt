@@ -11919,6 +11919,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10584062/system-development-engineer-wwrr-tech-pls"
       },
       "amazon:10584191": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -12889,6 +12890,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10590955/data-centre-linux-hw-engineer-data-center-operations"
       },
       "amazon:10590988": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -14516,6 +14518,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10599754/sde-ii-global-trade-foundations"
       },
       "amazon:10599957": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -25485,6 +25488,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical"
       },
       "amazon:10637634": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-26T08:33+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -25507,6 +25511,30 @@
         "rule": "none",
         "title": "Investigation Associate, Middle Mile Product & Technology",
         "url": "https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology"
+      },
+      "amazon:10637650": {
+        "decision": "reject",
+        "first_seen": "2026-12-27T16:56+00:00",
+        "location": "Navi Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "Channel Relationship Manager",
+        "url": "https://www.amazon.jobs/en/jobs/10637650/channel-relationship-manager"
+      },
+      "amazon:10637651": {
+        "decision": "reject",
+        "first_seen": "2026-12-27T16:56+00:00",
+        "location": "Pune, Maharashtra, India",
+        "rule": "none",
+        "title": "Team Lead",
+        "url": "https://www.amazon.jobs/en/jobs/10637651/team-lead"
+      },
+      "amazon:10637652": {
+        "decision": "reject",
+        "first_seen": "2026-12-27T16:56+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Sr Product Marketing Manager, 3P Measurement, Amazon Ads India",
+        "url": "https://www.amazon.jobs/en/jobs/10637652/sr-product-marketing-manager-3p-measurement-amazon-ads-india"
       },
       "amazon:3104755": {
         "closed": "2026-12-14",
@@ -40990,6 +41018,7 @@
         "url": "https://search.jobs.barclays/job/whippany/post-trade-core-services-support-engineer/13015/104412799968"
       },
       "sitemap:https://search.jobs.barclays/job/whippany/principal-engineer-director/13015/94778628720": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -41147,6 +41176,7 @@
         "url": "https://search.jobs.barclays/job/wilmington/aml-quality-control-analyst/13015/104602366688"
       },
       "sitemap:https://search.jobs.barclays/job/wilmington/head-of-execution-and-oversight-for-uscb-ib-markets-ciso/13015/98585712800": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -43321,6 +43351,7 @@
         "url": "https://careers.chevron.com/job/maracaibo/hse-project-analyst/38138/104638384032"
       },
       "sitemap:https://careers.chevron.com/job/maracaibo/optimization-engineer/38138/104447425376": {
+        "closed": "2026-12-27",
         "decision": "dropped",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "Maracaibo, Venezuela",
@@ -43589,6 +43620,7 @@
         "url": "https://careers.chevron.com/job/perth/senior-manager-hse-environment-australia/38138/104698800064"
       },
       "sitemap:https://careers.chevron.com/job/port-arthur/lead-instrumentation-electrical-and-power-technician-2/38138/104473890944": {
+        "closed": "2026-12-27",
         "decision": "reject",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "",
@@ -50292,6 +50324,7 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8568015002"
       },
       "greenhouse:8568023002": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -59116,6 +59149,7 @@
         "url": "https://higher.gs.com/roles/176626"
       },
       "playwright:https://higher.gs.com/roles/178287": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-11-29T06:17+00:00",
         "rule": null,
@@ -80708,6 +80742,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351682"
       },
       "oraclecloud:351692": {
+        "closed": "2026-12-27",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -83504,6 +83539,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353999"
       },
       "oraclecloud:354002": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -84185,6 +84221,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354902"
       },
       "oraclecloud:354930": {
+        "closed": "2026-12-27",
         "decision": "near_miss",
         "first_seen": "2026-12-25T16:29+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -98229,6 +98266,14 @@
         "rule": null,
         "title": "Program Manager, Risk Operations",
         "url": "https://stripe.com/jobs/search?gh_jid=8158082"
+      },
+      "greenhouse:8158943": {
+        "decision": "reject",
+        "first_seen": "2026-12-27T16:56+00:00",
+        "location": "Bengaluru; India Locations",
+        "rule": "none",
+        "title": "Fraud Operations Associate SDC",
+        "url": "https://stripe.com/jobs/search?gh_jid=8158943"
       },
       "greenhouse:8160699": {
         "decision": "baseline",
