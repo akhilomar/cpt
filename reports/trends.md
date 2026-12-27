@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-26 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-27 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -35,7 +35,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | PhonePe | 63 | 15 | 186 | 5.0 |
 | Apple | 46 | 29 | 208 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 30 | 21 | 327 | 7.0 |
+| Micron | 30 | 21 | 330 | 5.5 |
 | Razorpay | 30 | 3 | 20 | 6.5 |
 | Eli Lilly | 25 | 10 | 17 | 10.0 |
 | Myntra | 24 | 1 | 50 | 0 |
