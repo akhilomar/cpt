@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-27 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-28 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -19,10 +19,10 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
 | Amazon | 830 | 210 | 1960 | 4.0 |
-| Unilever | 631 | 3 | 291 | 8 |
+| Unilever | 631 | 3 | 277 | 8 |
 | JPMorgan Chase | 385 | 181 | 226 | 6 |
-| Oracle | 368 | 219 | 428 | 3.0 |
-| Barclays | 283 | 68 | 359 | 4.0 |
+| Oracle | 368 | 219 | 429 | 3.0 |
+| Barclays | 283 | 68 | 349 | 4.0 |
 | American Express | 179 | 28 | 56 | 7 |
 | Cisco | 174 | 148 | 301 | 2.5 |
 | Chevron | 156 | 26 | 104 | 12 |
@@ -33,9 +33,9 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Adobe | 67 | 14 | 56 | 3.0 |
 | Goldman Sachs | 67 | 14 | 154 | 8.0 |
 | PhonePe | 63 | 15 | 186 | 5.0 |
-| Apple | 46 | 29 | 188 | 11.0 |
+| Apple | 46 | 29 | 208 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 30 | 21 | 330 | 5 |
+| Micron | 30 | 21 | 326 | 5 |
 | Razorpay | 30 | 3 | 19 | 7 |
 | Eli Lilly | 25 | 10 | 17 | 10.0 |
 | Myntra | 25 | 2 | 50 | 0 |
