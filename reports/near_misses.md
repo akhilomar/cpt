@@ -1052,3 +1052,17 @@
 | 2026-12-28 | Oracle | Principal Application Software Engineer | BENGALURU, KARNATAKA, India; India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354688) |
 | 2026-12-28 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354202) |
 | 2026-12-28 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10615119/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss) |
+| 2026-12-28 | Barclays | Infrastructure Engineer-Network operations | Chennai, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/chennai/infrastructure-engineer-network-operations/13015/105160921072) |
+| 2026-12-28 | Barclays | Senior Service Engineer | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/senior-service-engineer/13015/104166486528) |
+| 2026-12-28 | JPMorgan Chase | Software Engineer III – Java Backend, Microservices & Payments | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819748) |
+| 2026-12-28 | Razorpay | Lead Software Development Engineer | Bengaluru; Platforms | fuzzy | 76 | [link](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005) |
+| 2026-12-28 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355423) |
+| 2026-12-28 | Oracle | Principal Data Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355425) |
+| 2026-12-28 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355421) |
+| 2026-12-28 | Oracle | Forward Deployed Engineer 2 | HYDERABAD, TELANGANA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355422) |
+| 2026-12-28 | Oracle | Principal Support Engineer | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352159) |
+| 2026-12-28 | Amazon | Software Development Engineer - II | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii) |
+| 2026-12-28 | Amazon | Software Development Engineer - II | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635017/software-development-engineer-ii) |
+| 2026-12-28 | Amazon | Business Intel Engineer I, FinOps | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635021/business-intel-engineer-i-finops) |
+| 2026-12-28 | Amazon | Software Development Engineer - II | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635016/software-development-engineer-ii) |
+| 2026-12-28 | Amazon | Business Intelligence Engineer, WWGS GRIT | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634461/business-intelligence-engineer-wwgs-grit) |
