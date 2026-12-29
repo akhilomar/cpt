@@ -13,46 +13,46 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 218 | 37 |
+| 2026-12-28 | 234 | 41 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 888 | 219 | 1979 | 5 |
-| Unilever | 692 | 3 | 330 | 8.0 |
+| Amazon | 892 | 220 | 1981 | 5.0 |
+| Unilever | 697 | 3 | 331 | 8 |
 | JPMorgan Chase | 408 | 189 | 230 | 6 |
-| Oracle | 379 | 230 | 426 | 4 |
-| Barclays | 297 | 70 | 343 | 4.0 |
-| American Express | 192 | 28 | 56 | 7.0 |
-| Cisco | 179 | 150 | 306 | 3.0 |
-| Chevron | 159 | 26 | 101 | 11 |
+| Oracle | 381 | 232 | 425 | 4 |
+| Barclays | 300 | 71 | 347 | 4.0 |
+| American Express | 192 | 28 | 52 | 7.0 |
+| Cisco | 179 | 150 | 304 | 3 |
+| Chevron | 161 | 26 | 99 | 11 |
 | Intuit | 152 | 8 | 559 | 4 |
-| Expedia Group | 142 | 9 | 114 | 6 |
+| Expedia Group | 142 | 9 | 112 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 86 | 37 | 75 | 6.0 |
 | Goldman Sachs | 72 | 14 | 155 | 8 |
 | PhonePe | 69 | 15 | 186 | 6.0 |
 | Adobe | 67 | 14 | 56 | 3.0 |
-| Apple | 48 | 30 | 188 | 6.5 |
+| Apple | 48 | 30 | 208 | 6.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
 | Razorpay | 36 | 5 | 25 | 8.0 |
-| Micron | 30 | 21 | 326 | 5.5 |
+| Micron | 30 | 21 | 330 | 5.5 |
 | Myntra | 27 | 2 | 48 | 0 |
 | Eli Lilly | 26 | 10 | 17 | 10.0 |
 | PayU | 26 | 6 | 130 | 7.0 |
 | Meesho | 16 | 1 | 62 | 7 |
-| Databricks | 13 | 9 | 607 | 16.0 |
+| Databricks | 13 | 9 | 604 | 16.0 |
 | Rubrik | 13 | 2 | 176 | 1 |
-| Stripe | 12 | 1 | 584 | 5.5 |
+| Stripe | 12 | 1 | 583 | 5.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
 | Bain | 11 | 4 | 98 | 17 |
 | CRED | 8 | 0 | 9 | 15 |
 | Druva | 7 | 4 | 18 | 2.0 |
 | Snowflake | 7 | 4 | 287 | 6.5 |
-| Amadeus | 6 | 2 | 45 | 4.5 |
+| Amadeus | 6 | 2 | 44 | 5 |
 | Angel One | 6 | 4 | 8 | - |
-| Airbnb | 5 | 0 | 105 | 5 |
+| Airbnb | 5 | 0 | 103 | 5 |
 | 6sense | 4 | 3 | 23 | 11 |
 | Thoughtworks | 3 | 1 | 15 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
@@ -61,13 +61,13 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1270 |
-| hyderabad | 420 |
+| bengaluru | 1273 |
+| hyderabad | 421 |
 | gurugram | 217 |
 | mumbai | 186 |
-| india (city not given) | 173 |
-| pune | 125 |
-| chennai | 71 |
+| india (city not given) | 174 |
+| pune | 126 |
+| chennai | 72 |
 | delhi | 20 |
 | noida | 11 |
 | kolkata | 4 |

@@ -1079,3 +1079,6 @@
 | 2026-12-29 | Amazon | Network Development Engineer, Corporate Network Engineering - Core | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10535923/network-development-engineer-corporate-network-engineering-core) |
 | 2026-12-29 | Apple | Facilities Engineer | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200702532-1052/facilities-engineer?team=CORSV) |
 | 2026-12-29 | PayU | Bengaluru Senior Software Engineer | India | fuzzy | 76 | [link](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/54662980/) |
+| 2026-12-29 | Barclays | Java Kafka Developer - VP | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/java-kafka-developer-vp/13015/104178993824) |
+| 2026-12-29 | Oracle | Lead Principal Data Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355435) |
+| 2026-12-29 | Oracle | Senior Software Engineer, Platform | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354805) |
