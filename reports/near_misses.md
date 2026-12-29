@@ -1066,3 +1066,5 @@
 | 2026-12-28 | Amazon | Business Intel Engineer I, FinOps | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635021/business-intel-engineer-i-finops) |
 | 2026-12-28 | Amazon | Software Development Engineer - II | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10635016/software-development-engineer-ii) |
 | 2026-12-28 | Amazon | Business Intelligence Engineer, WWGS GRIT | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634461/business-intelligence-engineer-wwgs-grit) |
+| 2026-12-29 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355420) |
+| 2026-12-29 | Amazon | SDE II - Platform BSP Engineer, SSG | Bengaluru, Karnataka, India | fuzzy | 87 | [link](https://www.amazon.jobs/en/jobs/10638230/sde-ii-platform-bsp-engineer-ssg) |
