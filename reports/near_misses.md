@@ -1068,3 +1068,14 @@
 | 2026-12-28 | Amazon | Business Intelligence Engineer, WWGS GRIT | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10634461/business-intelligence-engineer-wwgs-grit) |
 | 2026-12-29 | Oracle | Senior Platform Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355420) |
 | 2026-12-29 | Amazon | SDE II - Platform BSP Engineer, SSG | Bengaluru, Karnataka, India | fuzzy | 87 | [link](https://www.amazon.jobs/en/jobs/10638230/sde-ii-platform-bsp-engineer-ssg) |
+| 2026-12-29 | JPMorgan Chase | Manager of Infrastructure Engineering - SDWAN | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818974) |
+| 2026-12-29 | JPMorgan Chase | Senior Lead Software Engineer - Full Stack Java, AI | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819219) |
+| 2026-12-29 | JPMorgan Chase | Lead Infrastructure Engineer - SDWAN | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819281) |
+| 2026-12-29 | Razorpay | Senior Software Development Engineer | Bengaluru; I18N | fuzzy | 76 | [link](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005) |
+| 2026-12-29 | 6sense | Staff Software Engineer - Infrastructure/DevOps | Bengaluru, Karnataka, India; Bangalore | fuzzy | 76 | [link](https://boards.greenhouse.io/6sense/jobs/7647929?gh_jid=7647929) |
+| 2026-12-29 | Cisco | Senior Performance Engineer - AI Tools, AWS, CI/CD - 7+ yrs | Bangalore, India | fuzzy | 83 | [link](https://careers.cisco.com/global/en/job/2033220) |
+| 2026-12-29 | Cisco | Software Engineer – AI Developer Tools - 7+ yrs | Bangalore, India | fuzzy | 82 | [link](https://careers.cisco.com/global/en/job/2033221) |
+| 2026-12-29 | Amazon | Business Intelligence Engineer, Last Mile BI | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10596169/business-intelligence-engineer-last-mile-bi) |
+| 2026-12-29 | Amazon | Network Development Engineer, Corporate Network Engineering - Core | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10535923/network-development-engineer-corporate-network-engineering-core) |
+| 2026-12-29 | Apple | Facilities Engineer | Hyderabad | fuzzy | 76 | [link](https://jobs.apple.com/en-in/details/200702532-1052/facilities-engineer?team=CORSV) |
+| 2026-12-29 | PayU | Bengaluru Senior Software Engineer | India | fuzzy | 76 | [link](https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/54662980/) |
