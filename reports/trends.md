@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-29 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2026-12-30 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -13,24 +13,24 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 234 | 41 |
+| 2026-12-28 | 250 | 44 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 892 | 220 | 1981 | 5.0 |
-| Unilever | 697 | 3 | 331 | 8 |
+| Amazon | 895 | 220 | 1984 | 5.0 |
+| Unilever | 700 | 3 | 318 | 8.0 |
 | JPMorgan Chase | 408 | 189 | 230 | 6 |
-| Oracle | 381 | 232 | 425 | 4 |
-| Barclays | 300 | 71 | 347 | 4.0 |
+| Oracle | 382 | 233 | 425 | 4 |
+| Barclays | 308 | 73 | 338 | 5 |
 | American Express | 192 | 28 | 52 | 7.0 |
-| Cisco | 179 | 150 | 304 | 3 |
-| Chevron | 161 | 26 | 99 | 11 |
+| Cisco | 180 | 150 | 305 | 3 |
+| Chevron | 161 | 26 | 98 | 11.0 |
 | Intuit | 152 | 8 | 559 | 4 |
 | Expedia Group | 142 | 9 | 112 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
-| Mastercard | 86 | 37 | 75 | 6.0 |
+| Mastercard | 86 | 37 | 67 | 6.0 |
 | Goldman Sachs | 72 | 14 | 155 | 8 |
 | PhonePe | 69 | 15 | 186 | 6.0 |
 | Adobe | 67 | 14 | 56 | 3.0 |
@@ -42,7 +42,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Eli Lilly | 26 | 10 | 17 | 10.0 |
 | PayU | 26 | 6 | 130 | 7.0 |
 | Meesho | 16 | 1 | 62 | 7 |
-| Databricks | 13 | 9 | 604 | 16.0 |
+| Databricks | 13 | 9 | 599 | 16.0 |
 | Rubrik | 13 | 2 | 176 | 1 |
 | Stripe | 12 | 1 | 583 | 5.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
@@ -61,12 +61,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1273 |
+| bengaluru | 1278 |
 | hyderabad | 421 |
 | gurugram | 217 |
 | mumbai | 186 |
 | india (city not given) | 174 |
-| pune | 126 |
+| pune | 128 |
 | chennai | 72 |
 | delhi | 20 |
 | noida | 11 |

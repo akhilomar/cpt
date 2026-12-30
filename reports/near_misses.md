@@ -1082,3 +1082,6 @@
 | 2026-12-29 | Barclays | Java Kafka Developer - VP | Pune, India | fuzzy | 82 | [link](https://search.jobs.barclays/job/pune/java-kafka-developer-vp/13015/104178993824) |
 | 2026-12-29 | Oracle | Lead Principal Data Systems Software Engineer | BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355435) |
 | 2026-12-29 | Oracle | Senior Software Engineer, Platform | India | fuzzy | 87 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354805) |
+| 2026-12-30 | Barclays | Software Engineer (AI) | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/105211700688) |
+| 2026-12-30 | Barclays | Software Engineer (AI) | Pune, India | fuzzy | 76 | [link](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/105211700656) |
+| 2026-12-30 | Oracle | Senior Data Systems Software Engineer | India; GURUGRAM, HARYANA, India; NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355434) |
