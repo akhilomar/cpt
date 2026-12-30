@@ -1087,3 +1087,4 @@
 | 2026-12-30 | Oracle | Senior Data Systems Software Engineer | India; GURUGRAM, HARYANA, India; NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India | fuzzy | 100 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355434) |
 | 2026-12-30 | JPMorgan Chase | Lead Software Engineer - Java, Springboot, AWS | Bengaluru, Karnataka, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808761) |
 | 2026-12-30 | Amazon | Software Development Engineer, Ship With Amazon | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon) |
+| 2026-12-30 | Oracle | Principal Network Developer | BENGALURU, KARNATAKA, India | fuzzy | 82 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355343) |
