@@ -13,47 +13,47 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 250 | 44 |
+| 2026-12-28 | 265 | 46 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 895 | 220 | 1984 | 5.0 |
-| Unilever | 700 | 3 | 318 | 8.0 |
-| JPMorgan Chase | 408 | 189 | 230 | 6 |
-| Oracle | 382 | 233 | 425 | 4 |
-| Barclays | 308 | 73 | 338 | 5 |
-| American Express | 192 | 28 | 52 | 7.0 |
+| Amazon | 900 | 221 | 1979 | 5 |
+| Unilever | 703 | 3 | 321 | 8.0 |
+| JPMorgan Chase | 410 | 190 | 219 | 6.0 |
+| Oracle | 382 | 233 | 419 | 4 |
+| Barclays | 308 | 73 | 336 | 5 |
+| American Express | 192 | 28 | 49 | 7.0 |
 | Cisco | 180 | 150 | 305 | 3 |
-| Chevron | 161 | 26 | 98 | 11.0 |
+| Chevron | 161 | 26 | 93 | 11.0 |
 | Intuit | 152 | 8 | 559 | 4 |
-| Expedia Group | 142 | 9 | 112 | 6 |
+| Expedia Group | 142 | 9 | 108 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 86 | 37 | 67 | 6.0 |
-| Goldman Sachs | 72 | 14 | 155 | 8 |
-| PhonePe | 69 | 15 | 186 | 6.0 |
+| Goldman Sachs | 73 | 14 | 156 | 8 |
+| PhonePe | 70 | 15 | 186 | 6.0 |
 | Adobe | 67 | 14 | 56 | 3.0 |
 | Apple | 48 | 30 | 208 | 6.5 |
+| Razorpay | 37 | 5 | 24 | 7.5 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Razorpay | 36 | 5 | 25 | 8.0 |
-| Micron | 30 | 21 | 330 | 5.5 |
+| Micron | 30 | 21 | 307 | 6.5 |
 | Myntra | 27 | 2 | 48 | 0 |
-| Eli Lilly | 26 | 10 | 17 | 10.0 |
+| Eli Lilly | 26 | 10 | 16 | 10.0 |
 | PayU | 26 | 6 | 130 | 7.0 |
-| Meesho | 16 | 1 | 62 | 7 |
-| Databricks | 13 | 9 | 599 | 16.0 |
-| Rubrik | 13 | 2 | 176 | 1 |
+| Meesho | 16 | 1 | 61 | 7 |
+| Databricks | 14 | 9 | 600 | 16.0 |
+| Rubrik | 13 | 2 | 175 | 1 |
 | Stripe | 12 | 1 | 583 | 5.5 |
 | Atlassian | 11 | 3 | 0 | 3 |
 | Bain | 11 | 4 | 98 | 17 |
 | CRED | 8 | 0 | 9 | 15 |
 | Druva | 7 | 4 | 18 | 2.0 |
 | Snowflake | 7 | 4 | 287 | 6.5 |
-| Amadeus | 6 | 2 | 44 | 5 |
+| Amadeus | 6 | 2 | 42 | 5 |
 | Angel One | 6 | 4 | 8 | - |
+| 6sense | 5 | 3 | 24 | 11 |
 | Airbnb | 5 | 0 | 103 | 5 |
-| 6sense | 4 | 3 | 23 | 11 |
 | Thoughtworks | 3 | 1 | 15 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
 
@@ -61,12 +61,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1278 |
-| hyderabad | 421 |
+| bengaluru | 1284 |
+| hyderabad | 423 |
 | gurugram | 217 |
-| mumbai | 186 |
+| mumbai | 189 |
 | india (city not given) | 174 |
-| pune | 128 |
+| pune | 129 |
 | chennai | 72 |
 | delhi | 20 |
 | noida | 11 |
