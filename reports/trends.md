@@ -13,34 +13,34 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 329 | 53 |
+| 2026-12-28 | 357 | 56 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 929 | 222 | 1988 | 5.0 |
-| Unilever | 714 | 3 | 292 | 10 |
-| JPMorgan Chase | 415 | 190 | 219 | 6.0 |
-| Oracle | 386 | 235 | 412 | 4 |
-| Barclays | 314 | 73 | 341 | 5.0 |
-| American Express | 192 | 28 | 41 | 7.0 |
-| Cisco | 183 | 153 | 305 | 3.0 |
+| Amazon | 937 | 223 | 1982 | 5 |
+| Unilever | 715 | 3 | 285 | 10 |
+| JPMorgan Chase | 421 | 190 | 165 | 7 |
+| Oracle | 386 | 235 | 390 | 4.0 |
+| Barclays | 315 | 73 | 326 | 5.0 |
+| American Express | 197 | 28 | 44 | 7.0 |
+| Cisco | 183 | 153 | 303 | 3.0 |
 | Chevron | 165 | 26 | 89 | 11 |
-| Intuit | 152 | 8 | 556 | 4 |
+| Intuit | 152 | 8 | 554 | 4 |
 | Expedia Group | 142 | 9 | 101 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 86 | 37 | 51 | 7.0 |
-| Goldman Sachs | 73 | 14 | 151 | 8.0 |
+| Goldman Sachs | 73 | 14 | 152 | 8.0 |
 | PhonePe | 70 | 15 | 186 | 6.0 |
 | Adobe | 67 | 14 | 56 | 3.0 |
 | Apple | 48 | 30 | 208 | 6.5 |
-| Razorpay | 37 | 5 | 18 | 8 |
+| Razorpay | 37 | 5 | 16 | 9 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 30 | 21 | 315 | 5.5 |
+| Micron | 33 | 23 | 325 | 5.5 |
+| PayU | 29 | 6 | 132 | 8 |
 | Myntra | 27 | 2 | 48 | 0 |
 | Eli Lilly | 26 | 10 | 15 | 13 |
-| PayU | 26 | 6 | 130 | 7.0 |
 | Meesho | 16 | 1 | 61 | 7 |
 | Databricks | 15 | 10 | 598 | 16.0 |
 | Rubrik | 13 | 2 | 175 | 1 |
@@ -48,25 +48,25 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Atlassian | 11 | 3 | 0 | 3 |
 | Bain | 11 | 4 | 98 | 17 |
 | CRED | 8 | 0 | 9 | 15 |
+| Angel One | 7 | 4 | 9 | - |
 | Druva | 7 | 4 | 18 | 2.0 |
 | Snowflake | 7 | 4 | 285 | 6.5 |
-| 6sense | 6 | 3 | 24 | 11 |
-| Amadeus | 6 | 2 | 37 | 5 |
-| Angel One | 6 | 4 | 8 | - |
+| 6sense | 6 | 3 | 23 | 10.0 |
+| Amadeus | 6 | 2 | 36 | 5 |
 | Airbnb | 5 | 0 | 103 | 5 |
-| Thoughtworks | 3 | 1 | 15 | 2.0 |
+| Thoughtworks | 3 | 1 | 14 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
 
 ## Cities, new jobs in 90 days
 
 | city | jobs |
 |---|---|
-| bengaluru | 1302 |
-| hyderabad | 433 |
-| gurugram | 217 |
-| mumbai | 191 |
-| india (city not given) | 177 |
-| pune | 129 |
+| bengaluru | 1308 |
+| hyderabad | 439 |
+| gurugram | 222 |
+| mumbai | 195 |
+| india (city not given) | 181 |
+| pune | 130 |
 | chennai | 81 |
 | delhi | 20 |
 | noida | 11 |

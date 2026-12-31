@@ -1092,3 +1092,6 @@
 | 2026-12-31 | Oracle | Senior Core Infrastructure Engineer | BENGALURU, KARNATAKA, India | fuzzy | 76 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355044) |
 | 2026-12-31 | Cisco | Software Engineer – AI/ML | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033880) |
 | 2026-12-31 | Cisco | Software Engineer – AI/ML | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033877) |
+| 2026-12-31 | Micron | PRINCIPAL ENGINEER, ASIC DESIGN | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://careers.micron.com/careers/job/46206473) |
+| 2026-12-31 | Micron | SR ENGINEER | Hyderabad, Telangana, India | fuzzy | 100 | [link](https://careers.micron.com/careers/job/44334075) |
+| 2026-12-31 | Amazon | Software Development Engineer, RBS Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech) |
