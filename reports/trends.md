@@ -13,22 +13,22 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 357 | 56 |
+| 2026-12-28 | 367 | 57 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 937 | 223 | 1982 | 5 |
+| Amazon | 940 | 224 | 1977 | 5 |
 | Unilever | 715 | 3 | 285 | 10 |
-| JPMorgan Chase | 421 | 190 | 165 | 7 |
-| Oracle | 386 | 235 | 390 | 4.0 |
-| Barclays | 315 | 73 | 326 | 5.0 |
-| American Express | 197 | 28 | 44 | 7.0 |
+| JPMorgan Chase | 422 | 190 | 167 | 7 |
+| Oracle | 386 | 235 | 384 | 4.0 |
+| Barclays | 320 | 73 | 319 | 5.0 |
+| American Express | 198 | 28 | 38 | 7 |
 | Cisco | 183 | 153 | 303 | 3.0 |
-| Chevron | 165 | 26 | 89 | 11 |
-| Intuit | 152 | 8 | 554 | 4 |
-| Expedia Group | 142 | 9 | 101 | 6 |
+| Chevron | 165 | 26 | 88 | 11 |
+| Intuit | 152 | 8 | 549 | 4.5 |
+| Expedia Group | 142 | 9 | 93 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
 | Mastercard | 86 | 37 | 51 | 7.0 |
 | Goldman Sachs | 73 | 14 | 152 | 8.0 |
@@ -37,12 +37,12 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Apple | 48 | 30 | 208 | 6.5 |
 | Razorpay | 37 | 5 | 16 | 9 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 33 | 23 | 325 | 5.5 |
-| PayU | 29 | 6 | 132 | 8 |
+| Micron | 33 | 23 | 311 | 5.5 |
+| PayU | 29 | 6 | 133 | 7.0 |
 | Myntra | 27 | 2 | 48 | 0 |
 | Eli Lilly | 26 | 10 | 15 | 13 |
 | Meesho | 16 | 1 | 61 | 7 |
-| Databricks | 15 | 10 | 598 | 16.0 |
+| Databricks | 15 | 10 | 596 | 16.0 |
 | Rubrik | 13 | 2 | 175 | 1 |
 | Stripe | 12 | 1 | 580 | 4 |
 | Atlassian | 11 | 3 | 0 | 3 |
@@ -52,7 +52,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Druva | 7 | 4 | 18 | 2.0 |
 | Snowflake | 7 | 4 | 285 | 6.5 |
 | 6sense | 6 | 3 | 23 | 10.0 |
-| Amadeus | 6 | 2 | 36 | 5 |
+| Amadeus | 6 | 2 | 39 | 5 |
 | Airbnb | 5 | 0 | 103 | 5 |
 | Thoughtworks | 3 | 1 | 14 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
@@ -61,10 +61,10 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1308 |
-| hyderabad | 439 |
-| gurugram | 222 |
-| mumbai | 195 |
+| bengaluru | 1309 |
+| hyderabad | 441 |
+| gurugram | 223 |
+| mumbai | 196 |
 | india (city not given) | 181 |
 | pune | 130 |
 | chennai | 81 |
