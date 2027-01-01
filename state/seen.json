@@ -26608,6 +26608,22 @@
         "title": "Senior Treasury Analyst, Regional Treasury Center APAC",
         "url": "https://www.amazon.jobs/en/jobs/10640396/senior-treasury-analyst-regional-treasury-center-apac"
       },
+      "amazon:10640522": {
+        "decision": "reject",
+        "first_seen": "2027-01-01T22:12+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "MHLS Advisor [S]",
+        "url": "https://www.amazon.jobs/en/jobs/10640522/mhls-advisor-s"
+      },
+      "amazon:10640531": {
+        "decision": "reject",
+        "first_seen": "2027-01-01T22:12+00:00",
+        "location": "Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "DCO Tech 3, Data Center Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10640531/dco-tech-3-data-center-operations"
+      },
       "amazon:3104755": {
         "closed": "2026-12-14",
         "decision": "baseline",
@@ -28995,6 +29011,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018233"
       },
       "oraclecloud:26018265": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-23T15:44+00:00",
         "location": "Gurugram, HR, India",
@@ -29143,6 +29160,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018344"
       },
       "oraclecloud:26018356": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-23T15:44+00:00",
         "location": "Gurugram, HR, India",
@@ -44654,6 +44672,7 @@
         "url": "https://careers.chevron.com/job/houston/optimization-engineer/38138/104054241024"
       },
       "sitemap:https://careers.chevron.com/job/houston/ot-cybersecurity-engineer/38138/104689482496": {
+        "closed": "2027-01-01",
         "decision": "dropped",
         "first_seen": "2026-12-16T22:45+00:00",
         "location": "Houston, Texas, United States of America",
@@ -75770,6 +75789,7 @@
         "url": "https://careers.mastercard.com/us/en/job/R-293529"
       },
       "phenom:R-293551": {
+        "closed": "2027-01-01",
         "decision": "near_miss",
         "first_seen": "2026-12-02T08:14+00:00",
         "rule": "fuzzy",
@@ -77175,7 +77195,6 @@
         "url": "https://careers.micron.com/careers/job/41830361"
       },
       "eightfold:41830406": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77912,7 +77931,6 @@
         "url": "https://careers.micron.com/careers/job/44332545"
       },
       "eightfold:44334075": {
-        "closed": "2027-01-01",
         "decision": "near_miss",
         "first_seen": "2026-12-31T10:38+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78359,7 +78377,6 @@
         "url": "https://careers.micron.com/careers/job/44826841"
       },
       "eightfold:44856368": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78368,7 +78385,6 @@
         "url": "https://careers.micron.com/careers/job/44856368"
       },
       "eightfold:44866780": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India; Gujarat, India",
@@ -78433,7 +78449,6 @@
         "url": "https://careers.micron.com/careers/job/44949698"
       },
       "eightfold:44949701": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78442,7 +78457,6 @@
         "url": "https://careers.micron.com/careers/job/44949701"
       },
       "eightfold:44961904": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78518,7 +78532,6 @@
         "url": "https://careers.micron.com/careers/job/45032321"
       },
       "eightfold:45040820": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78527,7 +78540,6 @@
         "url": "https://careers.micron.com/careers/job/45040820"
       },
       "eightfold:45067949": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78932,7 +78944,6 @@
         "url": "https://careers.micron.com/careers/job/45500189"
       },
       "eightfold:45500208": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78941,7 +78952,6 @@
         "url": "https://careers.micron.com/careers/job/45500208"
       },
       "eightfold:45500241": {
-        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -83626,6 +83636,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351622"
       },
       "oraclecloud:351623": {
+        "closed": "2027-01-01",
         "decision": "near_miss",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "India",
@@ -103574,6 +103585,7 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8275513"
       },
       "greenhouse:8275558": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,

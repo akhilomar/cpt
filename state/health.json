@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 1962,
+    "last_job_count": 1964,
     "last_success": "2027-01-01"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 36,
+    "last_job_count": 34,
     "last_success": "2027-01-01"
   },
   "Angel One": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 94,
+    "last_job_count": 93,
     "last_success": "2027-01-01"
   },
   "Cisco": {
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 61,
+    "consecutive_failures": 62,
     "last_attempt": "2027-01-01",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -188,7 +188,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 52,
+    "last_job_count": 51,
     "last_success": "2027-01-01"
   },
   "Meesho": {
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 315,
+    "last_job_count": 325,
     "last_success": "2027-01-01"
   },
   "Myntra": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 378,
+    "last_job_count": 377,
     "last_success": "2027-01-01"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 61,
+    "consecutive_failures": 62,
     "last_attempt": "2027-01-01",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -288,7 +288,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 717,
+    "last_job_count": 716,
     "last_success": "2027-01-01"
   },
   "Synechron": {

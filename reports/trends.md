@@ -13,38 +13,38 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 393 | 66 |
+| 2026-12-28 | 395 | 66 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 941 | 224 | 1962 | 5.0 |
+| Amazon | 943 | 224 | 1964 | 5.0 |
 | Unilever | 716 | 3 | 253 | 11.0 |
 | JPMorgan Chase | 431 | 197 | 168 | 7 |
-| Oracle | 386 | 235 | 378 | 4 |
+| Oracle | 386 | 235 | 377 | 4.0 |
 | Barclays | 326 | 73 | 315 | 5 |
-| American Express | 199 | 28 | 36 | 7.0 |
+| American Express | 199 | 28 | 34 | 7.0 |
 | Cisco | 183 | 153 | 303 | 3.0 |
 | Chevron | 165 | 26 | 84 | 12 |
 | Intuit | 152 | 8 | 549 | 4.5 |
 | Expedia Group | 142 | 9 | 91 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
-| Mastercard | 87 | 38 | 52 | 7.0 |
+| Mastercard | 87 | 38 | 51 | 7 |
 | Goldman Sachs | 73 | 14 | 152 | 8.0 |
 | PhonePe | 71 | 16 | 187 | 6.0 |
 | Adobe | 67 | 14 | 56 | 3.0 |
 | Apple | 53 | 30 | 213 | 6.5 |
 | Razorpay | 37 | 5 | 16 | 9 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 34 | 23 | 315 | 5 |
+| Micron | 34 | 23 | 325 | 5.5 |
 | PayU | 29 | 6 | 132 | 7.0 |
 | Myntra | 27 | 2 | 47 | 0 |
 | Eli Lilly | 26 | 10 | 15 | 13 |
 | Meesho | 16 | 1 | 61 | 7 |
 | Databricks | 15 | 10 | 596 | 16.0 |
 | Rubrik | 13 | 2 | 175 | 1 |
-| Stripe | 12 | 1 | 580 | 4 |
+| Stripe | 12 | 1 | 579 | 4 |
 | Atlassian | 11 | 3 | 0 | 3 |
 | Bain | 11 | 4 | 98 | 17 |
 | CRED | 8 | 0 | 9 | 15 |
@@ -62,9 +62,9 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | city | jobs |
 |---|---|
 | bengaluru | 1316 |
-| hyderabad | 444 |
+| hyderabad | 445 |
 | gurugram | 224 |
-| mumbai | 199 |
+| mumbai | 200 |
 | india (city not given) | 182 |
 | pune | 133 |
 | chennai | 81 |
