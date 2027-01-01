@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 1978,
+    "last_job_count": 1975,
     "last_success": "2027-01-01"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 38,
+    "last_job_count": 35,
     "last_success": "2027-01-01"
   },
   "Angel One": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 345,
+    "last_job_count": 337,
     "last_success": "2027-01-01"
   },
   "CRED": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 96,
+    "last_job_count": 94,
     "last_success": "2027-01-01"
   },
   "Cisco": {
@@ -148,7 +148,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 104,
+    "last_job_count": 102,
     "last_success": "2027-01-01"
   },
   "Goldman Sachs": {
@@ -172,12 +172,12 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 167,
+    "last_job_count": 164,
     "last_success": "2027-01-01"
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 59,
+    "consecutive_failures": 60,
     "last_attempt": "2027-01-01",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -188,7 +188,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 51,
+    "last_job_count": 52,
     "last_success": "2027-01-01"
   },
   "Meesho": {
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 325,
+    "last_job_count": 322,
     "last_success": "2027-01-01"
   },
   "Myntra": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 384,
+    "last_job_count": 383,
     "last_success": "2027-01-01"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 59,
+    "consecutive_failures": 60,
     "last_attempt": "2027-01-01",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 273,
+    "last_job_count": 266,
     "last_success": "2027-01-01"
   },
   "VMware (Broadcom)": {

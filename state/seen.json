@@ -6162,6 +6162,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10479660/project-manager-ii-global-engineering-services"
       },
       "amazon:10479695": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -6468,6 +6469,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10489852/software-development-engineer-ii-amazon-music-automotive-team"
       },
       "amazon:10490006": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -20032,6 +20034,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10619802/business-development-manager-amazon-smartcommerce"
       },
       "amazon:10619810": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -28863,6 +28866,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018127"
       },
       "oraclecloud:26018131": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-18T06:29+00:00",
         "location": "Gurugram, HR, India",
@@ -29134,6 +29138,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018394"
       },
       "oraclecloud:26018398": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-24T16:24+00:00",
         "location": "Gurugram, HR, India",
@@ -29166,6 +29171,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018403"
       },
       "oraclecloud:26018405": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-24T08:44+00:00",
         "location": "Gurugram, HR, India",
@@ -36620,6 +36626,7 @@
         "url": "https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-summer-internship-programme-glasgow/13015/104361596960"
       },
       "sitemap:https://search.jobs.barclays/job/glasgow/2027-operations-analyst-ai-and-data-science-graduate-apprenticeship-programme-glasgow/13015/103693346480": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -37688,6 +37695,7 @@
         "url": "https://search.jobs.barclays/job/knutsford/application-support-engineer-payments/13015/104972321056"
       },
       "sitemap:https://search.jobs.barclays/job/knutsford/application-support-service-engineer/13015/100382684448": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -37738,6 +37746,7 @@
         "url": "https://search.jobs.barclays/job/knutsford/client-support-specialist/13015/88347735520"
       },
       "sitemap:https://search.jobs.barclays/job/knutsford/crisis-manager/13015/104972325328": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-23T21:16+00:00",
         "location": "",
@@ -38314,6 +38323,7 @@
         "url": "https://search.jobs.barclays/job/london/fp-and-a-director/13015/104758784368"
       },
       "sitemap:https://search.jobs.barclays/job/london/gateway-delivery-lead-barclaycard-payments-bpl/13015/104479335984": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -38604,6 +38614,7 @@
         "url": "https://search.jobs.barclays/job/london/regional-sales-leader-barclaycard-payments-bpl/13015/104727837696"
       },
       "sitemap:https://search.jobs.barclays/job/london/risk-decisioning-engineering-lead-barclaycard-payments-bpl/13015/103869023424": {
+        "closed": "2027-01-01",
         "decision": "dropped",
         "first_seen": "2026-12-17T03:12+00:00",
         "location": "London, United Kingdom; Northampton, England, United Kingdom",
@@ -38690,6 +38701,7 @@
         "url": "https://search.jobs.barclays/job/london/senior-kdb-ai-engineer/13015/94778643872"
       },
       "sitemap:https://search.jobs.barclays/job/london/senior-oracle-fusion-financials-sme-barclaycard-payments-bpl/13015/104643986448": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-15T17:55+00:00",
         "location": "",
@@ -42726,6 +42738,7 @@
         "url": "https://search.jobs.barclays/job/whippany/golang-senior-developer-tooling-engineer/13015/103430526064"
       },
       "sitemap:https://search.jobs.barclays/job/whippany/gvam-technical-lead/13015/104132087648": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2027-01-01T00:21+00:00",
         "location": "",
@@ -42911,6 +42924,7 @@
         "url": "https://search.jobs.barclays/job/whippany/software-engineer-avp/13015/104493171712"
       },
       "sitemap:https://search.jobs.barclays/job/whippany/sr-full-stack-delphi-odyssey/13015/105302512272": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2027-01-01T00:21+00:00",
         "location": "",
@@ -43980,6 +43994,7 @@
         "url": "https://careers.chevron.com/job/buenos-aires/data-engineer/38138/94034332288"
       },
       "sitemap:https://careers.chevron.com/job/buenos-aires/decision-support-analyst/38138/100484751520": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-04T23:30+00:00",
         "rule": "none",
@@ -44795,6 +44810,7 @@
         "url": "https://careers.chevron.com/job/london/tax-counsel/38138/104646688016"
       },
       "sitemap:https://careers.chevron.com/job/london/voyage-operations-specialist/38138/104428806224": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "",
@@ -59371,6 +59387,7 @@
         "url": "http://careers.expediagroup.com/job/pga-associate-business-development-manager-japanese/subang-jaya-selangor/R-111129/"
       },
       "sitemap:http://careers.expediagroup.com/job/pricing-analyst-ii/prague-prague/R-111982/": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "",
@@ -59379,6 +59396,7 @@
         "url": "http://careers.expediagroup.com/job/pricing-analyst-ii/prague-prague/R-111982/"
       },
       "sitemap:http://careers.expediagroup.com/job/pricing-engineer-ii/prague-prague/R-111980/": {
+        "closed": "2027-01-01",
         "decision": "near_miss",
         "first_seen": "2026-12-22T14:38+00:00",
         "location": "",
@@ -68604,6 +68622,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210702811"
       },
       "oraclecloud:210703311": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -68680,6 +68699,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210722500"
       },
       "oraclecloud:210723685": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69844,6 +69864,14 @@
         "rule": null,
         "title": "Securities Services -Complex Assets Client Change - Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801214"
+      },
+      "oraclecloud:210801231": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-01T07:35+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer III- Java AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801231"
       },
       "oraclecloud:210801248": {
         "closed": "2026-12-10",
@@ -71483,6 +71511,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810413"
       },
       "oraclecloud:210810470": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -71644,6 +71673,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811211"
       },
       "oraclecloud:210811232": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -72372,6 +72402,14 @@
         "title": "Senior Product Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812879"
       },
+      "oraclecloud:210812920": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-01T07:35+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Lead Software Engineer- Kubernetes and GAIA Application Platform",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812920"
+      },
       "oraclecloud:210813128": {
         "closed": "2026-12-11",
         "decision": "near_miss",
@@ -73006,6 +73044,14 @@
         "title": "Operational Risk Controller Associate",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815162"
       },
+      "oraclecloud:210815376": {
+        "decision": "reject",
+        "first_seen": "2027-01-01T07:35+00:00",
+        "location": "Bengaluru, Karnataka, India; Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "Strategy & Business Intelligence - Associate/Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815376"
+      },
       "oraclecloud:210815419": {
         "decision": "near_miss",
         "first_seen": "2026-12-22T14:38+00:00",
@@ -73112,6 +73158,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815927"
       },
       "oraclecloud:210815936": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-19T07:47+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -73889,6 +73936,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818688"
       },
       "oraclecloud:210818703": {
+        "closed": "2027-01-01",
         "decision": "near_miss",
         "first_seen": "2026-12-23T15:44+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -73966,6 +74014,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819010"
       },
       "oraclecloud:210819013": {
+        "closed": "2027-01-01",
         "decision": "near_miss",
         "first_seen": "2026-12-23T15:44+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -74208,6 +74257,14 @@
         "rule": "none",
         "title": "Fund Servicing Manager Vice President",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820066"
+      },
+      "oraclecloud:210820256": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-01T07:35+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "fuzzy",
+        "title": "Senior Lead Software Engineer - Network Access Control",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820256"
       },
       "oraclecloud:210820267": {
         "decision": "reject",
@@ -75607,6 +75664,14 @@
         "rule": "none",
         "title": "Senior Analyst, Financial Planning & Analysis",
         "url": "https://careers.mastercard.com/us/en/job/R-293224"
+      },
+      "phenom:R-293225": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-01T07:35+00:00",
+        "location": "Pune, India, 411006",
+        "rule": "fuzzy",
+        "title": "Software Engineer II (Performance Engineering, Dynatrace, Splunk, Jmeter, Java)",
+        "url": "https://careers.mastercard.com/us/en/job/R-293225"
       },
       "phenom:R-293237": {
         "closed": "2026-12-06",
@@ -78707,6 +78772,7 @@
         "url": "https://careers.micron.com/careers/job/45427370"
       },
       "eightfold:45429447": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78949,6 +79015,7 @@
         "url": "https://careers.micron.com/careers/job/45606348"
       },
       "eightfold:45616990": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79291,6 +79358,7 @@
         "url": "https://careers.micron.com/careers/job/45837277"
       },
       "eightfold:45856855": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -80758,6 +80826,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340738"
       },
       "oraclecloud:340759": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -107791,6 +107860,7 @@
         "url": "https://careers.unilever.com/en/job/belen/practicante-bodega-materia-prima/34155/103399597968"
       },
       "sitemap:https://careers.unilever.com/en/job/belen/tecnico-a-en-refrigeracion-industrial/34155/104773062224": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-18T22:24+00:00",
         "location": "",
@@ -108655,6 +108725,7 @@
         "url": "https://careers.unilever.com/en/job/chevigny-saint-sauveur/logistics-procurement-assistant-manager-foods/34155/103820728032"
       },
       "sitemap:https://careers.unilever.com/en/job/chicago/forklift-operator/34155/102296787552": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-11T08:30+00:00",
         "location": "",
@@ -109780,6 +109851,7 @@
         "url": "https://careers.unilever.com/en/job/etobicoke-west-mall/packaging-technician/34155/103887901072"
       },
       "sitemap:https://careers.unilever.com/en/job/etobicoke-west-mall/people-partner/34155/104054187408": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-02T08:14+00:00",
         "rule": "none",
@@ -111049,6 +111121,7 @@
         "url": "https://careers.unilever.com/en/job/indaiatuba/auxiliar-de-producao-fabrica-de-indaiatuba-sp/34155/103495718688"
       },
       "sitemap:https://careers.unilever.com/en/job/indaiatuba/banco-de-talentos-fabrica-de-indaiatuba-sp/34155/103253926752": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -113443,6 +113516,7 @@
         "url": "https://careers.unilever.com/en/job/raeford/process-engineer/34155/100494892256"
       },
       "sitemap:https://careers.unilever.com/en/job/raeford/production-technical-operator-1/34155/103433164784": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -114232,6 +114306,7 @@
         "url": "https://careers.unilever.com/en/job/salinas-victoria/logistics-coordinator/34155/101081404144"
       },
       "sitemap:https://careers.unilever.com/en/job/salinas-victoria/packaging-project-engineer/34155/103711965920": {
+        "closed": "2027-01-01",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -114391,6 +114466,7 @@
         "url": "https://careers.unilever.com/en/job/sao-paulo/coordenador-de-pricing-1d/34155/104927316096"
       },
       "sitemap:https://careers.unilever.com/en/job/sao-paulo/coordenador-de-trade-marketing-canal-cash-and-carry/34155/104765246752": {
+        "closed": "2027-01-01",
         "decision": "reject",
         "first_seen": "2026-12-18T18:21+00:00",
         "location": "",

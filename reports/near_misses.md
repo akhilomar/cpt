@@ -1096,3 +1096,7 @@
 | 2026-12-31 | Micron | SR ENGINEER | Hyderabad, Telangana, India | fuzzy | 100 | [link](https://careers.micron.com/careers/job/44334075) |
 | 2026-12-31 | Amazon | Software Development Engineer, RBS Tech | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech) |
 | 2026-12-31 | Amazon | Quality Assurance Engineer I, Global Logistics | Hyderabad, Telangana, India | fuzzy | 76 | [link](https://www.amazon.jobs/en/jobs/10640267/quality-assurance-engineer-i-global-logistics) |
+| 2027-01-01 | Mastercard | Software Engineer II (Performance Engineering, Dynatrace, Splunk, Jmeter, Java) | Pune, India, 411006 | fuzzy | 76 | [link](https://careers.mastercard.com/us/en/job/R-293225) |
+| 2027-01-01 | JPMorgan Chase | Software Engineer III- Java AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801231) |
+| 2027-01-01 | JPMorgan Chase | Lead Software Engineer- Kubernetes and GAIA Application Platform | Bengaluru, Karnataka, India | fuzzy | 87 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812920) |
+| 2027-01-01 | JPMorgan Chase | Senior Lead Software Engineer - Network Access Control | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820256) |
