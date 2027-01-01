@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 1975,
+    "last_job_count": 1962,
     "last_success": "2027-01-01"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 35,
+    "last_job_count": 36,
     "last_success": "2027-01-01"
   },
   "Angel One": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 337,
+    "last_job_count": 336,
     "last_success": "2027-01-01"
   },
   "CRED": {
@@ -172,12 +172,12 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 164,
+    "last_job_count": 168,
     "last_success": "2027-01-01"
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 60,
+    "consecutive_failures": 61,
     "last_attempt": "2027-01-01",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 322,
+    "last_job_count": 315,
     "last_success": "2027-01-01"
   },
   "Myntra": {
@@ -212,7 +212,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 48,
+    "last_job_count": 47,
     "last_success": "2027-01-01"
   },
   "Oracle": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 383,
+    "last_job_count": 378,
     "last_success": "2027-01-01"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 60,
+    "consecutive_failures": 61,
     "last_attempt": "2027-01-01",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -244,7 +244,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 186,
+    "last_job_count": 187,
     "last_success": "2027-01-01"
   },
   "Razorpay": {
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-01",
     "last_error": null,
-    "last_job_count": 266,
+    "last_job_count": 267,
     "last_success": "2027-01-01"
   },
   "VMware (Broadcom)": {

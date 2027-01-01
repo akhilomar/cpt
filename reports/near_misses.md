@@ -1100,3 +1100,7 @@
 | 2027-01-01 | JPMorgan Chase | Software Engineer III- Java AWS | Hyderabad, Telangana, India | fuzzy | 83 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801231) |
 | 2027-01-01 | JPMorgan Chase | Lead Software Engineer- Kubernetes and GAIA Application Platform | Bengaluru, Karnataka, India | fuzzy | 87 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812920) |
 | 2027-01-01 | JPMorgan Chase | Senior Lead Software Engineer - Network Access Control | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820256) |
+| 2027-01-01 | JPMorgan Chase | Software Engineer III-Digital Accessibility Tester | Mumbai, Maharashtra, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819739) |
+| 2027-01-01 | JPMorgan Chase | Software Engineer III – Java Backend, Microservices & Payments | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819753) |
+| 2027-01-01 | JPMorgan Chase | Lead Software Engineer–Java Backend / Full Stack Engineering | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819768) |
+| 2027-01-01 | PhonePe | Product Solution Engineer (3 to 5) | Pune; Maharashtra; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009434) |
