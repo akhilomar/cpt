@@ -1,6 +1,6 @@
 # Hiring trends
 
-Built 2026-12-31 from state/seen.json. Counts are India jobs first seen by the watcher;
+Built 2027-01-01 from state/seen.json. Counts are India jobs first seen by the watcher;
 a company's first run is a silent baseline and is left out. Workday sites are read through
 roles.yaml workday_search_terms, so they count only jobs matching those words.
 
@@ -13,20 +13,20 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 367 | 57 |
+| 2026-12-28 | 380 | 57 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 940 | 224 | 1977 | 5 |
-| Unilever | 715 | 3 | 285 | 10 |
+| Amazon | 941 | 224 | 1978 | 5 |
+| Unilever | 716 | 3 | 259 | 11 |
 | JPMorgan Chase | 422 | 190 | 167 | 7 |
 | Oracle | 386 | 235 | 384 | 4.0 |
-| Barclays | 320 | 73 | 319 | 5.0 |
+| Barclays | 325 | 73 | 323 | 5.0 |
 | American Express | 198 | 28 | 38 | 7 |
 | Cisco | 183 | 153 | 303 | 3.0 |
-| Chevron | 165 | 26 | 88 | 11 |
+| Chevron | 165 | 26 | 86 | 12 |
 | Intuit | 152 | 8 | 549 | 4.5 |
 | Expedia Group | 142 | 9 | 93 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
@@ -34,11 +34,11 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Goldman Sachs | 73 | 14 | 152 | 8.0 |
 | PhonePe | 70 | 15 | 186 | 6.0 |
 | Adobe | 67 | 14 | 56 | 3.0 |
-| Apple | 48 | 30 | 208 | 6.5 |
+| Apple | 53 | 30 | 213 | 6.5 |
 | Razorpay | 37 | 5 | 16 | 9 |
 | BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 33 | 23 | 311 | 5.5 |
-| PayU | 29 | 6 | 133 | 7.0 |
+| Micron | 34 | 23 | 325 | 5.5 |
+| PayU | 29 | 6 | 132 | 7.0 |
 | Myntra | 27 | 2 | 48 | 0 |
 | Eli Lilly | 26 | 10 | 15 | 13 |
 | Meesho | 16 | 1 | 61 | 7 |
@@ -52,7 +52,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Druva | 7 | 4 | 18 | 2.0 |
 | Snowflake | 7 | 4 | 285 | 6.5 |
 | 6sense | 6 | 3 | 23 | 10.0 |
-| Amadeus | 6 | 2 | 39 | 5 |
+| Amadeus | 6 | 2 | 34 | 5 |
 | Airbnb | 5 | 0 | 103 | 5 |
 | Thoughtworks | 3 | 1 | 14 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
@@ -61,14 +61,14 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1309 |
-| hyderabad | 441 |
+| bengaluru | 1311 |
+| hyderabad | 442 |
 | gurugram | 223 |
-| mumbai | 196 |
-| india (city not given) | 181 |
-| pune | 130 |
+| mumbai | 197 |
+| india (city not given) | 182 |
+| pune | 131 |
 | chennai | 81 |
-| delhi | 20 |
+| delhi | 21 |
 | noida | 11 |
 | remote india | 5 |
 | kolkata | 4 |
