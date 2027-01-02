@@ -12,7 +12,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 56,
+    "last_job_count": 55,
     "last_success": "2027-01-02"
   },
   "Airbnb": {
@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 1967,
+    "last_job_count": 1968,
     "last_success": "2027-01-02"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 35,
+    "last_job_count": 34,
     "last_success": "2027-01-02"
   },
   "Angel One": {
@@ -92,7 +92,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 329,
+    "last_job_count": 328,
     "last_success": "2027-01-02"
   },
   "CRED": {
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 65,
+    "consecutive_failures": 66,
     "last_attempt": "2027-01-02",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 371,
+    "last_job_count": 369,
     "last_success": "2027-01-02"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 65,
+    "consecutive_failures": 66,
     "last_attempt": "2027-01-02",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,

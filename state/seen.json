@@ -1122,6 +1122,7 @@
         "url": "https://careers.adobe.com/us/en/job/R173828"
       },
       "phenom:R173877": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-07T12:02+00:00",
         "location": "Noida, Uttar Pradesh, India; Gurgaon, Hary\u0101na, India",
@@ -26368,6 +26369,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon"
       },
       "amazon:10639103": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2027-01-02T17:04+00:00",
         "location": "Delhi, India",
@@ -26400,6 +26402,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10639109/associate-ml-data-operations-go-ai-operations"
       },
       "amazon:10639110": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2027-01-02T10:11+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -26422,6 +26425,30 @@
         "rule": "none",
         "title": "Associate, ML Data Operations, GO-AI Operations",
         "url": "https://www.amazon.jobs/en/jobs/10639114/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639120": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T21:36+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639120/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639122": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T21:36+00:00",
+        "location": "Andhra Pradesh, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639122/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639125": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T21:36+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639125/associate-ml-data-operations-go-ai-operations"
       },
       "amazon:10639186": {
         "decision": "reject",
@@ -28976,6 +29003,7 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018059"
       },
       "oraclecloud:26018067": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-16T10:41+00:00",
         "location": "Gurugram, HR, India",
@@ -37625,6 +37653,7 @@
         "url": "https://search.jobs.barclays/job/hong-kong/liquid-financing-vp-full-stack-developer/13015/99388015584"
       },
       "sitemap:https://search.jobs.barclays/job/hong-kong/non-bank-financial-institutions-nbfi-coverage-banker-assistant-vice-president/13015/95577950112": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "",
@@ -77798,6 +77827,7 @@
         "url": "https://careers.micron.com/careers/job/43607996"
       },
       "eightfold:43617841": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -77814,6 +77844,7 @@
         "url": "https://careers.micron.com/careers/job/43645437"
       },
       "eightfold:43658034": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -77976,6 +78007,7 @@
         "url": "https://careers.micron.com/careers/job/44125361"
       },
       "eightfold:44125362": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Gujarat, India",
@@ -78060,6 +78092,7 @@
         "url": "https://careers.micron.com/careers/job/44146170"
       },
       "eightfold:44273994": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-21T17:10+00:00",
         "location": "Gujarat, India",
@@ -79674,7 +79707,6 @@
         "url": "https://careers.micron.com/careers/job/45887731"
       },
       "eightfold:45932870": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79868,7 +79900,6 @@
         "url": "https://careers.micron.com/careers/job/46075206"
       },
       "eightfold:46075374": {
-        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79909,6 +79940,7 @@
         "url": "https://careers.micron.com/careers/job/46092110"
       },
       "eightfold:46092265": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-23T07:48+00:00",
         "location": "Gujarat, India",
@@ -79917,7 +79949,6 @@
         "url": "https://careers.micron.com/careers/job/46092265"
       },
       "eightfold:46092362": {
-        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79942,7 +79973,6 @@
         "url": "https://careers.micron.com/careers/job/46139887"
       },
       "eightfold:46166635": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -80023,7 +80053,6 @@
         "url": "https://careers.micron.com/careers/job/46270818"
       },
       "eightfold:46298486": {
-        "closed": "2027-01-02",
         "decision": "accept",
         "first_seen": "2026-12-24T16:24+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -84718,6 +84747,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351874"
       },
       "oraclecloud:351881": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -86065,6 +86095,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353187"
       },
       "oraclecloud:353227": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-10T16:46+00:00",
         "location": "BENGALURU, KARNATAKA, India",
