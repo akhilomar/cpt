@@ -3967,6 +3967,7 @@
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Villeneuve-Loubet/Senior-Solution-Development-Engineer_R34380-1"
       },
       "workday:R34967": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Nice",
@@ -5118,6 +5119,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10431401/senior-product-manager-amazon-now"
       },
       "amazon:10432009": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -35969,6 +35971,7 @@
         "url": "https://search.jobs.barclays/job/chennai/analyst-capital-and-leverage-management/13015/104919808880"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/analyst-pc-and-fc-casablanca-fgaap/13015/104335174688": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -36094,6 +36097,7 @@
         "url": "https://search.jobs.barclays/job/chennai/capital-manager/13015/104919808880"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/controls-assurance-avp/13015/104715846784": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "",
@@ -36146,6 +36150,7 @@
         "url": "https://search.jobs.barclays/job/chennai/java-developer/13015/104590473728"
       },
       "sitemap:https://search.jobs.barclays/job/chennai/liquidity-risk-reporting-analyst/13015/103213601456": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-18T00:58+00:00",
         "location": "",
@@ -37397,6 +37402,7 @@
         "url": "https://search.jobs.barclays/job/gurugram/vp-business-management-ukcb/13015/103213599792"
       },
       "sitemap:https://search.jobs.barclays/job/gurugram/vp-liquidity-methodology-implementation/13015/101304497616": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -38993,7 +38999,6 @@
         "url": "https://search.jobs.barclays/job/mumbai/analyst-dmt-operations/13015/103259550288"
       },
       "sitemap:https://search.jobs.barclays/job/mumbai/analyst-financial-control/13015/102844619344": {
-        "closed": "2026-12-28",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -39748,6 +39753,7 @@
         "url": "https://search.jobs.barclays/job/noida/assistant-vice-president-non-tech-sourcing/13015/94817756448"
       },
       "sitemap:https://search.jobs.barclays/job/noida/avp-impairment/13015/104715846128": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "",
@@ -39756,6 +39762,7 @@
         "url": "https://search.jobs.barclays/job/noida/avp-impairment/13015/104715846128"
       },
       "sitemap:https://search.jobs.barclays/job/noida/avp-information-technology-sourcing/13015/94524497664": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-28T20:45+00:00",
         "location": "",
@@ -39917,6 +39924,7 @@
         "url": "https://search.jobs.barclays/job/noida/treasury-hedge-accounting-analyst/13015/104377345888"
       },
       "sitemap:https://search.jobs.barclays/job/noida/treasury-hedge-accounting-analyst/13015/104377346016": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -41255,6 +41263,7 @@
         "url": "https://search.jobs.barclays/job/pune/lead-platform-engineer-vice-president/13015/94020187440"
       },
       "sitemap:https://search.jobs.barclays/job/pune/legal-executive-assistant/13015/102771846352": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "",
@@ -43524,6 +43533,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/emergency-management-specialist/38138/104113751840"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/facilities-engineer-instrumentation-field-design-engineer/38138/96455906592": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "fuzzy",
@@ -43573,6 +43583,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/104460083296"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/99163705360": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -45219,6 +45230,7 @@
         "url": "https://careers.chevron.com/job/makati-city/team-lead-invoice-processing-smart-2/38138/103055298160"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/team-lead-payroll-operations/38138/103717471216": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -77571,6 +77583,7 @@
         "url": "https://careers.micron.com/careers/job/43489486"
       },
       "eightfold:43489613": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -77939,6 +77952,7 @@
         "url": "https://careers.micron.com/careers/job/44334075"
       },
       "eightfold:44352939": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77947,6 +77961,7 @@
         "url": "https://careers.micron.com/careers/job/44352939"
       },
       "eightfold:44396443": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77987,6 +78002,7 @@
         "url": "https://careers.micron.com/careers/job/44409817"
       },
       "eightfold:44409841": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -85471,6 +85487,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352882"
       },
       "oraclecloud:352883": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-09T00:03+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -85571,6 +85588,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352964"
       },
       "oraclecloud:352967": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "BENGALURU, KARNATAKA, India; India",
