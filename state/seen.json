@@ -26367,6 +26367,14 @@
         "title": "Software Development Engineer, Ship With Amazon",
         "url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon"
       },
+      "amazon:10639103": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T17:04+00:00",
+        "location": "Delhi, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639103/associate-ml-data-operations-go-ai-operations"
+      },
       "amazon:10639106": {
         "decision": "reject",
         "first_seen": "2026-12-30T16:31+00:00",
@@ -26398,6 +26406,14 @@
         "rule": "none",
         "title": "Associate, ML Data Operations, GO-AI Operations",
         "url": "https://www.amazon.jobs/en/jobs/10639110/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639113": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T17:04+00:00",
+        "location": "Kolkata, West Bengal, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639113/associate-ml-data-operations-go-ai-operations"
       },
       "amazon:10639114": {
         "decision": "reject",
@@ -26601,6 +26617,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10639836/associate-ml-data-operations-go-ai-operations"
       },
       "amazon:10639838": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2027-01-02T10:11+00:00",
         "location": "Mumbai, Maharashtra, India",
@@ -26609,6 +26626,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10639838/associate-ml-data-operations-go-ai-operations"
       },
       "amazon:10639839": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2027-01-02T10:11+00:00",
         "location": "Uttar Pradesh, India",
@@ -26617,6 +26635,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10639839/associate-ml-data-operations-go-ai-operations"
       },
       "amazon:10639840": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2027-01-02T10:11+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -26792,6 +26811,7 @@
         "url": "https://www.amazon.jobs/en/jobs/3147171/risk-manager-i-relay-product-excellence"
       },
       "amazon:3151212": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -29439,7 +29459,6 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018478"
       },
       "oraclecloud:26018480": {
-        "closed": "2026-12-30",
         "decision": "reject",
         "first_seen": "2026-12-23T21:16+00:00",
         "location": "India; Gurugram, HR, India",
@@ -30597,6 +30616,7 @@
         "url": "https://jobs.apple.com/en-in/details/200689421-1281/client-partner-manager-gurgaon?team=SLDEV"
       },
       "playwright:https://jobs.apple.com/en-in/details/200689464-0321/total-rewards-accountant?team=CORSV": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -43637,6 +43657,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/emergency-management-specialist/38138/104113751840"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/facilities-engineer-instrumentation-field-design-engineer/38138/96455906592": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "fuzzy",
@@ -43686,6 +43707,7 @@
         "url": "https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/104460083296"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/99163705360": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -45332,6 +45354,7 @@
         "url": "https://careers.chevron.com/job/makati-city/team-lead-invoice-processing-smart-2/38138/103055298160"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/team-lead-payroll-operations/38138/103717471216": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -49679,6 +49702,14 @@
         "title": "Mechanical Engineer",
         "url": "https://careers.cisco.com/global/en/job/2033080"
       },
+      "phenom:2033103": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-02T17:04+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Site Reliability Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2033103"
+      },
       "phenom:2033159": {
         "closed": "2026-12-24",
         "decision": "reject",
@@ -50073,6 +50104,14 @@
         "title": "Site Reliability Engineer \u2013 Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years",
         "url": "https://careers.cisco.com/global/en/job/2034337"
       },
+      "phenom:2034363": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-02T17:04+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer",
+        "url": "https://careers.cisco.com/global/en/job/2034363"
+      },
       "phenom:2034466": {
         "closed": "2026-12-22",
         "decision": "near_miss",
@@ -50165,6 +50204,14 @@
         "rule": "fuzzy",
         "title": "Software Development Test Engineer (SD-WAN, security, L2/L3,  data center networking | 8-12 years)",
         "url": "https://careers.cisco.com/global/en/job/2035038"
+      },
+      "phenom:2035316": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-02T17:04+00:00",
+        "location": "Bangalore, India",
+        "rule": "fuzzy",
+        "title": "Software Engineer in Test",
+        "url": "https://careers.cisco.com/global/en/job/2035316"
       }
     }
   },
@@ -67737,6 +67784,7 @@
         "url": "https://jobs.intuit.com/job/san-diego/manager-2-agentic-ai-platform-quickbooks/27595/103393976736"
       },
       "sitemap:https://jobs.intuit.com/job/san-diego/manager-2-agentic-ai-platform/27595/103393976736": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-23T01:16+00:00",
         "location": "",
@@ -78978,7 +79026,6 @@
         "url": "https://careers.micron.com/careers/job/45427370"
       },
       "eightfold:45429447": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79059,7 +79106,6 @@
         "url": "https://careers.micron.com/careers/job/45500189"
       },
       "eightfold:45500208": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79181,7 +79227,6 @@
         "url": "https://careers.micron.com/careers/job/45569641"
       },
       "eightfold:45569667": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -79629,6 +79674,7 @@
         "url": "https://careers.micron.com/careers/job/45887731"
       },
       "eightfold:45932870": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79822,6 +79868,7 @@
         "url": "https://careers.micron.com/careers/job/46075206"
       },
       "eightfold:46075374": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-18T13:18+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79830,7 +79877,6 @@
         "url": "https://careers.micron.com/careers/job/46075374"
       },
       "eightfold:46082161": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79871,6 +79917,7 @@
         "url": "https://careers.micron.com/careers/job/46092265"
       },
       "eightfold:46092362": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-17T16:54+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79887,7 +79934,6 @@
         "url": "https://careers.micron.com/careers/job/46095068"
       },
       "eightfold:46139887": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79896,6 +79942,7 @@
         "url": "https://careers.micron.com/careers/job/46139887"
       },
       "eightfold:46166635": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79976,6 +80023,7 @@
         "url": "https://careers.micron.com/careers/job/46270818"
       },
       "eightfold:46298486": {
+        "closed": "2027-01-02",
         "decision": "accept",
         "first_seen": "2026-12-24T16:24+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -80875,6 +80923,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338869"
       },
       "oraclecloud:339052": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-15T08:33+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -83964,6 +84013,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351732"
       },
       "oraclecloud:351733": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -86323,6 +86373,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353615"
       },
       "oraclecloud:353616": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-16T03:55+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -86382,6 +86433,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353645"
       },
       "oraclecloud:353654": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-12T01:52+00:00",
         "location": "BENGALURU, KARNATAKA, India",
@@ -86884,6 +86936,14 @@
         "rule": "fuzzy",
         "title": "Application Software Engineer 1",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416"
+      },
+      "oraclecloud:354421": {
+        "decision": "near_miss",
+        "first_seen": "2027-01-02T17:04+00:00",
+        "location": "India; BENGALURU, KARNATAKA, India",
+        "rule": "fuzzy",
+        "title": "Support Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354421"
       },
       "oraclecloud:354428": {
         "closed": "2026-12-20",

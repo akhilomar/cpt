@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 1969,
+    "last_job_count": 1967,
     "last_success": "2027-01-02"
   },
   "American Express": {
@@ -44,7 +44,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 34,
+    "last_job_count": 35,
     "last_success": "2027-01-02"
   },
   "Angel One": {
@@ -60,7 +60,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 214,
+    "last_job_count": 213,
     "last_success": "2027-01-02"
   },
   "Atlassian": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 93,
+    "last_job_count": 90,
     "last_success": "2027-01-02"
   },
   "Cisco": {
@@ -116,7 +116,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 303,
+    "last_job_count": 306,
     "last_success": "2027-01-02"
   },
   "Databricks": {
@@ -164,7 +164,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 578,
+    "last_job_count": 577,
     "last_success": "2027-01-02"
   },
   "JPMorgan Chase": {
@@ -177,7 +177,7 @@
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 64,
+    "consecutive_failures": 65,
     "last_attempt": "2027-01-02",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 374,
+    "last_job_count": 371,
     "last_success": "2027-01-02"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 64,
+    "consecutive_failures": 65,
     "last_attempt": "2027-01-02",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,

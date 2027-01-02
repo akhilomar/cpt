@@ -1104,3 +1104,7 @@
 | 2027-01-01 | JPMorgan Chase | Software Engineer III – Java Backend, Microservices & Payments | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819753) |
 | 2027-01-01 | JPMorgan Chase | Lead Software Engineer–Java Backend / Full Stack Engineering | Bengaluru, Karnataka, India | fuzzy | 76 | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819768) |
 | 2027-01-01 | PhonePe | Product Solution Engineer (3 to 5) | Pune; Maharashtra; India | fuzzy | 76 | [link](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009434) |
+| 2027-01-02 | Oracle | Support Engineer 2 | India; BENGALURU, KARNATAKA, India | fuzzy | 80 | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354421) |
+| 2027-01-02 | Cisco | Site Reliability Engineer | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2033103) |
+| 2027-01-02 | Cisco | Software Engineer | Bangalore, India | fuzzy | 80 | [link](https://careers.cisco.com/global/en/job/2034363) |
+| 2027-01-02 | Cisco | Software Engineer in Test | Bangalore, India | fuzzy | 76 | [link](https://careers.cisco.com/global/en/job/2035316) |
