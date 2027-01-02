@@ -28,7 +28,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 39,
+    "last_job_count": 38,
     "last_success": "2027-01-02"
   },
   "Amazon": {
@@ -36,7 +36,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 1963,
+    "last_job_count": 1969,
     "last_success": "2027-01-02"
   },
   "American Express": {
@@ -76,7 +76,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 119,
+    "last_job_count": 118,
     "last_success": "2027-01-02"
   },
   "Bain": {
@@ -108,7 +108,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 90,
+    "last_job_count": 93,
     "last_success": "2027-01-02"
   },
   "Cisco": {
@@ -172,12 +172,12 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 168,
+    "last_job_count": 167,
     "last_success": "2027-01-02"
   },
   "MSCI": {
     "alerted": "failing",
-    "consecutive_failures": 63,
+    "consecutive_failures": 64,
     "last_attempt": "2027-01-02",
     "last_error": "ConnectTimeout https://msci.jibeapply.com/api/jobs",
     "last_job_count": 18,
@@ -204,7 +204,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 321,
+    "last_job_count": 320,
     "last_success": "2027-01-02"
   },
   "Myntra": {
@@ -220,7 +220,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 375,
+    "last_job_count": 374,
     "last_success": "2027-01-02"
   },
   "PayU": {
@@ -233,7 +233,7 @@
   },
   "PepsiCo": {
     "alerted": "failing",
-    "consecutive_failures": 63,
+    "consecutive_failures": 64,
     "last_attempt": "2027-01-02",
     "last_error": "ConnectTimeout https://pepsico.jibeapply.com/api/jobs",
     "last_job_count": 200,
@@ -310,7 +310,7 @@
     "consecutive_failures": 0,
     "last_attempt": "2027-01-02",
     "last_error": null,
-    "last_job_count": 267,
+    "last_job_count": 265,
     "last_success": "2027-01-02"
   },
   "VMware (Broadcom)": {

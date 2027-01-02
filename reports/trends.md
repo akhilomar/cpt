@@ -13,20 +13,20 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | 2026-12-07 | 1131 | 333 |
 | 2026-12-14 | 1412 | 419 |
 | 2026-12-21 | 838 | 208 |
-| 2026-12-28 | 395 | 66 |
+| 2026-12-28 | 407 | 66 |
 
 ## By company
 
 | company | new jobs, 90 days | data roles, 90 days | open now | median days open |
 |---|---|---|---|---|
-| Amazon | 943 | 224 | 1963 | 5.0 |
-| Unilever | 716 | 3 | 253 | 11.0 |
-| JPMorgan Chase | 431 | 197 | 168 | 7 |
-| Oracle | 386 | 235 | 375 | 4.0 |
+| Amazon | 955 | 224 | 1969 | 5 |
+| Unilever | 716 | 3 | 251 | 11 |
+| JPMorgan Chase | 431 | 197 | 167 | 7.0 |
+| Oracle | 386 | 235 | 374 | 4 |
 | Barclays | 326 | 73 | 308 | 5 |
 | American Express | 199 | 28 | 34 | 7.0 |
 | Cisco | 183 | 153 | 303 | 3.0 |
-| Chevron | 165 | 26 | 81 | 12.0 |
+| Chevron | 165 | 26 | 84 | 12 |
 | Intuit | 152 | 8 | 549 | 4.5 |
 | Expedia Group | 142 | 9 | 91 | 6 |
 | PepsiCo | 102 | 10 | 200 | 6.0 |
@@ -36,8 +36,8 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Adobe | 67 | 14 | 56 | 3.0 |
 | Apple | 53 | 30 | 213 | 6.5 |
 | Razorpay | 37 | 5 | 16 | 9 |
-| BCG | 36 | 5 | 119 | 11.5 |
-| Micron | 34 | 23 | 321 | 5.5 |
+| BCG | 36 | 5 | 118 | 11.5 |
+| Micron | 34 | 23 | 320 | 5.5 |
 | PayU | 29 | 6 | 132 | 7.0 |
 | Myntra | 27 | 2 | 47 | 0 |
 | Eli Lilly | 26 | 10 | 15 | 13 |
@@ -52,7 +52,7 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 | Druva | 7 | 4 | 18 | 2.0 |
 | Snowflake | 7 | 4 | 285 | 6.5 |
 | 6sense | 6 | 3 | 23 | 10.0 |
-| Amadeus | 6 | 2 | 33 | 5 |
+| Amadeus | 6 | 2 | 32 | 5 |
 | Airbnb | 5 | 0 | 103 | 5 |
 | Thoughtworks | 3 | 1 | 14 | 2.0 |
 | MSCI | 1 | 0 | 18 | - |
@@ -61,17 +61,17 @@ roles.yaml workday_search_terms, so they count only jobs matching those words.
 
 | city | jobs |
 |---|---|
-| bengaluru | 1316 |
-| hyderabad | 445 |
+| bengaluru | 1321 |
+| hyderabad | 446 |
 | gurugram | 224 |
-| mumbai | 200 |
-| india (city not given) | 182 |
+| mumbai | 201 |
+| india (city not given) | 185 |
 | pune | 133 |
-| chennai | 81 |
+| chennai | 82 |
 | delhi | 21 |
 | noida | 11 |
+| kolkata | 5 |
 | remote india | 5 |
-| kolkata | 4 |
 | ahmedabad | 1 |
 
 ## Data-role titles, 90 days

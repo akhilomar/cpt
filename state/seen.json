@@ -4312,6 +4312,7 @@
         "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Pune/Product-Management-Principal-Specialist_R38147"
       },
       "workday:R38194": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bogota",
@@ -4805,6 +4806,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10417197/senior-applied-scientist-alexa-ads"
       },
       "amazon:10417469": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -9330,6 +9332,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10557493/sepo-investigation-manager-ii-sepo-investigations"
       },
       "amazon:10557558": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -16663,6 +16666,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10610148/gfocc-tech-gfocc"
       },
       "amazon:10610151": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-04T07:19+00:00",
         "rule": null,
@@ -21224,6 +21228,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os"
       },
       "amazon:10622922": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-08T13:06+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -24581,6 +24586,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight"
       },
       "amazon:10633295": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-23T07:48+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -24780,6 +24786,7 @@
         "url": "https://www.amazon.jobs/en/jobs/10634030/data-center-logistics-specialist-data-center-logistics-specialist"
       },
       "amazon:10634033": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-21T07:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -26368,6 +26375,38 @@
         "title": "Associate, ML Data Operations, GO-AI Operations",
         "url": "https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations"
       },
+      "amazon:10639107": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639107/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639109": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639109/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639110": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639110/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639114": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Chennai, Tamil Nadu, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639114/associate-ml-data-operations-go-ai-operations"
+      },
       "amazon:10639186": {
         "decision": "reject",
         "first_seen": "2026-12-30T16:31+00:00",
@@ -26553,6 +26592,62 @@
         "title": "FinOps Analyst- AP",
         "url": "https://www.amazon.jobs/en/jobs/10639824/finops-analyst-ap"
       },
+      "amazon:10639836": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Hyderabad, Telangana, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639836/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639838": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Mumbai, Maharashtra, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639838/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639839": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Uttar Pradesh, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639839/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639840": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639840/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639841": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Kolkata, West Bengal, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639841/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639843": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Andhra Pradesh, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639843/associate-ml-data-operations-go-ai-operations"
+      },
+      "amazon:10639844": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Andhra Pradesh, India",
+        "rule": "none",
+        "title": "Associate, ML Data Operations, GO-AI Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10639844/associate-ml-data-operations-go-ai-operations"
+      },
       "amazon:10639849": {
         "closed": "2026-12-31",
         "decision": "reject",
@@ -26625,6 +26720,14 @@
         "rule": "none",
         "title": "DCO Tech 3, Data Center Operations",
         "url": "https://www.amazon.jobs/en/jobs/10640531/dco-tech-3-data-center-operations"
+      },
+      "amazon:10640539": {
+        "decision": "reject",
+        "first_seen": "2027-01-02T10:11+00:00",
+        "location": "Bengaluru, Karnataka, India",
+        "rule": "none",
+        "title": "Senior Product Manager, ROW UPB SupplyChain",
+        "url": "https://www.amazon.jobs/en/jobs/10640539/senior-product-manager-row-upb-supplychain"
       },
       "amazon:3104755": {
         "closed": "2026-12-14",
@@ -33907,6 +34010,7 @@
         "url": "https://careers.bcg.com/global/en/job/59597"
       },
       "phenom:59602": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -43533,7 +43637,6 @@
         "url": "https://careers.chevron.com/job/bengaluru/emergency-management-specialist/38138/104113751840"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/facilities-engineer-instrumentation-field-design-engineer/38138/96455906592": {
-        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-11-30T21:18+00:00",
         "rule": "fuzzy",
@@ -43583,7 +43686,6 @@
         "url": "https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/104460083296"
       },
       "sitemap:https://careers.chevron.com/job/bengaluru/instrumentation-and-electrical-facility-engineer/38138/99163705360": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -45230,7 +45332,6 @@
         "url": "https://careers.chevron.com/job/makati-city/team-lead-invoice-processing-smart-2/38138/103055298160"
       },
       "sitemap:https://careers.chevron.com/job/makati-city/team-lead-payroll-operations/38138/103717471216": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
@@ -69929,6 +70030,7 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801214"
       },
       "oraclecloud:210801231": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2027-01-01T07:35+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77583,7 +77685,6 @@
         "url": "https://careers.micron.com/careers/job/43489486"
       },
       "eightfold:43489613": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Bengaluru, Karnataka, India",
@@ -77952,7 +78053,6 @@
         "url": "https://careers.micron.com/careers/job/44334075"
       },
       "eightfold:44352939": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -77961,7 +78061,6 @@
         "url": "https://careers.micron.com/careers/job/44352939"
       },
       "eightfold:44396443": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78002,7 +78101,6 @@
         "url": "https://careers.micron.com/careers/job/44409817"
       },
       "eightfold:44409841": {
-        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78880,6 +78978,7 @@
         "url": "https://careers.micron.com/careers/job/45427370"
       },
       "eightfold:45429447": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -78960,6 +79059,7 @@
         "url": "https://careers.micron.com/careers/job/45500189"
       },
       "eightfold:45500208": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79081,6 +79181,7 @@
         "url": "https://careers.micron.com/careers/job/45569641"
       },
       "eightfold:45569667": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -79729,6 +79830,7 @@
         "url": "https://careers.micron.com/careers/job/46075374"
       },
       "eightfold:46082161": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -79785,6 +79887,7 @@
         "url": "https://careers.micron.com/careers/job/46095068"
       },
       "eightfold:46139887": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-12-17T10:10+00:00",
         "location": "Hyderabad, Telangana, India",
@@ -87488,6 +87591,7 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355425"
       },
       "oraclecloud:355434": {
+        "closed": "2027-01-02",
         "decision": "near_miss",
         "first_seen": "2026-12-30T01:33+00:00",
         "location": "India; GURUGRAM, HARYANA, India; NOIDA, UTTAR PRADESH, India; BENGALURU, KARNATAKA, India",
@@ -111769,6 +111873,7 @@
         "url": "https://careers.unilever.com/en/job/jefferson-city/associate-director-packaging-engineering-na/34155/104944336912"
       },
       "sitemap:https://careers.unilever.com/en/job/jefferson-city/associate-maintenance-manager-jefferson-city/34155/104454394320": {
+        "closed": "2027-01-02",
         "decision": "reject",
         "first_seen": "2026-12-19T01:39+00:00",
         "location": "",
@@ -115359,6 +115464,7 @@
         "url": "https://careers.unilever.com/en/job/tijuana/kam-traditional-trade-tijuana-baja-california/34155/105183864496"
       },
       "sitemap:https://careers.unilever.com/en/job/tijuana/regional-sales-and-execution-lead/34155/103828951712": {
+        "closed": "2027-01-02",
         "decision": "baseline",
         "first_seen": "2026-11-28T19:15+00:00",
         "rule": null,
